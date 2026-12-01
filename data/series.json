@@ -124,6 +124,8 @@
     "note_zh": "歸類依據：案例標題出現「節」「祭」「季」，或為藝術島（K46 馬祖國際藝術島）。系列本身不作為來源。",
     "note_en": "Basis: the case title contains 節, 祭 or 季, or is an arts-island event (K46, Matsu International Art Island). The series itself is not a source.",
     "cases": [
+      "k112",
+      "k113",
       "k102",
       "k103",
       "k104",
@@ -189,6 +191,9 @@
     "note_zh": "歸類依據：只收不屬於 USR、也不屬於藝術節／祭／季的案例，再依案例資料的年份判斷——寫有「起」「成立」、起訖相隔兩年以上，或經人工確認屬持續性實踐者。年份或期間不明者暫不歸類。與短期互斥。系列本身不作為來源。",
     "note_en": "Basis: only cases that are neither USR nor arts festivals, judged from the years in the case data — marked ‘from’ or ‘founded’, spanning two years or more, or confirmed by the user as an ongoing practice. Cases with unclear years or periods are left unclassified. Mutually exclusive with short-term. The series itself is not a source.",
     "cases": [
+      "k115",
+      "k117",
+      "k114",
       "k02",
       "k08",
       "k09",
@@ -232,6 +237,7 @@
     "note_zh": "歸類依據：只收不屬於 USR、也不屬於藝術節／祭／季的案例，再依案例資料的日期或年份判斷——期間或單一事件在一年之內。日期不明者暫不歸類。與長期互斥。系列本身不作為來源。",
     "note_en": "Basis: only cases that are neither USR nor arts festivals, judged from the dates or years in the case data — a period or single-year event within one year. Cases without clear dates are left unclassified. Mutually exclusive with long-term. The series itself is not a source.",
     "cases": [
+      "k116",
       "k81",
       "k82",
       "k79",
@@ -577,6 +583,24 @@
     "cases": [
       "k41",
       "k111"
+    ]
+  },
+  {
+    "id": "xiangshan-wetland-festival",
+    "type": "fixed",
+    "parent": "festival",
+    "zh": "香山濕地藝術季",
+    "en": "Xiangshan Wetland Art Festival",
+    "org_zh": "新竹市政府主辦",
+    "org_en": "Organised by the Hsinchu City Government",
+    "area_zh": "新竹市香山區（賞蟹步道、香山濕地自然公園、美山社區、海山漁港、那魯灣文化聚落、金城湖賞鳥平台）",
+    "area_en": "Xiangshan District, Hsinchu City (crab-watching boardwalk, Xiangshan Wetland Nature Park, Meishan community, Haishan fishing port, etc.)",
+    "desc_zh": "收錄新竹市政府「香山濕地藝術季」的屆次案例。自由時報稱藝術季自 2020 年起舉辦，把現地裝置放進香山的潮間帶、漁港與社區，讓看展與觀察潮汐、濕地生態同時發生。因為辦在候鳥棲地與潮間帶，藝術與生態的拉扯一直是它的課題：2024 年曾有鳥友批評賞蟹步道一件大型黃色裝置可能影響水鳥停棲、有油漆味（中央社魯鋼駿 9/29、聯合新聞網；台灣野鳥保育協會黃蜀婷受訪），市府回應為臨時裝置、烤漆在工作室完成；2025 年主題『海來說』因經費縮減只展 5 件，市議員林盈徹批評規模縮水、未串連山海。各屆案例各自獨立收錄、共同掛在此系列下。",
+    "desc_en": "Cases for the editions of the 'Xiangshan Wetland Art Festival' by the Hsinchu City Government. Reportedly held since 2020, it places site-specific works across Xiangshan's tidal flats, fishing port and communities, so viewing and observing the tides and wetland ecology happen together. Held in a migratory-bird habitat, the tension between art and ecology is a recurring theme: in 2024 birdwatchers criticised a large installation on the crab-watching boardwalk as possibly disturbing waterbirds (CNA, UDN; a Taiwan Wild Bird society officer interviewed), with the city saying it was temporary; in 2025 the 'Sea Says' edition shrank to 5 works amid budget cuts, drawing a councillor's criticism. Each edition is a case under this series.",
+    "note_zh": "每屆案例須各自符合收錄標準；母條目本身不作為來源。目前收錄 2026『踏走一道波痕』(k113，標待查證——2026 各篇居民參與描述與市府廣告稿同源、獨立性不足)。2024（中央社＋聯合，鳥友爭議，已有不同記者獨立來源）與 2025（自由時報『海來說』5 件）尚未立為獨立案例，待使用者決定是否補收。各來源的年資算法對不起來，暫不標第幾屆。",
+    "note_en": "Each edition case must meet the inclusion standard; this series entry is not a source. Currently includes the 2026 edition (k113, marked to be verified). The 2024 (independent CNA + UDN reports of the birdwatching controversy) and 2025 editions are not yet separate cases, pending the user's decision.",
+    "cases": [
+      "k113"
     ]
   }
 ]
