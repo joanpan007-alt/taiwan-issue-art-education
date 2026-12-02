@@ -1,18 +1,18 @@
 {
-  "extracted_at": "2026-12-01T03:24:47.872Z",
-  "platform_version": "1796086866-38f9",
+  "extracted_at": "2026-12-02T03:27:30.482Z",
+  "platform_version": "1796178311-68dd",
   "source": "線上平台（slug WWMo1NHxCjhQiLoFkzaJmp / UUID eef2679d-2fd9-4781-909a-9514225326a3）",
   "counts": {
     "CASES": 117,
-    "TERMS": 69,
+    "TERMS": 72,
     "METHODS": 12,
     "SERIES": 26,
-    "DIMS": 8,
+    "DIMS": 7,
     "CASE_EN": 117,
-    "TERMS_EN": 69,
-    "S": 97,
-    "S_EN": 97,
-    "D": 241
+    "TERMS_EN": 72,
+    "S": 100,
+    "S_EN": 100,
+    "D": 242
   },
   "note": "線上平台才是真實來源；本目錄為其副本。"
 }

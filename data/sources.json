@@ -389,5 +389,20 @@
   "ardswc921": [
     "921大地震（集集大地震）歷史影像平台（農業部農村發展及水土保持署）",
     "https://photo.ardswc.gov.tw/MajorEvent/MajorEvent?sn=14"
+  ],
+  "caact": [
+    "《文化藝術獎助及促進條例》（全國法規資料庫，法規代碼 H0170006；民國 110 年 5 月 19 日修正）",
+    "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170006",
+    1
+  ],
+  "cciact": [
+    "《文化創意產業發展法》（全國法規資料庫，法規代碼 H0170075；民國 112 年 5 月 31 日修正）",
+    "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170075",
+    1
+  ],
+  "aeact": [
+    "《藝術教育法》（全國法規資料庫，法規代碼 H0170037；民國 104 年 12 月 30 日修正）",
+    "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0170037",
+    1
   ]
 }
