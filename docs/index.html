@@ -1185,6 +1185,8 @@ var SDIMS=[
  {key:"audience",label:"對象",opts:["兒童","長者","地方居民","移工"]},
  {key:"roles",label:"受訪者身份",opts:["創作者／帶領者","參與者","教師","社區居民"]}
 ];
+/* 深度報導的篩選選項與案例資料庫同源：議題、藝術形式、對象直接取自 DIMS（順序、內容一致）；受訪者身份是報導專有，維持原樣 */
+SDIMS.forEach(function(d){var src=d.key==="tags"?"issue":d.key;DIMS.forEach(function(x){if(x.key===src&&x.opts&&x.opts.length)d.opts=x.opts.slice();});});
 var sstate={q:"",sel:{}};
 SDIMS.forEach(function(d){sstate.sel[d.key]=new Set();});
 
@@ -1759,8 +1761,8 @@ var FORM_GROUPS=[
   ["表演藝術","Performing arts",["表演"]],
   ["呈現形式","Presentation formats",["展覽","工作坊"]]
 ];
-function formGroupsHtml(d){
-  function btn(o){return '<button type="button" class="chip" data-dim="'+d.key+'" data-val="'+esc(o)+'" aria-pressed="false">'+esc(o)+'</button>';}
+function formGroupsHtml(d,attr){
+  function btn(o){return '<button type="button" class="chip" '+(attr||"data-dim")+'="'+d.key+'" data-val="'+esc(o)+'" aria-pressed="false">'+esc(o)+'</button>';}
   /* 不在上方對照表的 form 值，一律暫歸最後一群（呈現形式），不會消失；新增形式選項時請同步補進對照表 */
   var known={};FORM_GROUPS.forEach(function(g){g[2].forEach(function(o){known[o]=1;});});
   var extra=d.opts.filter(function(o){return !known[o];});
@@ -1896,6 +1898,7 @@ function viewCase(id){
 
 function viewStories(){
   var filters=SDIMS.map(function(d){
+    if(d.key==="form")return '<div class="fgroup"><h4>'+d.label+'</h4>'+formGroupsHtml(d,"data-sdim")+'</div>';
     return '<div class="fgroup"><h4>'+d.label+'</h4><div class="fchips">'+d.opts.map(function(o){
       return '<button type="button" class="chip" data-sdim="'+d.key+'" data-val="'+esc(o)+'" aria-pressed="false">'+esc(o)+'</button>';
     }).join("")+'</div></div>';
