@@ -1,18 +1,18 @@
 {
-  "extracted_at": "2026-12-03T03:31:29.982Z",
-  "platform_version": "1796183458-1b66",
-  "source": "線上平台（slug WWMo1NHxCjhQiLoFkzaJmp / UUID eef2679d-2fd9-4781-909a-9514225326a3）",
+  "extracted_at": "2026-12-03T03:35:24.919Z",
+  "platform_version": "1796268776-6329",
+  "source": "線上平台 slug WWMo1NHxCjhQiLoFkzaJmp (UUID eef2679d-2fd9-4781-909a-9514225326a3)",
   "counts": {
-    "CASES": 117,
-    "TERMS": 72,
-    "METHODS": 12,
-    "SERIES": 26,
-    "DIMS": 7,
-    "CASE_EN": 117,
-    "TERMS_EN": 72,
-    "S": 100,
-    "S_EN": 100,
-    "D": 242
+    "cases": 117,
+    "terms": 72,
+    "methods": 12,
+    "series": 26,
+    "dims": 7,
+    "case_en": 117,
+    "terms_en": 72,
+    "sources": 100,
+    "sources_en": 100,
+    "ui_dict": 242
   },
-  "note": "線上平台才是真實來源；本目錄為其副本。"
+  "note": "線上平台才是真實來源，GitHub 上的一切都是它的副本。"
 }
