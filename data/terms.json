@@ -618,7 +618,8 @@
       "k54",
       "k07",
       "k61",
-      "k78"
+      "k78",
+      "k106"
     ],
     "rel": [
       "local-memory",
@@ -1020,7 +1021,8 @@
       "k110",
       "k112",
       "k113",
-      "k116"
+      "k116",
+      "k118"
     ],
     "casesLabel": "部分標為「裝置」的案例（完整清單請用下方篩選）",
     "rel": [
@@ -1254,7 +1256,8 @@
       "k73",
       "k74",
       "k75",
-      "k115"
+      "k115",
+      "k118"
     ],
     "rel": [
       "sea",
@@ -1388,7 +1391,8 @@
       "k59",
       "k61",
       "k77",
-      "k109"
+      "k109",
+      "k118"
     ],
     "rel": [
       "local-memory",
@@ -2374,6 +2378,337 @@
       "art-ed",
       "aesthetic-ed",
       "residency"
+    ]
+  },
+  {
+    "id": "applied-theatre",
+    "g": "A",
+    "zh": "應用劇場",
+    "en": "Applied Theatre",
+    "short": "把戲劇用在傳統劇場之外的特定對象與場域、以達成教育或社會目的的統稱，常涉及與觀眾的互動。",
+    "long": [
+      "「應用劇場」（Applied Theatre）是一組把戲劇帶出傳統舞台、用於特定社群與社會目的的實踐統稱。據台灣應用劇場發展中心（2005 年成立）的介紹，其工作分兩塊：應用劇場工作坊（民眾劇場、社區／社群劇場、過程戲劇、教育戲劇）與互動式劇場演出（論壇劇場、教習劇場），長年與性別、教育、移民工等社群合作，也深入學校培訓教師以戲劇進行公民與人權教育。",
+      "《美育》第209期林雯玲的文章引澳洲學者約翰‧奧圖（John O'Toole）指出，應用戲劇是為特定範疇、目的與觀眾而創造的戲劇，通常發生在傳統劇場之外、經常涉及與觀眾互動，因而打破了演員與觀眾的界線。平台上的民眾劇場、社區劇場、論壇劇場等名詞都可視為應用劇場的分支。"
+    ],
+    "ed": true,
+    "src": [
+      "catt-nycu",
+      "meiyu209"
+    ],
+    "cases": [
+      "k51",
+      "k50",
+      "k104",
+      "k105",
+      "k106"
+    ],
+    "casesLabel": "平台中帶有應用劇場性質的案例（示意）",
+    "rel": [
+      "peoples-theatre",
+      "community-theatre",
+      "forum-theatre"
+    ]
+  },
+  {
+    "id": "playback-theatre",
+    "g": "A",
+    "zh": "一人一故事劇場",
+    "en": "Playback Theatre",
+    "short": "觀眾說出自己的真實故事，演員與樂師即興當場演回給他／她看的互動劇場形式。",
+    "long": [
+      "一人一故事劇場（Playback Theatre）是一種即興互動劇場：沒有預定劇本，由主持人引導現場觀眾說出親身經歷與心情，演員和樂師立即以簡單有系統的形式把故事演出、回送給說故事的人與全場。它由 Jonathan Fox 與 Jo Salas 於 1975 年在美國紐約州創立，之後流傳到各大洲。",
+      "據國立臺灣大學廖婉伶的碩士論文，台灣的一人一故事劇場同樣以訪談方式引導觀眾自發分享真實故事，演員以同理、理解故事對說者的意義為出發點即興演出，作為回饋。其精神著重對話、傾聽、同理與接納，常用於社群培力與情感交流。"
+    ],
+    "ed": true,
+    "src": [
+      "playback-wiki",
+      "playback-ntu"
+    ],
+    "cases": [],
+    "rel": [
+      "peoples-theatre",
+      "oral-history",
+      "applied-theatre"
+    ]
+  },
+  {
+    "id": "forum-theatre",
+    "g": "A",
+    "zh": "論壇劇場",
+    "en": "Forum Theatre",
+    "short": "波瓦發展的互動劇場：先演一段有壓迫情境的戲，再讓觀眾喊停、上場替換角色、演練不同的解決方式。",
+    "long": [
+      "論壇劇場（Forum Theatre）是巴西戲劇家奧古斯都‧波瓦（Augusto Boal）在「被壓迫者劇場」架構下發展的技術。演出先呈現一段含社會或政治壓迫的短劇，接著任何觀眾都可喊「停」、上場取代被壓迫的角色，示範如何改變處境；不同的「觀眾演員」（spect-actor）可嘗試不同解法，由一位「丑客」（Joker）居中串連。其核心是打破演員與觀眾的界線，把劇場變成集體演練改變的場域。",
+      "在台灣，論壇劇場多由應用劇場團體推動；台灣應用劇場發展中心於 2011 年推出全台首見的論壇劇場《小地寶》，探討高房價等議題，並展開校園巡演與編導演工作坊。"
+    ],
+    "ed": true,
+    "src": [
+      "forum-wiki",
+      "catt-forum"
+    ],
+    "cases": [],
+    "rel": [
+      "peoples-theatre",
+      "applied-theatre"
+    ]
+  },
+  {
+    "id": "artivism",
+    "g": "A",
+    "zh": "行動主義藝術",
+    "en": "Artivism",
+    "short": "art（藝術）與 activism（行動主義）的合成詞，指以藝術作為社會與政治改變手段的混合實踐。",
+    "long": [
+      "「Artivism」（行動主義藝術）是 art 與 activism 的合成詞。研究者 Aladro-Vico 等人（2018）把它定義為一種藝術與行動主義的混合形式，以藝術作為朝向改變與社會轉化的手段。它常走出美術館與學院、進入都市與社會空間，形式包括街頭藝術、表演、裝置與公共介入，與「藝術介入」「社會參與式藝術」「行動藝術」等概念相近。"
+    ],
+    "ed": true,
+    "src": [
+      "artivism-wiki",
+      "artivism-comunicar"
+    ],
+    "cases": [],
+    "rel": [
+      "art-intervention",
+      "sea",
+      "public-art"
+    ]
+  },
+  {
+    "id": "creative-placemaking",
+    "g": "A",
+    "zh": "創意地方營造",
+    "en": "Creative Placemaking",
+    "short": "跨部門夥伴以藝術與文化為核心，策略性地形塑一個地方的實質與社會樣貌的社區發展取向。",
+    "long": [
+      "「創意地方營造」（Creative Placemaking）由美國國家藝術基金會（NEA）自 2009 年起推動。據 Ann Markusen 與 Anne Gadwa 的白皮書定義，它指公部門、私部門、非營利與社區等跨部門夥伴，策略性地以藝術與文化活動為核心，形塑一個鄰里、城鎮、城市或區域的實質與社會樣貌。NEA 認為藝術和土地使用、交通、住宅、公共安全一樣，是建構強健社區的要素。",
+      "它與「社區營造」相近，但更強調把藝術放進跨部門的地方發展策略，刻意用藝術回應公共健康、安全、經濟等具體挑戰。"
+    ],
+    "ed": true,
+    "src": [
+      "nea-cp",
+      "markusen-cp"
+    ],
+    "cases": [
+      "k78",
+      "k83",
+      "k85"
+    ],
+    "casesLabel": "平台中帶有創意地方營造性質的案例（示意）",
+    "rel": [
+      "community-building",
+      "place-activation",
+      "land-art"
+    ]
+  },
+  {
+    "id": "arts-and-health",
+    "g": "A",
+    "zh": "藝術與健康",
+    "en": "Arts and Health",
+    "short": "把藝術參與與藝術治療用於促進個人與群體身心健康與福祉的跨領域實踐。",
+    "long": [
+      "「藝術與健康」（Arts and Health，也稱 Arts in Health、Arts for Health）是把藝術參與與藝術治療用於促進健康與福祉的跨領域。世界衛生組織（WHO）自 2019 年起測試以藝術介入推動心理健康、自殺防治、母嬰健康等目標。Fancourt 與 Finn 為 WHO 歐洲區所做的 2019 年證據回顧，彙整九百多份出版品，是迄今最完整的藝術與健康證據回顧之一。",
+      "它常見兩種做法：把藝術作品引入醫療或照護場域以改善環境與情緒，以及由藝術工作者帶領參與式創作活動。平台上的社會處方箋、原住民族文化健康站等做法，可視為其在地對應。"
+    ],
+    "ed": true,
+    "src": [
+      "who-arts",
+      "fancourt-who"
+    ],
+    "cases": [
+      "k13"
+    ],
+    "rel": [
+      "social-prescribing",
+      "cultural-health-station"
+    ]
+  },
+  {
+    "id": "teaching-artist",
+    "g": "B",
+    "zh": "教學藝術家",
+    "en": "Teaching Artist",
+    "short": "兼具藝術家與教育者雙重身分、能帶領各種人在藝術中學習的專業工作者。",
+    "long": [
+      "「教學藝術家」（Teaching Artist）這個詞與概念 1970 年代起源於美國紐約。藝術教育學者 Eric Booth 把它定義為「兼具教育者的技能、好奇心與敏感度的執業專業藝術家，能有效引導各種人在藝術中、透過藝術、關於藝術地學習」。它適用於各藝術領域，常在學校、社區、社福機構甚至矯正機關工作。",
+      "台灣方面，國家教育研究院 2014 年赴美國林肯中心的研究報告即把 Teaching Artist 譯為「藝術家教師」，建議引進此概念與「藝術家／研究者／教師」（A/R/T）的增能模式。本平台的配套遊戲〈如何成爲藝術教育者〉即以此概念為題。"
+    ],
+    "ed": true,
+    "src": [
+      "booth-ta",
+      "ndc-ta"
+    ],
+    "cases": [
+      "k31",
+      "k04",
+      "k117"
+    ],
+    "casesLabel": "平台中由藝術家帶領教學的代表案例（示意）",
+    "rel": [
+      "art-ed",
+      "pedagogical-art",
+      "aesthetic-ed"
+    ]
+  },
+  {
+    "id": "arts-based-research",
+    "g": "B",
+    "zh": "藝術本位研究",
+    "en": "Arts-Based Research",
+    "short": "把藝術創作當成研究工具本身的一種研究取向，而不只是用藝術呈現研究結果。",
+    "long": [
+      "「藝術本位研究」（Arts-Based Research, ABR）是一組把藝術活動納入研究歷程、把創作當成研究方法本身的取向。它源自 Elliot Eisner 1970 年代的「藝術本位教育研究」（ABER），1990 年代起發展為涵蓋多學科的 ABR。Imperial College 的指南指出，ABR 用創作活動來進行研究本身，而不只是用來溝通研究成果，因此能揭露傳統方法不易觸及的面向。",
+      "ABR 常與行動研究、參與式行動研究、社區本位參與研究並用，並衍生出如「a/r/tography」（藝術創作／研究／教學三位一體）等取向，對藝術教育研究特別重要。"
+    ],
+    "ed": true,
+    "src": [
+      "abr-edutech",
+      "abr-imperial"
+    ],
+    "cases": [],
+    "rel": [
+      "fieldwork",
+      "oral-history",
+      "participatory-action-research"
+    ]
+  },
+  {
+    "id": "participatory-action-research",
+    "g": "B",
+    "zh": "參與式行動研究",
+    "en": "Participatory Action Research",
+    "short": "受問題影響的社群成員親自參與、邊研究邊行動、以改變處境為目的的研究取向。",
+    "long": [
+      "「參與式行動研究」（Participatory Action Research, PAR）強調由受議題影響的社群成員參與研究並採取行動。Baum 等人（2006）指出，PAR 以反思、資料蒐集與行動的循環為基礎，目的在改善處境、減少不平等；「被研究者」不再是被研究的對象，而成為整個研究歷程的夥伴。Nature Reviews（2023）進一步指出，PAR 追求的不是為知識而知識，而是為行動而生、透過行動而生的知識。",
+      "PAR 多受 Paulo Freire 思想影響，與批判教育學、藝術本位研究、田野調查等取向相通，常用於社區與弱勢群體的培力。"
+    ],
+    "ed": true,
+    "src": [
+      "par-baum",
+      "par-nature"
+    ],
+    "cases": [],
+    "rel": [
+      "fieldwork",
+      "empowerment",
+      "critical-pedagogy"
+    ]
+  },
+  {
+    "id": "place-based-education",
+    "g": "B",
+    "zh": "地方本位教育",
+    "en": "Place-Based Education",
+    "short": "以在地社區與環境為起點來教各科概念、並培養學生成為在地行動公民的教育取向。",
+    "long": [
+      "「地方本位教育」（Place-Based Education, PBE）是一種以在地社區與環境為起點的教學取向。David Sobel 把它定義為「以在地社區與環境為起點，來教語文、數學、社會、自然等各科概念」的歷程，強調親手實作、跨科整合，並培養學生成為積極貢獻的在地公民。它自 1990 年代起，從戶外教育與環境教育中發展成獨立取向。",
+      "David Gruenewald 把 PBE 與批判教育學結合，提出「地方的批判教育學」，主張教育應兼顧生態與社會正義、回應在地脈絡。"
+    ],
+    "ed": true,
+    "src": [
+      "pbe-sobel",
+      "pbe-gruenewald"
+    ],
+    "cases": [
+      "k31",
+      "k67",
+      "k66",
+      "k68"
+    ],
+    "casesLabel": "平台中帶有地方本位教育性質的校園／USR 案例（示意）",
+    "rel": [
+      "art-ed",
+      "community-building",
+      "fieldwork"
+    ]
+  },
+  {
+    "id": "participatory-video",
+    "g": "B",
+    "zh": "參與式影像",
+    "en": "Participatory Video",
+    "short": "由一個群體或社區自己拍自己的影片、藉製作過程發聲與培力的參與式媒體方法。",
+    "long": [
+      "「參與式影像」（Participatory Video, PV）是一種參與式媒體：由一個群體或社區自己構思、拍攝、剪輯關於自身的影片。英文維基百科指出，帶領者常把參與式鄉村評估（PRA）等工具與影像技術結合，協助社群辨認與分析切身議題，並用影片向其他社群或決策者溝通。",
+      "推廣此方法的 InsightShare 把參與式影像視為邊緣群體培力與正向社會改變的工具，重視在地知識、讓社群用自己的話說自己的故事。它與「影像發聲」（Photovoice）相近，但更側重動態影像與完整的製作歷程。"
+    ],
+    "ed": true,
+    "src": [
+      "pv-wiki",
+      "pv-insightshare"
+    ],
+    "cases": [
+      "k14"
+    ],
+    "rel": [
+      "photovoice",
+      "oral-history",
+      "fieldwork"
+    ]
+  },
+  {
+    "id": "social-design",
+    "g": "B",
+    "zh": "社會設計（參與式設計）",
+    "en": "Social Design (Participatory Design)",
+    "short": "把設計方法用來處理複雜社會問題、以社會效益而非商業利益為優先的設計取向。",
+    "long": [
+      "「社會設計」（Social Design）是把設計方法用於處理複雜人類與社會問題的取向，把社會議題放在首位、以正向社會改變為目的。它可追溯到 Victor Papanek（1971）對設計師社會責任的呼籲；常以「以人為本」的方式，透過在地社群的參與、從使用者角度共同設計更好的方案（即參與式設計）。",
+      "在台灣，社會設計自 2015 年台北設計城市展後較廣為人知，已有 5% Design Action、好伴社計等團隊投入；台灣設計研究院前身台創中心也曾以「防災」為題推動社會設計實踐計畫。"
+    ],
+    "ed": true,
+    "src": [
+      "socialdesign-wiki",
+      "socialdesign-tw"
+    ],
+    "cases": [],
+    "rel": [
+      "community-building",
+      "public-art",
+      "participation-ladder"
+    ]
+  },
+  {
+    "id": "critical-pedagogy",
+    "g": "B",
+    "zh": "批判教育學",
+    "en": "Critical Pedagogy",
+    "short": "把批判理論用到教育上的教育哲學與運動，主張教學應喚起「批判意識」、朝解放與社會正義前進。",
+    "long": [
+      "「批判教育學」（Critical Pedagogy）是一種把批判理論用到教育與文化研究的教育哲學與社會運動。英文維基百科指出，它主張社會正義與民主和教學、學習並非彼此分離；目標是透過喚起「批判意識」（conscientização）而從壓迫中解放，使人能以社會批判與政治行動改變自身處境。此一取向一般追溯到巴西教育家 Paulo Freire，「批判教育學」一詞則多歸於 Henry Giroux。",
+      "據 Emory 大學教學中心的整理，Freire 批評把學生當成被動容器的「儲存式（banking）教育」，主張以對話為動力的「提問式教育」，讓學習者成為有能動性的主體。此概念與民眾／被壓迫者劇場、參與式行動研究等實踐相通。"
+    ],
+    "ed": true,
+    "src": [
+      "critped-wiki",
+      "critped-emory"
+    ],
+    "cases": [],
+    "rel": [
+      "peoples-theatre",
+      "participatory-action-research",
+      "art-ed"
+    ]
+  },
+  {
+    "id": "cultural-democracy",
+    "g": "C",
+    "zh": "文化民主",
+    "en": "Cultural Democracy",
+    "short": "主張人人都有參與、創造文化的權利，重視由下而上的多元文化表達，而非只把既有藝術「普及」給大眾。",
+    "long": [
+      "「文化民主」（Cultural Democracy）是一個文化政策概念，強調參與、平等與人人創造文化的權利。它常與「文化的民主化」（democratization of culture）對照：後者重在把既有的（常是精英的）藝術送到更多人面前，前者則重視由下而上、各社群自己的多元文化表達。Belfiore 等人（2023）比較指出，文化民主在英國的討論，與美國常用的「文化平權」（cultural equity）互相呼應，都在回應藝術中的不平等。",
+      "美國 Americans for the Arts 的〈文化權利〉一文（引 Adams 與 Goldbard）主張，文化政策應明確以文化民主為依歸。平台的「文化平權（藝文平權）」與此概念相近。"
+    ],
+    "ed": true,
+    "src": [
+      "culturaldemocracy-belfiore",
+      "culturaldemocracy-afta"
+    ],
+    "cases": [],
+    "rel": [
+      "cultural-equity",
+      "participation-ladder"
     ]
   }
 ]
