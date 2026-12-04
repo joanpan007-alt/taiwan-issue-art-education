@@ -6,6 +6,8 @@ const fs=require('fs'), path=require('path');
 const dataDir=process.argv[2]||'data';
 const docsDir=process.argv[3]||'docs';
 const BASE='https://joanpan007-alt.github.io/taiwan-issue-art-education';
+// favicon（root-absolute 路徑，任何深度的頁面都正確；檔案放在 docs/ 根層，生成器不會清掉）
+const FAVICONS='<link rel="icon" href="/taiwan-issue-art-education/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/taiwan-issue-art-education/favicon.svg"><link rel="apple-touch-icon" href="/taiwan-issue-art-education/apple-touch-icon.png">';
 function load(name,alt){for(const n of [name,alt].filter(Boolean)){const p=path.join(dataDir,n);if(fs.existsSync(p))return JSON.parse(fs.readFileSync(p,'utf8'));}throw new Error('missing data file: '+name);}
 const cases=load('cases.json'), ce=load('case_en.json'), terms=load('terms.json'), te=load('terms_en.json'), methods=load('methods.json'), S=load('sources.json','s.json');
 const caseById=Object.fromEntries(cases.map(c=>[c.id,c]));
@@ -49,6 +51,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 
 function shell(title,desc,canonical,bodyHtml){
 return `<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+${FAVICONS}
 <title>${esc(title)}｜台灣議題本位藝術與教育平台</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(canonical)}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="台灣議題本位藝術與教育平台">
