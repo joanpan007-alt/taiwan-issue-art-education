@@ -6,6 +6,14 @@ const fs=require('fs'), path=require('path');
 const dataDir=process.argv[2]||'data';
 const docsDir=process.argv[3]||'docs';
 const BASE='https://joanpan007-alt.github.io/taiwan-issue-art-education';
+const ROOT='https://joanpan007-alt.github.io/';            // 網域根首頁（網站名稱／小圖示由根首頁決定）
+const SITE='台灣議題本位藝術與教育平台';
+const LICENSE_URL='https://creativecommons.org/licenses/by-sa/4.0/';
+const trunc=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s;};
+// JSON-LD：把 < 轉義，避免內容中的 </script> 破壞頁面
+function ld(o){return '<script type="application/ld+json">'+JSON.stringify(o).replace(/</g,'\\u003c')+'</script>';}
+const WEBSITE={"@type":"WebSite","name":SITE,"url":ROOT};
+function crumbs(items){return {"@type":"BreadcrumbList","itemListElement":items.map((it,i)=>({"@type":"ListItem","position":i+1,"name":it[0],"item":it[1]}))};}
 // favicon（root-absolute 路徑，任何深度的頁面都正確；檔案放在 docs/ 根層，生成器不會清掉）
 const FAVICONS='<link rel="icon" href="/taiwan-issue-art-education/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/taiwan-issue-art-education/favicon.svg"><link rel="apple-touch-icon" href="/taiwan-issue-art-education/apple-touch-icon.png">';
 function load(name,alt){for(const n of [name,alt].filter(Boolean)){const p=path.join(dataDir,n);if(fs.existsSync(p))return JSON.parse(fs.readFileSync(p,'utf8'));}throw new Error('missing data file: '+name);}
@@ -42,16 +50,18 @@ h1{font:800 30px/1.35 var(--serif);margin:.1em 0}
 h2{font:700 19px/1.4 var(--serif);color:var(--accent-text);margin:30px 0 8px;border-top:2px solid var(--accent-soft);padding-top:20px}
 p{margin:.6em 0}ul,ol{padding-left:1.3em}li{margin:.35em 0}
 .src a{word-break:break-all}
-.en{color:#3c4a47;background:#f7faf9;border:1px solid var(--line);border-radius:10px;padding:2px 16px 14px;margin-top:24px}.en h2{border-top:none;padding-top:14px;color:var(--muted)}
+.en{color:#3c4a47;background:#f7faf9;border:1px solid var(--line);border-radius:10px;padding:2px 16px 14px;margin-top:24px}.en h2{border-top:none;padding-top:14px;color:var(--muted)}.en h3{font:700 15px/1.4 var(--sans);color:var(--muted);margin:16px 0 4px}
 .rel a,.cases a{display:inline-block;margin:0 10px 6px 0}
 .list{list-style:none;padding:0}.list li{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
 .list .t{font-weight:700;font-size:17px;text-decoration:none}.list .d{color:var(--muted);font-size:14px;margin-top:2px}
 .btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:9px 18px;border-radius:9px;text-decoration:none;margin-top:12px;font-weight:500}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}`;
 
-function shell(title,desc,canonical,bodyHtml){
+function shell(title,desc,canonical,bodyHtml,jsonld){
 return `<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 ${FAVICONS}
+<link rel="alternate" type="text/plain" href="${BASE}/llms-full.txt" title="全部內容（純文字）">
+${jsonld?ld(jsonld):''}
 <title>${esc(title)}｜台灣議題本位藝術與教育平台</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(canonical)}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="台灣議題本位藝術與教育平台">
@@ -69,6 +79,16 @@ function casePage(c){
  const st=c.status==='已查證'?`<span class="badge v">已查證</span>`:`<span class="badge p">待查證</span>`;
  const tech=(c.techniques||[]).map(t=>`<li>${esc(t.t)}</li>`).join('\n');
  const src=(c.sources||[]).map(s=>`<li><a href="${esc(s[1])}" rel="nofollow">${esc(s[0])}</a>${s[2]?'（官方）':''}</li>`).join('\n');
+ const enTech=(c.techniques||[]).filter(t=>t.te).map(t=>`<li>${esc(t.te)}</li>`).join('\n');
+ const enMeta=[e.creator,[e.place,e.year].filter(Boolean).join(', ')].filter(Boolean).join(' — ');
+ const enBlock=e.summary?`<div class="en" lang="en"><h2>English</h2><p><strong>${esc(e.name||'')}</strong></p>${enMeta?`<p class="sub">${esc(enMeta)}</p>`:''}<p class="sub">Status: ${c.status==='已查證'?'Verified':'Pending verification'}</p><h3>Summary</h3>${paras(e.summary)}${e.selfDesc?`<h3>What the sources say</h3>${paras(e.selfDesc)}`:''}${e.pedagogicalInsight?`<h3>Takeaways for teaching</h3>${paras(e.pedagogicalInsight)}`:''}${enTech?`<h3>Techniques</h3><ul>${enTech}</ul>`:''}${e.why?`<h3>Verification note</h3>${paras(e.why)}`:''}</div>`:'';
+ const jsonld={"@context":"https://schema.org","@graph":[
+  {"@type":"CreativeWork","name":c.name,"alternateName":e.name||undefined,"description":firstSentence(c.summary)||c.name,"url":BASE+'/case/'+c.id+'.html',"inLanguage":"zh-Hant","isAccessibleForFree":true,"license":LICENSE_URL,
+   "keywords":[...arr(c.issue),...arr(c.form),...arr(c.practice),...arr(c.audience)].join(', ')||undefined,
+   "spatialCoverage":[c.city,c.place].filter(Boolean).join('・')||undefined,
+   "isPartOf":WEBSITE,
+   "citation":(c.sources||[]).map(s=>({"@type":"CreativeWork","name":trunc(s[0],120),"url":s[1]}))},
+  crumbs([['首頁',BASE+'/'],['案例資料庫',BASE+'/cases.html'],[c.name,BASE+'/case/'+c.id+'.html']])]};
  const body=`
 <div class="crumb"><a href="${BASE}/cases.html">案例資料庫</a> ／ ${esc(c.id.toUpperCase())}</div>
 <h1>${esc(c.name)}</h1>
@@ -81,9 +101,9 @@ ${c.pedagogicalInsight?`<h2>教育借鏡</h2>${paras(c.pedagogicalInsight)}`:''}
 ${tech?`<h2>操作手法</h2><ul>${tech}</ul>`:''}
 ${c.statusWhy?`<h2>查證說明</h2>${paras(c.statusWhy)}`:''}
 ${src?`<h2>資料來源</h2><ol class="src">${src}</ol>`:''}
-${e.summary?`<div class="en"><h2>Summary (English)</h2><p><strong>${esc(e.name||'')}</strong></p>${paras(e.summary)}</div>`:''}
+${enBlock}
 <a class="btn" href="${BASE}/#case-${esc(c.id)}">在完整互動版開啟 →</a>`;
- return shell(c.name, firstSentence(c.summary)||c.name, BASE+'/case/'+c.id+'.html', body);
+ return shell(c.name, firstSentence(c.summary)||c.name, BASE+'/case/'+c.id+'.html', body, jsonld);
 }
 function termPage(t){
  const en=te[t.id]||{};
@@ -100,9 +120,13 @@ ${t.short?`<p class="sub">${esc(t.short)}</p>`:''}
 ${src?`<h2>學理來源</h2><ol class="src">${src}</ol>`:''}
 ${rel?`<h2>相關名詞</h2><div class="rel">${rel}</div>`:''}
 ${cs?`<h2>相關案例（${(t.cases||[]).length}）</h2><div class="cases">${cs}</div>`:''}
-${en.short||enLong?`<div class="en"><h2>Definition (English)</h2>${en.short?`<p class="sub">${esc(en.short)}</p>`:''}${enLong}</div>`:''}
+${en.short||enLong?`<div class="en" lang="en"><h2>Definition (English)</h2>${en.short?`<p class="sub">${esc(en.short)}</p>`:''}${enLong}</div>`:''}
 <a class="btn" href="${BASE}/#term-${esc(t.id)}">在完整互動版開啟 →</a>`;
- return shell(t.zh, t.short||t.zh, BASE+'/term/'+t.id+'.html', body);
+ const jsonld={"@context":"https://schema.org","@graph":[
+  {"@type":"DefinedTerm","name":t.zh,"alternateName":t.en||undefined,"description":t.short||t.zh,"url":BASE+'/term/'+t.id+'.html',"inLanguage":"zh-Hant","license":LICENSE_URL,
+   "inDefinedTermSet":{"@type":"DefinedTermSet","name":"名詞解釋","url":BASE+'/glossary.html'},"isPartOf":WEBSITE},
+  crumbs([['首頁',BASE+'/'],['名詞解釋',BASE+'/glossary.html'],[t.zh,BASE+'/term/'+t.id+'.html']])]};
+ return shell(t.zh, t.short||t.zh, BASE+'/term/'+t.id+'.html', body, jsonld);
 }
 function methodPage(m){
  const zh=m.zh||{}, en=m.en||{};
@@ -116,14 +140,25 @@ ${zh.def?`<p class="sub">${esc(zh.def)}</p>`:''}
 ${how?`<h2>怎麼帶</h2><ol>${how}</ol>`:''}
 ${zh.fit?`<h2>適用</h2><p>${esc(zh.fit)}</p>`:''}
 ${cs?`<h2>使用此方法的案例（${(m.cases||[]).length}）</h2><div class="cases">${cs}</div>`:''}
-${en.n?`<div class="en"><h2>Method (English)</h2><p><strong>${esc(en.n)}</strong></p>${en.def?`<p>${esc(en.def)}</p>`:''}${enHow?`<ol>${enHow}</ol>`:''}${en.fit?`<p>${esc(en.fit)}</p>`:''}</div>`:''}
+${en.n?`<div class="en" lang="en"><h2>Method (English)</h2><p><strong>${esc(en.n)}</strong></p>${en.def?`<p>${esc(en.def)}</p>`:''}${enHow?`<ol>${enHow}</ol>`:''}${en.fit?`<p>${esc(en.fit)}</p>`:''}</div>`:''}
 <a class="btn" href="${BASE}/#methods">在完整互動版開啟 →</a>`;
- return shell(zh.n||m.id, firstSentence(zh.def)||zh.n||m.id, BASE+'/method/'+m.id+'.html', body);
+ const jsonld={"@context":"https://schema.org","@graph":[
+  {"@type":"HowTo","name":zh.n||m.id,"alternateName":en.n||undefined,"description":zh.def||zh.n||m.id,"url":BASE+'/method/'+m.id+'.html',"inLanguage":"zh-Hant","license":LICENSE_URL,
+   "step":(zh.how||[]).map((h,i)=>({"@type":"HowToStep","position":i+1,"text":h})),"isPartOf":WEBSITE},
+  crumbs([['首頁',BASE+'/'],['教學方法',BASE+'/methods.html'],[zh.n||m.id,BASE+'/method/'+m.id+'.html']])]};
+ return shell(zh.n||m.id, firstSentence(zh.def)||zh.n||m.id, BASE+'/method/'+m.id+'.html', body, jsonld);
+}
+function indexLd(name,url,items){
+ return {"@context":"https://schema.org","@graph":[
+  {"@type":"CollectionPage","name":name,"url":url,"inLanguage":"zh-Hant","isPartOf":WEBSITE,
+   "mainEntity":{"@type":"ItemList","numberOfItems":items.length,"itemListElement":items.map((it,i)=>({"@type":"ListItem","position":i+1,"name":it[0],"url":it[1]}))}},
+  crumbs([['首頁',BASE+'/'],[name,url]])]};
 }
 function casesIndex(){
  const items=cases.map(c=>`<li><a class="t" href="${BASE}/case/${esc(c.id)}.html">${esc(c.name)}</a> <span class="d">${esc(c.city||'')}${c.year?'・'+esc(c.year):''}</span><div class="d">${esc(firstSentence(c.summary))}</div></li>`).join('\n');
  return shell('案例資料庫','台灣議題本位藝術與教育實踐案例一覽：社區藝術、社會參與式藝術、公共藝術與藝術教育案例。',BASE+'/cases.html',
-  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>案例資料庫</h1><p class="sub">共 ${cases.length} 筆案例</p><ul class="list">${items}</ul>`);
+  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>案例資料庫</h1><p class="sub">共 ${cases.length} 筆案例</p><ul class="list">${items}</ul>`,
+  indexLd('案例資料庫',BASE+'/cases.html',cases.map(c=>[c.name,BASE+'/case/'+c.id+'.html'])));
 }
 function glossaryIndex(){
  let html='';
@@ -132,12 +167,14 @@ function glossaryIndex(){
  const ung=terms.filter(t=>!['A','B','C','D'].includes(t.g));
  if(ung.length)html+='<h2>其他</h2><ul class="list">'+ung.map(t=>`<li><a class="t" href="${BASE}/term/${esc(t.id)}.html">${esc(t.zh)}</a><div class="d">${esc(t.short||'')}</div></li>`).join('')+'</ul>';
  return shell('名詞解釋','議題本位藝術領域詞彙與概念：藝術實踐類型、創作與研究方法、議題與社會背景、資料與計畫用語。',BASE+'/glossary.html',
-  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>名詞解釋</h1><p class="sub">共 ${terms.length} 條名詞</p>${html}`);
+  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>名詞解釋</h1><p class="sub">共 ${terms.length} 條名詞</p>${html}`,
+  indexLd('名詞解釋',BASE+'/glossary.html',terms.map(t=>[t.zh,BASE+'/term/'+t.id+'.html'])));
 }
 function methodsIndex(){
  const items=methods.map(m=>`<li><a class="t" href="${BASE}/method/${esc(m.id)}.html">${esc((m.zh||{}).n||m.id)}</a><div class="d">${esc((m.zh||{}).def||'')}</div></li>`).join('\n');
  return shell('教學方法','從案例萃取、可遷移的藝術帶領方法，供教育者與實踐者參考。',BASE+'/methods.html',
-  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>教學方法</h1><p class="sub">共 ${methods.length} 種方法</p><ul class="list">${items}</ul>`);
+  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>教學方法</h1><p class="sub">共 ${methods.length} 種方法</p><ul class="list">${items}</ul>`,
+  indexLd('教學方法',BASE+'/methods.html',methods.map(m=>[(m.zh||{}).n||m.id,BASE+'/method/'+m.id+'.html'])));
 }
 
 // clean old generated static (do NOT touch index.html/.nojekyll/README)
@@ -153,6 +190,103 @@ for(const m of methods){fs.writeFileSync(path.join(docsDir,'method',m.id+'.html'
 fs.writeFileSync(path.join(docsDir,'cases.html'),casesIndex());urls.push(BASE+'/cases.html');
 fs.writeFileSync(path.join(docsDir,'glossary.html'),glossaryIndex());urls.push(BASE+'/glossary.html');
 fs.writeFileSync(path.join(docsDir,'methods.html'),methodsIndex());urls.push(BASE+'/methods.html');
-const now=new Date().toISOString().slice(0,10);
+// ---- 給 AI 讀的純文字版：llms.txt（索引）、llms-full.txt（中文全文）、llms-full-en.txt（English full text）----
+// 刻意不輸出內部欄位：editNote、story、ibaeContext、ibaeOrigin（公開版不放編輯備註）。
+// 中英文拆成兩檔：合在一起約 100 萬位元組，超過多數 AI 一次能讀的量。
+const joinZ=a=>arr(a).join('、');
+const pl=v=>Array.isArray(v)?v.join('\n\n'):String(v||'');
+function txtCase(c,lang){
+ const e=ce[c.id]||{}, L=[];
+ if(lang==='zh'){
+  L.push(`## ${c.id.toUpperCase()} ${c.name}`,`- 網址：${BASE}/case/${c.id}.html`,`- 查證狀態：${c.status||''}`,
+   `- 地點與年份：${[c.city,c.place].filter(Boolean).join('・')}${c.year?'（'+c.year+'）':''}`);
+  if(c.creator)L.push(`- 團隊／主辦：${c.creator}`);
+  L.push(`- 議題：${joinZ(c.issue)}`,`- 藝術形式：${joinZ(c.form)}`,`- 實踐方式：${joinZ(c.practice)}`,`- 對象：${joinZ(c.audience)}`,'');
+  L.push('### 計畫簡介',pl(c.summary),'');
+  if(c.selfDesc)L.push('### 來源怎麼說',pl(c.selfDesc),'');
+  if(c.pedagogicalInsight)L.push('### 教育借鏡',pl(c.pedagogicalInsight),'');
+  if((c.techniques||[]).length)L.push('### 操作手法',...c.techniques.map(t=>'- '+t.t),'');
+  if(c.statusWhy)L.push('### 查證說明',pl(c.statusWhy),'');
+  if((c.sources||[]).length)L.push('### 資料來源',...c.sources.map(s=>`- ${s[0]}${s[2]?'（官方）':''}：${s[1]}`),'');
+ }else if(e.summary){
+  L.push(`## ${c.id.toUpperCase()} ${e.name||c.name}`,`- URL: ${BASE}/case/${c.id}.html`,`- Status: ${c.status==='已查證'?'Verified':'Pending verification'}`,
+   `- Place and year: ${[e.place,e.year].filter(Boolean).join(', ')}`);
+  if(e.creator)L.push(`- Team / organiser: ${e.creator}`);
+  L.push('','### Summary',pl(e.summary),'');
+  if(e.selfDesc)L.push('### What the sources say',pl(e.selfDesc),'');
+  if(e.pedagogicalInsight)L.push('### Takeaways for teaching',pl(e.pedagogicalInsight),'');
+  const et=(c.techniques||[]).filter(t=>t.te);if(et.length)L.push('### Techniques',...et.map(t=>'- '+t.te),'');
+  if(e.why)L.push('### Verification note',pl(e.why),'');
+  if((c.sources||[]).length)L.push('### Sources (original titles and links)',...c.sources.map(s=>`- ${trunc(s[0],160)}: ${s[1]}`),'');
+ }
+ return L.join('\n');
+}
+function txtTerm(t,lang){
+ const en=te[t.id]||{}, L=[];
+ if(lang==='zh'){
+  const src=(t.src||[]).map(k=>S[k]).filter(Boolean).map(s=>`- ${s[0]}：${s[1]}`);
+  L.push(`## 名詞：${t.zh}${t.en?'（'+t.en+'）':''}`,`- 網址：${BASE}/term/${t.id}.html`);
+  if(t.g&&GRP[t.g])L.push(`- 分類：${GRP[t.g]}`);
+  if((t.rel||[]).length)L.push(`- 相關名詞：${t.rel.map(id=>termById[id]?termById[id].zh:'').filter(Boolean).join('、')}`);
+  if((t.cases||[]).length)L.push(`- 相關案例：${t.cases.map(id=>id.toUpperCase()).join('、')}`);
+  L.push('',t.short||'','',pl(t.long),'');
+  if(src.length)L.push('### 學理來源',...src,'');
+ }else if(en.short||en.long){
+  L.push(`## Term: ${t.en||t.zh} (${t.zh})`,`- URL: ${BASE}/term/${t.id}.html`);
+  if((t.cases||[]).length)L.push(`- Related cases: ${t.cases.map(id=>id.toUpperCase()).join(', ')}`);
+  L.push('',en.short||'','',pl(en.long),'');
+ }
+ return L.join('\n');
+}
+function txtMethod(m,lang){
+ const zh=m.zh||{}, en=m.en||{}, L=[];
+ if(lang==='zh'){
+  L.push(`## 教學方法：${zh.n||m.id}`,`- 網址：${BASE}/method/${m.id}.html`);
+  if((m.cases||[]).length)L.push(`- 使用此方法的案例：${m.cases.map(id=>id.toUpperCase()).join('、')}`);
+  L.push('',zh.def||'','');
+  if((zh.how||[]).length)L.push('### 怎麼帶',...zh.how.map((h,i)=>`${i+1}. ${h}`),'');
+  if(zh.fit)L.push('### 適用',zh.fit,'');
+ }else if(en.n){
+  L.push(`## Teaching method: ${en.n}`,`- URL: ${BASE}/method/${m.id}.html`);
+  if((m.cases||[]).length)L.push(`- Cases using this method: ${m.cases.map(id=>id.toUpperCase()).join(', ')}`);
+  L.push('',en.def||'','');
+  if((en.how||[]).length)L.push('### How to run it',...en.how.map((h,i)=>`${i+1}. ${h}`),'');
+  if(en.fit)L.push('### Fits',en.fit,'');
+ }
+ return L.join('\n');
+}
+const TODAY=new Date().toISOString().slice(0,10);
+const COUNTS=`${cases.length} 筆案例、${terms.length} 條名詞、${methods.length} 種教學方法`;
+const HEAD_ZH=`# ${SITE}\n\n> 以議題為入口，收錄台灣社區藝術、社會參與式藝術、公共藝術與藝術教育的實踐案例資料庫，含案例、名詞解釋與教學方法。\n\n`;
+const NOTES_ZH=[
+ '- 案例簡介由 AI 自公開報導初步整理、經人工審核，為改寫而非原文照錄；每則案例均附原始來源網址。',
+ '- 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。',
+ '- 語言：繁體中文為主；英文版另見 llms-full-en.txt。',
+ `- 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（${LICENSE_URL}），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。`,
+ `- 網站首頁：${ROOT}　平台入口：${BASE}/　更新日期：${TODAY}`].join('\n');
+const HEAD_EN=`# Issue-based Art and Education in Taiwan (English full text)\n\n> A database of Taiwanese practice cases in community art, socially engaged art, public art and arts education, organised by social issue, with a glossary and teaching methods.\n\n`;
+const NOTES_EN=[
+ '- Case summaries were first compiled by AI from public web reports and then reviewed by a person. They are rewritten, not copied from the original reports, and every case links to its sources.',
+ '- Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.',
+ '- This is the English version. The full Traditional Chinese text is in llms-full.txt.',
+ `- Licence: the project's own writing is CC BY-SA 4.0 (${LICENSE_URL}); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.`,
+ `- Site: ${ROOT}  Platform: ${BASE}/  Updated: ${TODAY}`].join('\n');
+const sec=(h,items)=>`\n---\n\n# ${h}\n\n`+items.join('\n---\n\n');
+fs.writeFileSync(path.join(docsDir,'llms-full.txt'),
+ HEAD_ZH+NOTES_ZH+`\n- 內容統計：${COUNTS}\n`
+ +sec(`案例（${cases.length}）`,cases.map(c=>txtCase(c,'zh')))
+ +sec(`名詞解釋（${terms.length}）`,terms.map(t=>txtTerm(t,'zh')))
+ +sec(`教學方法（${methods.length}）`,methods.map(m=>txtMethod(m,'zh')))+'\n');
+fs.writeFileSync(path.join(docsDir,'llms-full-en.txt'),
+ HEAD_EN+NOTES_EN+`\n- Contents: ${cases.length} cases, ${terms.length} terms, ${methods.length} teaching methods\n`
+ +sec(`Cases (${cases.length})`,cases.map(c=>txtCase(c,'en')).filter(Boolean))
+ +sec(`Glossary (${terms.length})`,terms.map(t=>txtTerm(t,'en')).filter(Boolean))
+ +sec(`Teaching methods (${methods.length})`,methods.map(m=>txtMethod(m,'en')).filter(Boolean))+'\n');
+fs.writeFileSync(path.join(docsDir,'llms.txt'),
+ HEAD_ZH+NOTES_ZH+`\n\n## 全部內容（純文字，一次讀完）\n\n- [中文全文](${BASE}/llms-full.txt)：${COUNTS}，約 ${Math.round(fs.statSync(path.join(docsDir,'llms-full.txt')).size/1024)} KB\n- [English full text](${BASE}/llms-full-en.txt)：same content in English\n\n## 索引頁\n\n- [案例資料庫](${BASE}/cases.html)\n- [名詞解釋](${BASE}/glossary.html)\n- [教學方法](${BASE}/methods.html)\n- [網站地圖](${BASE}/sitemap.xml)\n\n## 案例\n\n`
+ +cases.map(c=>`- [${c.name}](${BASE}/case/${c.id}.html)：${[c.city,c.year].filter(Boolean).join('・')}`).join('\n')
+ +`\n\n## 名詞解釋\n\n`+terms.map(t=>`- [${t.zh}](${BASE}/term/${t.id}.html)：${trunc(t.short||'',60)}`).join('\n')
+ +`\n\n## 教學方法\n\n`+methods.map(m=>`- [${(m.zh||{}).n||m.id}](${BASE}/method/${m.id}.html)`).join('\n')+'\n');
+const now=TODAY;
 fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>`  <url><loc>${u}</loc><lastmod>${now}</lastmod></url>`).join('\n')+'\n</urlset>\n');
 console.log('gen_static: cases',cases.length,'terms',terms.length,'methods',methods.length,'| total urls',urls.length,'-> '+docsDir);

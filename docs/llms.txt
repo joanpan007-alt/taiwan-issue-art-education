@@ -1,0 +1,247 @@
+# 台灣議題本位藝術與教育平台
+
+> 以議題為入口，收錄台灣社區藝術、社會參與式藝術、公共藝術與藝術教育的實踐案例資料庫，含案例、名詞解釋與教學方法。
+
+- 案例簡介由 AI 自公開報導初步整理、經人工審核，為改寫而非原文照錄；每則案例均附原始來源網址。
+- 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
+- 語言：繁體中文為主；英文版另見 llms-full-en.txt。
+- 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-06
+
+## 全部內容（純文字，一次讀完）
+
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：119 筆案例、86 條名詞、12 種教學方法，約 540 KB
+- [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
+
+## 索引頁
+
+- [案例資料庫](https://joanpan007-alt.github.io/taiwan-issue-art-education/cases.html)
+- [名詞解釋](https://joanpan007-alt.github.io/taiwan-issue-art-education/glossary.html)
+- [教學方法](https://joanpan007-alt.github.io/taiwan-issue-art-education/methods.html)
+- [網站地圖](https://joanpan007-alt.github.io/taiwan-issue-art-education/sitemap.xml)
+
+## 案例
+
+- [打開岡山．記憶的箱子（2.0 展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html)：高雄・2021–2023
+- [記憶的漣漪（高雄氣爆紀念裝置）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k02.html)：高雄・2016–2018
+- [大鼻青年・大林蒲記憶轉運計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k03.html)：高雄・工作坊時間未提及（報導於 2025.12）
+- [《玫好時光》Podcast（大林蒲）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k04.html)：高雄・2024 年 6 月起走進社區；2025 年獲第 60 屆廣播金鐘獎
+- [Jalan-Jalan 移路相伴：高屏地區移動人權特展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k05.html)：高雄・2021–2022
+- [林純用個展《黑湧》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k06.html)：高雄・2023
+- [2021 中洲津餘祭（首屆）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k07.html)：高雄・2021（首屆，4/2–4/5 清明連假）
+- [高雄眷村三部曲](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k08.html)：高雄・2009–2017
+- [牡丹．森里海環境藝術設計營](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k09.html)：屏東・2024（8/26–31，第 7 屆；營隊自 2016 年起）
+- [街事美術館（首場：中正區忠勤里）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k10.html)：台北・2019–2020
+- [城中轉身術（街事美術館 2024）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k11.html)：台北・2024/11/16–2025/3/2
+- [移動的自由：遇見安康平宅最後的風景（興隆社宅公共藝術計畫）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k12.html)：台北・2024（3/8–4/21）
+- [We Are Home：廣慈社宅公共藝術計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k13.html)：台北・2020 啟動；成果展 2025.1.29–2.10
+- [《週日限定風景》移工國際攝影獎特展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k14.html)：台北・2026（9/20–11/29）
+- [「酷共生」性別議題展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k15.html)：台北・2023（7/22–9/17）
+- [亞當計畫（ADAM）藝術家實驗室](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k16.html)：台北・2019（第三屆）、2026（第九屆）
+- [「共織宇宙」太陽能飛行博物館共創](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k17.html)：新北・2026（展期 3/21–9/6；作品標示 2023–2026）
+- [《未來學家：給未來城市的生活練習》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k18.html)：台中・2025（10 月）
+- [補龍計畫（Open, and next 藝想實驗場）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k19.html)：桃園・2026（官方頁面：7/1–8/31；先前報導：6–8 月駐村、9 月台灣設計展）
+- [《共生窗景詩》公共藝術共創工作坊](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k20.html)：桃園・2026（工作坊 6/26、6/28，依報導日期推得）
+- [新住民和移工繪本創作課程（話．畫．看）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k21.html)：新竹・2019
+- [2019 浪漫台三線藝術季（首屆）「有的是時間」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k22.html)：桃園,新竹,苗栗,台中・2019（首屆）
+- [2025 成龍濕地國際環境藝術節「土地親像花」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k23.html)：雲林・2025（4/7–4/27 駐村）
+- [再。嘉義鄉村藝術行動](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k24.html)：嘉義・2022 起（報導稱今年為第 4 年）
+- [澎湖漂流美術館（青年巡守隊淨灘）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k25.html)：澎湖・2025
+- [藝術轉動社區（金門、澎湖）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k26.html)：金門,澎湖・2025（民國 114 年）
+- [花蓮跳浪藝術節「星球爆裂」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k27.html)：花蓮・2024
+- [風格會議 Meeting of Styles（花蓮溝仔尾塗鴉）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k28.html)：花蓮・2024（10 月 19 日起 2 日）
+- [《潮濕的複寫本》街區藝術行動](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k29.html)：基隆・2026（8/22–9/20）
+- [「畫，25」九二一震後埔里展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k30.html)：南投・2024（9/12 記者會，展至 9/30）
+- [官田有妖怪！！！官田的埤塘和傳說（藝術進鄉）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k31.html)：台南・2023–2024
+- [2026 Mattauw 大地藝術季《曲流擺：曾文溪的裏淺山》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k32.html)：台南・2026（9/5–12/6）
+- [藝術域承—社區故事共創計畫《藝耆共舞．客庄日常》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k33.html)：苗栗・2026（115 年度；發表會 9/4）
+- [交會地方・藝駐共創（臺東藝術駐地共創計畫）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k34.html)：台東・2021 起（2021 復返、2022 復返：海洋的節奏、2023 複複返、2024 怎麼絆、2026 伏流）
+- [「交織・故事」展覽（土坂村 Sadiljapan 老屋）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k35.html)：台東・2026（報導 10/29，稱「即日起」展出，展期起訖未提及）
+- [泛‧南‧島藝術祭（高雄市立美術館 2021 夏季大展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k36.html)：高雄・2021（7/17–10/31，依高美館官網新聞稿；2022/5/7–6/26 另有美國華府海外展）
+- [義家藝館（系列）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k37.html)：台北・2014 起（團隊 2014 年進入臺北榮譽國民之家；2016 年起以《義家藝館》為名，每年於國際博物館日發表半日展；GPI 2022 年書評稱為長達 8 年的互動；2019 年於 5/18 發表、適逢義士來臺 65 年）
+- [逆風計畫（誠正中學）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k38.html)：新竹・2017 起（2018/7/12 起在台北辦影像展，展期依台灣好基金會頁面為 7/12–7/30，該頁未標年份）
+- [「聽見上河的聲音」國立故宮博物院非典型教育展（誠正中學）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k39.html)：新竹・2019（12/20–12/29）
+- [原型樂園（Prototype Paradise）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k40.html)：台北,台東・2012 起（2012 年正式開始運作；本平台讀得到的計畫為 2015、2023、2026）
+- [2025 潮芳苑｜看見灘地藝術季（第一屆）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k41.html)：彰化・2025（第一屆，8/9 起）
+- [2026 南迴藝術季「山徑之流」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k42.html)：台東・2026（城市學寫展期 7/1–10/31）
+- [中信新舞臺藝術節公益場——偏鄉學校偶戲創作（夢想家圓夢工程）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k43.html)：宜蘭,新北・2026（9/12 演出）
+- [眾人成莊：中興莊共景行動（中興莊公共藝術民眾參與計畫）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k44.html)：彰化・2026（展覽 5/2–5/31；藝術行動 5/2、3、9、10）
+- [2026 二村開門｜藝術・舞蹈・記憶《未歸的回聲》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k45.html)：雲林・2026（10/31 登場，展期至 11/1；原定 10/24 因颱風延期）
+- [2022 馬祖國際藝術島（第1屆）「島嶼釀」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k46.html)：連江・2022（第1屆）
+- [2022 Mattauw 大地藝術季《曾文溪的一千個名字》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k47.html)：台南,嘉義・2022（10/15–2023/1/29）
+- [大溪大禧（系列）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k48.html)：桃園・2018 年起（系列；已知 2022 年 7/2–7/22、2026 年 7/18 開幕兩屆內容）
+- [寶藏巖「藝居共生」聚落（系列）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k49.html)：台北・聚落主體為 1960–70 年代違建（官網）；2004 登錄歷史聚落、2010-10-02 基金會接管藝術村，持續至今
+- [2024 十六歲正青春藝術節（第10屆·十週年）「築夢」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k50.html)：台南・2024（6/29–8/11；十週年）
+- [石岡媽媽劇團](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k51.html)：台中・2000 年成立（源於 1999 年 921 後差事劇團在石岡、東勢災區的民眾戲劇工作坊）；代表作《梨花心地》為 2021 年 20 周年製作
+- [共創藤牛光之影計畫（大村貢旗社區藤牛裝置）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k52.html)：彰化・2024（報導 2024/11/28）
+- [2019 鹿港今秋藝術節「移住今秋」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k53.html)：彰化・2019（9/14–9/29）
+- [2019 頭城老街文化藝術季（第5屆）「移居。宜居」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k54.html)：宜蘭・2019（7/20 起連兩週末）
+- [這塊土地上不只有我們（華恆明、華伊達、華露莎父女聯展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k55.html)：屏東・2025（中央社 2025-01-23；展至 4/27）
+- [2025 落山風藝術季《看！海口 Hey, Haikou!》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k56.html)：屏東・2025/12/20–2026/3/1
+- [《裹山》Dungku Asang（林介文／Labay Eyong）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k57.html)：花蓮・2021（2020 入圍台新藝術獎；台新獎頁面日期 2021/3/6–3/27）
+- [口湖濱海藝術季（海大 USR 團隊進駐）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k58.html)：雲林・2025（海大團隊 8/18–31 參與第四屆；年份依 2025 臺灣燈會與頁面更新日期推定）
+- [Tnunan 循物而返，相繫共生（武塔國小 × 臺博館南澳泰雅文物特展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k59.html)：宜蘭・2026/10/6 開幕，展至 2027/2/26
+- [流域美學藝術啟動計劃：公司田溪行動（公司田溪微型藝術祭）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k60.html)：新北・課程自 2017 年起；USR 109–111 年度；2023 微型藝術祭（10/28 開幕）、2024 衛星展「海龜海歸1980」（10/13）
+- [雷公火小戲節《戲說雷公火》（關山電光部落）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k61.html)：台東・《戲說雷公火》2013 年起（2023 年第 11 屆）；北藝大 USR 子計畫 107–108、112–113 年度
+- [2018 蘆竹湳好采頭藝術祭（第5屆）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k62.html)：苗栗・2018（第5屆，2/14–3/2）
+- [給平凡人的萬華散策](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k63.html)：台北・2024（1/9–2/25；1/30 中山堂開幕）
+- [記憶‧邊緣——綠島人權藝術季北藝大特展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k64.html)：台東・2020（展期 5/15–9/15）；北藝大 USR Hub 標 2020–2021
+- [《貧窮人的台北》計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k65.html)：台北・2017 年起（2024 春季前導展《轉運站》於當代藝術館、秋季第七屆《白日夢遊》於剝皮寮）
+- [踅，有光ê所在（大隆田生活美學進鄉 2025）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k66.html)：台南・2025（11/8 開幕—12/30，每日 17:00–21:30）
+- [Light Light Light 隆來（大隆田生活美學進鄉 2026）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k68.html)：台南・2026（11 月中旬—12/20）
+- [重返與扎根——南瀛地區影像行動計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k67.html)：台南・2025（成果展 12/5–12/6）
+- [加工廠](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k69.html)：桃園・2003
+- [海市蜃樓：台灣閒置公共設施抽樣踏查計劃](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k70.html)：台北・2010 起（第一集 2010，系列持續）
+- [廢墟影像晶體計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k71.html)：新北・2012 起
+- [寶藏巖泡茶照相館計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k72.html)：台北・2004 起（駐村約 2004–2006；計畫延續至 2008）
+- [鐵甲元帥—龜島](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k73.html)：連江・2012
+- [東亞照明（周育正的交換平台計畫）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k74.html)：台北・2010
+- [五百棵檸檬樹](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k75.html)：新竹・2013 起（2015 檸檬樹種完、獲台北獎；2016 北美館個展）
+- [樹梅坑溪環境藝術行動](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k76.html)：新北・2010–2012（2013 獲第 11 屆台新藝術獎視覺藝術類年度大獎）
+- [植-物新樂園（撒烏瓦知部落）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k77.html)：桃園・2008–2010（獲第 8 屆台新藝術獎視覺藝術類年度大獎）
+- [星濱山共創工作室](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k78.html)：基隆・2017 成立
+- [安魂工作隊：規訓的星系──戰後外省「離散」及「鎮壓」史調查創作計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k79.html)：台北・2019
+- [2025 基隆潮藝術（第 10 屆）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k80.html)：基隆・2025（9/26–10/26）
+- [新北市美術館 三鶯社區共創計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k81.html)：新北・2024（113 年）
+- [2025 台北地景公共藝術計畫「浮島光景」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k82.html)：台北・2025（10/17–11/9）
+- [2024 福爾摩沙北海岸藝術季「濱線測繪」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k83.html)：新北・2024（前導 5 月起；9/28 開幕–10/20，部分延至 11/20）
+- [2026 福爾摩沙北海岸藝術季「潮歌—光火共舞」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k84.html)：新北・2026（7/18–9/27）
+- [2023 浪漫台三線藝術季（第二屆）「Falabidbog 花啦嗶啵」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k85.html)：桃園,新竹,苗栗,台中・2023（6/24–8/27）
+- [2010 成龍濕地國際環境藝術節（首屆）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k86.html)：雲林・2010（4/7–7/25）
+- [2017 成龍濕地國際環境藝術節「愛行動·愛改變」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k87.html)：雲林・2017（第 8 年；4/13–5/7 駐村、5/5 登場）
+- [2022 成龍濕地環境藝術節（疫後回歸）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k88.html)：雲林・2022（9/24 回歸）
+- [2022 南迴藝術季「藝術萌生地」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k89.html)：台東・2022（8/21–11 月底）
+- [2024 南迴藝術季「光之迴境」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k90.html)：台東・2024（8/22 開展）
+- [2025 南迴藝術季（正興部落《成為山的形狀》）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k91.html)：台東・2025
+- [2015 鹿港今秋藝術節（首屆，原名「鹿港藝術節：今秋會」）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k92.html)：彰化・2015（首屆）
+- [2022 鹿港今秋藝術節「洛津那夢 Lók-tin ná bāng」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k93.html)：彰化・2022
+- [2020 基隆潮藝術（第6屆）「海的一日」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k94.html)：基隆・2020（9/25–10/11）
+- [2023 基隆潮藝術（第8屆）「海光介面」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k95.html)：基隆・2023（9/28–10/15）
+- [2023 馬祖國際藝術島（第2屆）「生紅過夏」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k96.html)：連江・2023（第2屆；9 月下旬起）
+- [2025 馬祖國際藝術島（第3屆）「拍楸——你的海洋，我的陸」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k97.html)：連江・2025（9/5–11/16）
+- [頭城老街文化藝術季（第9屆）「藝驛・緣鄉——世界來作客」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k98.html)：宜蘭・第9屆（約 2023，年份待確認）
+- [2021 落山風藝術季「萬種風情」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k99.html)：屏東・2021（12/25–2022/3/1）
+- [2023 落山風藝術季「風的頻率」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k100.html)：屏東・2023（12/15–2024/2/25）
+- [2024 落山風藝術季（山內庸資等）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k101.html)：屏東・2024（12/20–2025/3/2）
+- [2021 PALAFANG 花蓮跳浪藝術節（第1屆）「後花蓮八景」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k102.html)：花蓮・2021（首屆，10月起至2022/1/10）
+- [2022 PALAFANG 花蓮跳浪藝術節（第2屆）「變化球」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k103.html)：花蓮・2022（第2屆，10/22–2023/1/2）
+- [2023 十六歲正青春藝術節（第9屆）青少年扮戲《Detour》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k104.html)：台南・2023（第9屆；扮戲演出 8/11–13）
+- [2025 十六歲正青春藝術節（第11屆）「Real Me 真實的我」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k105.html)：台南・2025（第11屆）
+- [2026 十六歲正青春藝術節（第12年）「Touch 青春的頻率」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k106.html)：台南・2026（第12年）
+- [2023 蘆竹湳好采頭藝術祭（第10屆）「團圓」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k107.html)：苗栗・2023（第10屆，2/5 元宵前）
+- [2020 蘆竹湳好采頭藝術祭「初心」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k108.html)：苗栗・2020（即日起至 4/30）
+- [2013《戲說雷公火》電光部落稻田首演](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k109.html)：台東・2013（戲劇版首演）
+- [2024 中洲津餘祭 2.0](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k110.html)：高雄・2024（高市文化局社造計畫支持）
+- [2026 潮芳苑｜看見灘地藝術季](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k111.html)：彰化・2026（7/26–8/1）
+- [2026 桃園地景藝術節「珍珠海岸」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k112.html)：桃園・2026（7/4–8/30）
+- [2026 香山濕地藝術季「踏走一道波痕 STEP BY STEP」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k113.html)：新竹・2026（10/2–11/1）
+- [東河部落賽夏織女服飾復振（含 2026「從百年回望：賽夏族服飾文化展」）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k114.html)：苗栗・2017 起（2026 新展）
+- [慢島劇團《南薑．香茅．罌粟花》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k115.html)：桃園・2013 起（2026 全本首演，5/8–5/10）
+- [新竹市美術館《百合——直到觸及我們的情感象限》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k116.html)：新竹・2026（5/26–8/2）
+- [「話·畫·看」新住民暨移工母語繪本創作培力計畫（新竹生活美學館）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k117.html)：新竹・2022 起（2026「移工說說畫」7/18）
+- [tamas 起源的路徑——游恩恩 Lihan Umaw 個展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k118.html)：高雄・2026（10/31–12/13）
+- [海筆子（台灣海筆子／海筆子 TENT16-18）帳篷劇](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k119.html)：新北・2004 起
+
+## 名詞解釋
+
+- [議題本位藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html)：定義：以一個具體的社會議題為出發點與核心的藝術創作或計畫，用議題（而非風格或媒材）來界定作品。
+- [社會參與式藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sea.html)：定義：把人與社群的實際參與納為創作一部分、以協作與互動為方法的藝術實踐，過程往往與成品同等重要。
+- [社區藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-art.html)：定義：在特定社區中進行、與居民互動或共同完成的藝術活動。
+- [公共藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/public-art.html)：定義：設置於公共空間、供公眾接觸的藝術；在台灣，公有建築與重大公共工程依法須辦理。
+- [藝術教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-ed.html)：定義：透過藝術的學習與創作培養美感、表達與理解能力的教育，常在學校或社區進行。
+- [教育性藝術計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/pedagogical-art.html)：定義：把教學與教育過程本身當作創作媒介與作品形式的藝術計畫。
+- [策展](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/curation.html)：定義：規劃一檔展覽的工作：訂定主題、挑選作品、安排詮釋與呈現方式。
+- [藝術節與藝術祭](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/festival.html)：定義：在特定期間、多以某個地方為舞台，集中展演、工作坊與活動的藝術活動。
+- [駐村](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/residency.html)：定義：藝術家在一段期間內進駐某地、就地進行研究與創作的機制。
+- [共創／共同創作](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/co-creation.html)：藝術家與參與者一起決定並完成作品，而不是單方面創作。
+- [田野調查](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/fieldwork.html)：走進現場，用觀察、訪談等方式直接蒐集資料。
+- [口述歷史](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/oral-history.html)：請人講述親身經歷並記錄保存，讓一般人的記憶成為歷史資料。
+- [影像發聲](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/photovoice.html)：讓參與者用拍照記錄自己的生活，再一起討論並對外發聲的方法。
+- [Lumbung（共享穀倉）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/lumbung.html)：源自印尼的概念：社群把收成集中保存，再依共同決定分配。
+- [藝術下鄉／藝術進鄉](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-to-village.html)：把藝術活動帶到鄉鎮與偏鄉。「藝術下鄉」常見於縣市政府的巡迴展演，「藝術進鄉」是南藝大一項計畫的名稱。
+- [藝術推廣](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/outreach.html)：把藝術帶給更多一般民眾，增加接觸與欣賞的機會。在台灣的法規與補助中常見，但查到的法規都沒有單獨給出定義。
+- [大地藝術祭](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/land-art.html)：把作品設置在鄉野與地方生活裡，並與居民長期合作的藝術祭。
+- [培力（賦權）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/empowerment.html)：讓人或社區逐步有能力自己提出問題、解決問題。
+- [社會住宅（社宅）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-housing.html)：政府興辦或獎勵民間興辦、專供出租的住宅。
+- [平宅（平價住宅）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/public-housing.html)：政府為低收入戶興建的住宅，台北安康平宅是全國規模最大的一處。
+- [無家者／遊民](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/homeless.html)：泛指露宿街頭或沒有穩定住所的人；現行法規多用「遊民」，民間團體倡議正名為涵蓋更廣的「無家者」。台灣目前尚無專法明確定義。
+- [眷村](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/juancun.html)：國軍及眷屬聚居的社區；許多老舊眷村已依條例改建，近年也以文化保存與活化的形式被重新看見。
+- [榮民](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/veterans.html)：國軍退除役官兵的通稱；政策上由退輔會輔導，社會討論常談到老年照顧與身分認同。
+- [生態博物館](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/ecomuseum.html)：在特定群落或地區的社會、文化與自然環境脈絡中，呈現當地歷史與傳統的跨領域博物館。
+- [裝置（裝置藝術）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/installation.html)：大型、混合媒材的作品，常為特定地點或短暫時間而作，整個空間就是作品。
+- [聲音（聲音藝術）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sound-art.html)：把聲音同時當作媒材和主題的藝術。
+- [大氣世（Aerocene）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/aerocene.html)：藝術家 Tomás Saraceno 發起的計畫，以不依賴氦氣、電池或太陽能板的漂浮雕塑為核心。
+- [文化平權（藝文平權）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/cultural-equity.html)：保障人人平等參與文化的權利，不因身分、地域、年齡等條件而有差異。
+- [九二一地震](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/quake921.html)：1999 年 9 月 21 日發生在台灣中部的大地震。
+- [高雄氣爆（81 氣爆）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/gas-explosion.html)：2014 年 7 月 31 日深夜，高雄因丙烯外洩發生的連環氣爆。
+- [原住民族文化健康站（文健站）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/cultural-health-station.html)：原住民族委員會在部落與都會原住民聚落推動的長者照顧與文化傳承據點。
+- [社會處方（社會處方箋）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-prescribing.html)：由醫療人員把人轉介到藝文、園藝、運動、共餐等社區資源，以促進身心健康。
+- [浪漫台三線](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/romantic-route3.html)：2017 年起推動的客庄地區建設與文化活動計畫，並辦有浪漫台三線藝術季。
+- [藝術家個人創作](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/solo-artist.html)：定義：由藝術家獨立構思與完成、不以居民共同創作為前提的作品（平台用以與參與式實踐對照的分類）。
+- [居民參與（參與的層次）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participation-ladder.html)：定義：描述居民在計畫中參與程度高低的概念；從被告知、被諮詢到共同決定，Arnstein 的「參與階梯」是最常被引用的分…
+- [藝術介入](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-intervention.html)：定義：台灣當代藝術常用語，指藝術進入社會、空間或社區的行動；其用法在學界並不一致。
+- [社區營造](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-building.html)：定義：文建會自 1994 年推行的政策取向，透過居民共同解決生活問題、強化彼此連結來經營社區，常是社區藝術的背景。
+- [美感教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/aesthetic-ed.html)：定義：教育部政策用語，指培育美感素養、引導學習者覺察、探索、感受、認識並實踐美的教育。
+- [原住民族（含部落）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/indigenous.html)：台灣法律上的用語，由原住民族基本法定義；平台的「原住民族文化」議題指涉相關案例。
+- [客庄／客家](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/hakka.html)：客家基本法定義客家人：具客家血緣或淵源且自我認同；「客庄」是常用語，法條沒有定義。
+- [南島語族](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/austronesian.html)：語言學上的分類：臺灣官方認定的 16 個原住民族都屬於南島語族，但他們只是整個南島語族的一部分；臺灣是南島語族分布的最…
+- [自然權利](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/rights-nature.html)：不依賴特定政府或法律、被認為普遍且不可剝奪的權利，與由法律體系賦予的法定權利相對。
+- [海廢（海洋廢棄物）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/marine-debris.html)：漂流、沉積或堆積在海洋與海岸的人為廢棄物；台灣常簡稱海廢，作為環境類藝術的常見素材。
+- [新聞稿](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/press-release.html)：由主辦或執行單位撰寫、提供給媒體的稿件；多篇報導用語相近時，常是同一份新聞稿的轉載。
+- [社區劇場](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-theatre.html)：定義：由居民自己參與、以集體即興發展、不以專業演出為目的的戲劇形式。
+- [遷村](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/relocation.html)：因開發或政策，整個聚落的居民集體搬遷到別處。
+- [都市更新（都更）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/urban-renewal.html)：依法在都市計畫範圍內，重建、整建或維護老舊地區。
+- [新住民](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/new-immigrants.html)：移居台灣定居的外籍與大陸配偶等，其子女稱為新住民二代。
+- [移工](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/migrant-workers.html)：來台從事產業或看護等工作的外籍工作者；政府統計分為產業與社福兩類。
+- [地方記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/local-memory.html)：居民對所在地方的共同回憶：景象、故事與生活方式。
+- [埤塘](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/ponds.html)：過去用來蓄水灌溉的池塘，桃園與台南官田一帶特別多。
+- [廣編稿](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/advertorial.html)：由廣告主出資或提供內容、刊登在媒體上的文章，應與一般新聞區分。
+- [大學社會責任（USR）與社會實踐計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/usr.html)：政府鼓勵大學把師生帶進社區、解決地方問題的計畫；USR 為教育部（高教深耕的一環），另有國科會系統的『人文創新與社會實…
+- [國家文化藝術基金會（國藝會）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/ncaf.html)：定義：1996 年成立的財團法人，依《文化藝術獎助及促進條例》設置，以營造展演環境、獎勵文化藝術事業、提升藝文水準為宗…
+- [白色恐怖／轉型正義](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/transitional-justice.html)：「威權統治時期」指 1945/8/15 至 1992/11/6；轉型正義是民主化後，對過去國家大規模侵害人權所做的平復…
+- [戰地政務](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/battlefield-admin.html)：冷戰時期在金門、馬祖實施的軍事管制體制，由軍方統管行政，1992 年解除。
+- [閩東語（馬祖話）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/eastern-min.html)：通行於馬祖的在地語言，屬閩東語，已列入十二年國教本土語文課程。
+- [限地製作（場域特定藝術）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/site-specific.html)：為某個特定地點量身創作、與該地點不可分離的藝術；移到別處意義就會改變。
+- [社頭](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/shetou.html)：大溪遶境慶典中，居民依同行業或地緣自發組成的表演團體，各有獨特藝陣。
+- [做十六歲](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/coming-of-age.html)：台南府城特有的成年禮：十六歲向七娘媽祭拜，象徵轉大人。
+- [民眾劇場／被壓迫者劇場](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/peoples-theatre.html)：定義：源自巴西波瓦（Augusto Boal）的參與式劇場取向，打破舞台與觀眾的界線、讓民眾成為行動者。
+- [參與式藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-art.html)：定義：以觀眾／群眾的介入與互動本身構成作品的藝術，觀眾從旁觀者轉為藝術家的合作者。
+- [新類型公共藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/new-genre-public-art.html)：定義：強調社區參與、以人為本、重視過程的公共藝術取向，一詞源自 1995 年《量繪形貌：新類型公共藝術》一書所彙整、七…
+- [關係美學](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/relational-aesthetics.html)：定義：法國藝評家布里歐於 1998 年提出的概念，把「與觀眾建立關係」的作品視為一種特殊藝術類別，讓非藝術的社會行為成…
+- [作者論・中介・去作者（藝術家角色）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/artist-roles.html)：定義：呂佩怡用來描述社會參與藝術中藝術家位置的三種角色——作為主體的「作者論」、作為轉化介面的「中介」，以及退居幕後的…
+- [藝術/社會（由「藝術←→社會」轉向）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-society-turn.html)：定義：呂佩怡提出的概念轉變——藝術與社會的關係，從把兩者視為各自獨立、彼此往來的「藝術←→社會」，轉向視藝術為社會內部…
+- [伺服機動（Servo Motor）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/servo-motor.html)：定義：藝評家陳泰松用來比喻藝術家社會角色的詞——把藝術家視為對社會體制進行干預的「裝置」的操作者，藉以創造新的社會關係。
+- [感性田野](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sensory-field.html)：定義：藝術家陳界仁提出的說法，把「不可能」視為想像、創造與行動實踐的起點，用以思考身處社會內部的藝術家如何不同於社會中…
+- [地域策展／閒置空間活化](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/place-activation.html)：定義：以一塊地域、或一處閒置、廢棄的空間為對象的藝術工作——從田野踏查、紀錄、個人創作，到用策展把空間重新組織、活化。
+- [文化藝術獎助及促進條例](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/culture-arts-act.html)：定義：文化部主管的文化藝術基本法制（法規代碼 H0170006，民國 110 年 5 月 19 日修正），以獎助文化藝…
+- [文化創意產業發展法](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/cci-development-act.html)：定義：文化部主管的文創產業基本法（法規代碼 H0170075，民國 112 年 5 月 31 日修正），以促進文化創意…
+- [藝術教育法](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/arts-education-act.html)：定義：教育部主管的藝術教育基本法制（法規代碼 H0170037，民國 104 年 12 月 30 日修正），以培養藝術…
+- [應用劇場](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/applied-theatre.html)：把戲劇用在傳統劇場之外的特定對象與場域、以達成教育或社會目的的統稱，常涉及與觀眾的互動。
+- [一人一故事劇場](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/playback-theatre.html)：觀眾說出自己的真實故事，演員與樂師即興當場演回給他／她看的互動劇場形式。
+- [論壇劇場](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/forum-theatre.html)：波瓦發展的互動劇場：先演一段有壓迫情境的戲，再讓觀眾喊停、上場替換角色、演練不同的解決方式。
+- [行動主義藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/artivism.html)：art（藝術）與 activism（行動主義）的合成詞，指以藝術作為社會與政治改變手段的混合實踐。
+- [創意地方營造](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/creative-placemaking.html)：跨部門夥伴以藝術與文化為核心，策略性地形塑一個地方的實質與社會樣貌的社區發展取向。
+- [藝術與健康](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/arts-and-health.html)：把藝術參與與藝術治療用於促進個人與群體身心健康與福祉的跨領域實踐。
+- [教學藝術家](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/teaching-artist.html)：兼具藝術家與教育者雙重身分、能帶領各種人在藝術中學習的專業工作者。
+- [藝術本位研究](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/arts-based-research.html)：把藝術創作當成研究工具本身的一種研究取向，而不只是用藝術呈現研究結果。
+- [參與式行動研究](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-action-research.html)：受問題影響的社群成員親自參與、邊研究邊行動、以改變處境為目的的研究取向。
+- [地方本位教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/place-based-education.html)：以在地社區與環境為起點來教各科概念、並培養學生成為在地行動公民的教育取向。
+- [參與式影像](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-video.html)：由一個群體或社區自己拍自己的影片、藉製作過程發聲與培力的參與式媒體方法。
+- [社會設計（參與式設計）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-design.html)：把設計方法用來處理複雜社會問題、以社會效益而非商業利益為優先的設計取向。
+- [批判教育學](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/critical-pedagogy.html)：把批判理論用到教育上的教育哲學與運動，主張教學應喚起「批判意識」、朝解放與社會正義前進。
+- [文化民主](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/cultural-democracy.html)：主張人人都有參與、創造文化的權利，重視由下而上的多元文化表達，而非只把既有藝術「普及」給大眾。
+
+## 教學方法
+
+- [口述歷史與物件敘事](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html)
+- [Photovoice／影像自述](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/photovoice.html)
+- [社區劇場與集體即興](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/theatre.html)
+- [聲音採集與聲音地景](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/sound.html)
+- [在地素材與廢棄物再製](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html)
+- [走讀、地圖與感知資料庫](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/walk.html)
+- [以現成文件與文物當提問起點](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/document.html)
+- [跨世代共作](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/intergen.html)
+- [在歷史現場與軍事遺構裡創作](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/site.html)
+- [共食共作：以餐桌與食物凝聚關係](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/food.html)
+- [在地職人與耆老當老師：以活工藝共作](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/craft.html)
+- [地域策展：把一處閒置空間或一塊地方變成作品現場](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/placecuration.html)
