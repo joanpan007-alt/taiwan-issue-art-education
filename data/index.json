@@ -1,18 +1,18 @@
 {
-  "extracted_at": "2026-12-05T03:24:17.443Z",
-  "platform_version": "1796438515-987d",
-  "source": "slug WWMo1NHxCjhQiLoFkzaJmp (UUID eef2679d-2fd9-4781-909a-9514225326a3)",
+  "extracted_at": "2026-12-06T03:24:52.231Z",
+  "platform_version": "1796526625-b2f5",
+  "source": "slug WWMo1NHxCjhQiLoFkzaJmp / UUID eef2679d-2fd9-4781-909a-9514225326a3",
   "counts": {
-    "cases.json": 119,
-    "terms.json": 86,
-    "methods.json": 12,
-    "series.json": 26,
-    "dims.json": 7,
-    "case_en.json": 119,
-    "terms_en.json": 86,
-    "sources.json": 128,
-    "sources_en.json": 128,
-    "ui_dict.json": 243
+    "cases": 122,
+    "terms": 86,
+    "methods": 12,
+    "series": 26,
+    "dims": 7,
+    "case_en": 122,
+    "terms_en": 86,
+    "sources": 128,
+    "sources_en": 128,
+    "ui_dict": 244
   },
-  "note": "線上平台才是真實來源；此處所有檔案皆為其副本。"
+  "note": "線上平台才是唯一真實來源；本處資料為其副本。"
 }

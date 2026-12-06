@@ -7,11 +7,11 @@
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
 - Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-06
-- Contents: 119 cases, 86 terms, 12 teaching methods
+- Contents: 122 cases, 86 terms, 12 teaching methods
 
 ---
 
-# Cases (119)
+# Cases (122)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -465,11 +465,11 @@ Verified: besides Islands of Museums and CNA, two pages of the project website a
 - Team / organiser: Participating artists include Hsu Yung-hsu, Chiu Cheng-hung, Tseng Ling-li and Peng Kuan-chieh (the organizer's report does not state this explicitly)
 
 ### Summary
-We Are Home is a public art project at the Guangci social housing estate, launched in 2020, with a results exhibition from 29 January to 10 February 2025 at the Guangci estate in Xinyi District.
+“We Are Home” is a public art project at the Guangci social housing estate in Xinyi District, launched in 2020 by the Taipei City Government’s Department of Urban Development, planned by Helei Art and curated by Wu Hui-chen. The estate has more than 1,500 households, and the project set out to use art to build residents’ sense of home and their ties with one another.
 
-The project builds relationships among residents through long-running series of workshops (private kitchens, book and recipe swaps, social prescriptions and more) and 18 installations; the report lists a private-kitchen project for women’s centre clients, herbal healing and a community garden, and a community flag co-created by residents.
+Long-running workshop series (private kitchens, book and recipe swaps, social prescriptions and more) built relationships among residents; the report lists a private-kitchen project for women’s centre clients, herbal healing and a community garden, and a community flag co-created by residents. More than 200 workshops were held before the exhibition. “Migration Museum” was a collaboration involving German artist Florian Claar, Lim Giong and others: the curatorial team interviewed more than ten residents to gather their dreams, and Lim Giong made sound work from the interview recordings.
 
-Another work draws on the dreams told by more than ten residents.
+The results exhibition ran from 29 January to 10 February 2025, showing 18 installations, some permanent and some temporary.
 
 ### What the sources say
 The report lists a private-kitchen project for women's center clients, herbal healing and a community garden, a community flag made together by residents, and works drawn from the dreams of more than ten residents told in interviews.
@@ -481,13 +481,17 @@ The project uses everyday, ongoing activities such as private kitchens, book and
 - Use everyday, ongoing activities such as private kitchens and book and recipe swaps so residents build relationships before artworks.
 - Turn the dreams residents tell into material for the work.
 - Have residents co-create a community flag so the work belongs to everyone.
+- Interview residents and gather their dreams and stories as the starting point of a work.
+- Give the interview recordings to a musician to turn into sound work people can listen to.
 
 ### Verification note
-Verified: besides Yahoo/Yam, CNA (2025-01-10) reported the 'We Are Home' public-art results show for the Guangci social housing, corroborating the site, curation by He Lei Art (Wu Hui-chen), 18 installations plus the 'Museum of Migration', over 200 community workshops before the show, and residents' stories as material; specific strands such as the private kitchen, book/recipe swaps and 'social prescriptions' rest on the original report.
+Verified: besides Yahoo/Yam, CNA (2025-01-10) reported the 'We Are Home' public-art results show for the Guangci social housing, corroborating the site, curation by He Lei Art (Wu Hui-chen), 18 installations plus the 'Museum of Migration', over 200 community workshops before the show, and residents' stories as material; specific strands such as the private kitchen, book/recipe swaps and 'social prescriptions' rest on the original report. Added on 6 Dec 2026: the official Taipei social-housing public art site and Radio Taiwan International support the 2020 launch by the city’s urban development department, curator Wu Hui-chen, execution by Helei Art, and the dream interviews behind “Migration Museum”.
 
 ### Sources (original titles and links)
 - 台北最大社宅公共藝術 5 亮點打造千戶共居烏托邦（Yahoo 奇摩新聞）: https://n.yam.com/Article/20250129887982
 - 『We Are Home：廣慈社宅公共藝術成果展』（中央社，2025-01-10，王寶兒）：佐證廣慈社宅、禾磊藝術吳慧貞策展、18 組裝置與『遷徙博物館』、展前逾 200 場社區工作坊、居民故事為創作素材: https://www.cna.com.tw/news/acul/202501100350.aspx
+- XY01-T06《遷徙博物館》作品頁（臺北市社會住宅公共藝術資訊平台，官方）: https://artsh.gov.taipei/base/2347/
+- 台北最大規模社宅公共藝術開展 打造新廣慈人「家」的認同感（中央廣播電臺，江昭倫，2025-01-10，LINE TODAY 轉載）: https://today.line.me/tw/v3/article/oqQRBwo
 
 ---
 
@@ -498,31 +502,35 @@ Verified: besides Yahoo/Yam, CNA (2025-01-10) reported the 'We Are Home' public-
 - Team / organiser: National Theater & Concert Hall "2026 Autumn Arts Festival" and the One-Forty International Migrant Photography Award; migrant worker photographers from Indonesia, Vietnam, the Philippines and Thailand working in Taiwan
 
 ### Summary
-The Sunday-Only Scenery international migrant-worker photography award has run since 2019; 2026 is its 7th edition. Based on Photovoice theory, it is exhibited at the National Theater and Concert Hall for the first time. The special exhibition is at Gate 2 of the National Theater, from 20 September to 29 November 2026, free, daily 12:00–20:00.
+The Sunday-Only Scenery international migrant-worker photography award has run since 2019 and has gathered more than 13,000 works over the years. The 7th edition in 2026 was planned jointly by the National Theater and Concert Hall and One-Forty, the first time it was shown there. The special exhibition at Gate 2 of the National Theater ran from 20 September to 29 November 2026, free, daily 12:00–20:00.
 
-It shows works by migrant workers in Taiwan who recorded their own lives with phones or cameras; the photographers decide what to shoot and how they want to be understood. The exhibition starts from the question “what if you had only one day off a month”, and entries came from migrant workers from Indonesia, Vietnam, the Philippines and Thailand.
+Based on Photovoice theory, the award has migrant workers in Taiwan record their own lives with phones or cameras; the photographers decide what to shoot and how they want to be understood, and write their stories in their mother tongues. The call started from the question “what if you had only one day off a month” and covered workers from Indonesia, Vietnam, the Philippines and Thailand; after a jury chose the winners, the works were curated into an exhibition.
 
-It presents the 2026 winners and selections from past years in three parts — “Limited Space | Survival Mission”, “Limited Time | Soul Relaxation” and “Limited Self | Becoming Yourself” — with themes of labour, diaspora, identity and memory, and ends with a planned “migrant issues reading list”.
+It presented the 2026 winners and selections from past years in three parts — “Limited Space | Survival Mission”, “Limited Time | Soul Relaxation” and “Limited Self | Becoming Yourself” — with themes of labour, diaspora, identity and memory, ending with a “migrant issues reading list”.
 
 ### What the sources say
 The report says the award has run since 2019, 2026 is its seventh edition, it is based on Photovoice theory, and this is its first showing at the National Theater & Concert Hall. The show presents the 2026 winners and selections from past years, with entries from migrant workers from Indonesia, Vietnam, the Philippines and Thailand; it has three sections (Limited Space | Survival Mission, Limited Time | Relaxing the Mind, Limited Self | Becoming Yourself), covers labor, diaspora, identity and memory, and ends with a reading list on migrant-worker issues. Open daily 12:00–20:00.
 
 ### Takeaways for teaching
-This is a representative Photovoice case: migrant workers decide what to photograph and how they want to be seen, while the award only provides a frame and one question (what if you had only one day off a month). For teachers who want learners to “hold the voice”, it is the cleanest model: the facilitator poses the question and participants answer for themselves.
+This is a representative Photovoice case: migrant workers decide what to photograph and how they want to be seen, while the award provides a frame and one question (what if you had only one day off a month). Note: workers are the photographers and writers; reports do not say whether they took part in selection or installation.
 
 ### Techniques
 - The facilitator poses only one question (what if you had only one day off a month) and participants decide what to shoot.
 - Use phones or cameras so participants record their own lives instead of being photographed by others.
 - Curate the works in thematic zones and end the show with a reading list.
+- Ask photographers to write the story behind each photo in their mother tongue.
 
 ### Verification note
-Previously confirmed by human review (October 2026). A LINE TODAY report and Marie Claire both mention the NTCH–One-Forty collaboration, but the dates, venue and edition number still rest on one source; the Vogue and NCAF pages could not be read.
+Previously confirmed by human review (October 2026). A LINE TODAY report and Marie Claire both mention the NTCH–One-Forty collaboration, but the dates, venue and edition number still rest on one source; the Vogue and NCAF pages could not be read. Added on 6 Dec 2026: CNA and two VERSE articles mean the dates, venue, edition number, three sections and the partnership are now supported by several sources.
 
 ### Sources (original titles and links)
 - 《週日限定風景》攝影特展報導（Marie Claire）: https://www.marieclaire.com.tw/lifestyle/art/96336
 - 兩廳院秋天藝術節報導（LINE TODAY，發布單位未確認）: https://today.line.me/tw/v3/article/2Dq6BEP
 - 2025 移民工文化節報導｜One-Forty×全家、移民工以「文化職人」身份參與（台灣英文新聞 Taiwan News）: https://www.taiwannews.com.tw/zh/news/6262350
 - 〈零錢捐催生文化力量 移民工從「勞動者」走向「文化職人」〉逾 4 萬人次（蕃新聞）: https://n.yam.com/Article/20251218344837
+- 移工國際攝影展出第一人稱影像作品 首進兩廳院（中央社，吳欣紜，2026-09-22）: https://www.cna.com.tw/news/ahel/202609220188.aspx
+- 觀景窗後的週日自白：國家兩廳院攜手 One-Forty《週日限定風景》（VERSE，2026-09-23）: https://www.verse.com.tw/article/one-forty-autumn-festival-2026
+- 移工國際攝影獎走進兩廳院，專訪王統生與陳凱翔（VERSE，許弼善，2026-11-20）: https://www.verse.com.tw/article/ntch-one-forty-sunday-scenery
 
 ---
 
@@ -533,28 +541,32 @@ Previously confirmed by human review (October 2026). A LINE TODAY report and Mar
 - Team / organiser: Museum of National Taipei University of Education; 11 artists and groups including Liu Yu and Lee Mao Huan
 
 ### Summary
-“Cool Symbiosis” is a gender-themed exhibition at the MoNTUE (Museum of National Taipei University of Education) from 22 July to 17 September 2023.
+“Cool Symbiosis” (Co-becoming(s)) was a gender-themed exhibition at MoNTUE (Museum of National Taipei University of Education) from 22 July to 17 September 2023, curated by Lin Cheng-Wei. Drawing on the biological theory of endosymbiosis and on queer theory, it hoped visitors would come to understand and accept sexual minorities through the diversity of life and gender.
 
-Eleven groups of artists worked with scientists and other actors, using stories of biodiversity and gender diversity to help visitors understand and accept sexual minorities.
+The curator worked with 11 artist units along with scientists and other actors. The works took many forms: Ku Kuang-Yi’s termite project made with an entomologist; transpossum’s work brewing wine with purple fluorescent yeast; Chang Chen-Shen’s piece combining pig organ specimens and dental-implant images; and a semi-documentary interviewing people whose jobs involve other species.
 
-The report says the show hopes visitors will come to know the many dimensions of biology and gender.
+The programme included guided tours, talks and a participatory plant workshop led by artist Chuang Chih-Wei, and closed with a spirit send-off ritual for a work built around a Facebook account.
 
 ### What the sources say
 The report says the exhibition hopes audiences will come to see the diversity of biology and gender.
 
 ### Takeaways for teaching
-This show has no community participation; it is an issue exhibition meant to help visitors understand and accept. But it models using “biodiversity” as an analogy for “gender diversity”, placing a sensitive issue in more neutral scientific language — one way in for teachers discussing gender. Note: it is curation-led, not participatory.
+The exhibition introduces gender issues through artists’ works and models using biodiversity to understand gender diversity, placing a sensitive topic in more neutral scientific language, one way into discussing gender. Note: it is led by curating and artists’ work; although there was a participatory workshop, the sources record no community co-creation of exhibits.
 
 ### Techniques
 - Use “biodiversity” as an analogy for “gender diversity”, putting a sensitive issue into more neutral scientific language.
 - Pair artists with scientists and other actors and use stories rather than lectures to introduce visitors to the topic.
+- Make work with living or biological materials such as termites and yeast so visitors can see the diversity of life in real things.
+- Add talks and a participatory workshop alongside the show so visitors can discuss and make.
 
 ### Verification note
-Verified: besides PTS, Taiwan News reported the MoNTUE show 'Queer-Symbiosis' with 11 artist groups, and the Taiwan Contemporary Art Archive and C-LAB magazine also document it, so the core (MoNTUE, 11 groups, gender/biodiversity themes) is corroborated across sources.
+Verified: besides PTS, Taiwan News reported the MoNTUE show 'Queer-Symbiosis' with 11 artist groups, and the Taiwan Contemporary Art Archive and C-LAB magazine also document it, so the core (MoNTUE, 11 groups, gender/biodiversity themes) is corroborated across sources. Added on 6 Dec 2026: the museum’s own page and Shopping Design support curator Lin Cheng-Wei, the dates, the 11 artist units and the works.
 
 ### Sources (original titles and links)
 - 「酷共生」性別議題展報導（公視新聞網）: https://news.pts.org.tw/article/647290
 - 『酷共生』性別議題展（台灣英文新聞）：佐證北師美術館邀 11 組藝術家舉辦『酷共生』；另有台灣當代藝術資料庫、C-LAB 雜誌等紀錄: https://www.taiwannews.com.tw/ch/news/4974474
+- Co-becoming(s)《酷共生》展覽頁（北師美術館官網，英文版）: https://montue.ntue.edu.tw/en/?p=4154
+- 北師美術館《酷共生》開展！集結 11 組藝術家（Shopping Design，Szuan Chen，2023-07-24，LINE TODAY 轉載）：策展人、藝術家名單、作品與活動: https://today.line.me/tw/v3/article/Gg1BrE8
 
 ---
 
@@ -565,11 +577,11 @@ Verified: besides PTS, Taiwan News reported the MoNTUE show 'Queer-Symbiosis' wi
 - Team / organiser: Taipei Performing Arts Center (curator River Lin); 2019: 12 artists from 12 countries; 2026: 7 artists from Indonesia, Vietnam, Hong Kong, the Philippines, Australia, Japan and Taiwan
 
 ### Summary
-The Asian Contemporary Performance Network assembly (ADAM) has been an international artist residency and exchange platform run by the Taipei Performing Arts Center since 2017. The 2019 report says its theme was “community (and) art”, concerned with the social turn of contemporary art.
+The Asian Contemporary Performance Network assembly (ADAM) has been an international artist residency and exchange platform run by the Taipei Performing Arts Center since 2017, curated by River Lin. A 2019 report says its theme was “community (and) art”, concerned with the social turn of contemporary art.
 
-In 2019 (the 3rd edition), 12 international artists were in residence in Taipei for about four weeks (from 22 July), visiting communities such as LGBTQ people, migrant workers, homeless people and Indigenous peoples; sites included the Longshan Temple area in Wanhua and the Dadaocheng Theatre.
+In 2019 (the 3rd edition), 12 international artists were in residence in Taipei for about four weeks (from 22 July), visiting communities such as LGBTQ people, migrant workers, homeless people and Indigenous peoples; sites included the Longshan Temple area in Wanhua and the Dadaocheng Theatre. In 2026 (the 9th edition) the Artist Lab was guest-curated by Lee Ming-chen and Filipino artist Ness Roque under the theme “Laundry Days”: seven artists went to Manila in August, then were in residence in Taipei from 5 to 18 October, with city walks.
 
-The 2019 annual meeting ran 15–18 August. In 2026 (the 9th edition) it became a Manila–Taipei two-city residency under the theme “Relations Pending, Art Unfinished”, held in Taipei on 15–18 October around the concept of a “laundry day”, with city walks.
+The 2019 annual meeting ran 15–18 August. The 2026 edition, themed “Holding Situationships”, was held in Taipei on 15–18 October in three strands: Artist Lab, new-work exploration, and exchange and forum. The curator says at least 12 lines of work from past editions later went on to full production or independent presentation.
 
 ### What the sources say
 The 2019 report says the theme was "Community (and) Art", concerning the social turn in contemporary art; the residency began July 22 for four weeks and the annual meeting ran August 15–18. The 2026 official pages say the 9th edition is held every two years (since 2025) with three strands (Artist Lab, New Work Exploration, Exchange & Forum), runs October 15–18, uses the concept of "Laundry Days", and includes city walks in Taipei (Chiang Kai-shek Memorial Hall, National Palace Museum, Shung Ye Museum of Formosan Aborigines, Machangding Memorial Park, etc.).
@@ -581,9 +593,10 @@ This is an international exchange and residency platform for artists; communitie
 - During the residency, have artists visit different communities and then present and exchange at the annual meeting.
 - Divide the residency into units such as an artists’ lab, new-work exploration, and exchange and forum.
 - Use city walks (such as Chiang Kai-shek Memorial Hall and the National Palace Museum) to help artists get to know the place.
+- Arrange short one-to-one meetings between artists and curators (15 minutes each) so they can get to know each other.
 
 ### Verification note
-Previously confirmed by human review (October 2026). The 2019 year and third-edition status are corroborated by Taiwan News and a Global Gender report; the 2026 edition is described by Taipei Performing Arts Center and National Performing Arts Center pages, which differ slightly in detail.
+Previously confirmed by human review (October 2026). The 2019 year and third-edition status are corroborated by Taiwan News and a Global Gender report; the 2026 edition is described by Taipei Performing Arts Center and National Performing Arts Center pages, which differ slightly in detail. Added on 6 Dec 2026: the Liberty Times and Savor Lifestyle support the 2017 founding, the 9th-edition theme, the seven artists and the October residency in Taipei; both likely draw on the same material from the centre.
 
 ### Sources (original titles and links)
 - 「亞當計畫」報導（台灣英文新聞，2019）: https://www.taiwannews.com.tw/zh/news/3755791
@@ -591,6 +604,8 @@ Previously confirmed by human review (October 2026). The 2019 year and third-edi
 - 2026 亞當計畫（ADAM）（臺北表演藝術中心）: https://tpac.org.taipei/adam
 - 2026 亞當計畫（ADAM）文章（表演藝術評論台，國家表演藝術中心）: https://par.npac-ntch.org/tw/article/doc/HN95XA4OAW
 - Curated Relations: East Asian Collaborative Models in Contemporary Performance（OnCurating）: https://on-curating.org/issues/issue-61/issue-61-reader/curated-relations-east-asian-collaborative-models-in-contemporary-performance.html
+- 北藝中心第9屆亞當計畫登場「關係待確，藝術未滿」串起亞洲藝術網絡（自由時報，董柏廷，2026-10-16）: https://art.ltn.com.tw/article/paper/1774654
+- 北藝中心2026亞當計畫登場！以藝術家為核心（品味風，2026-10-16；與上篇應出自同一主辦資料）: https://www.savorlifestyle.com/20261016-1/
 
 ---
 
@@ -603,9 +618,9 @@ Previously confirmed by human review (October 2026). The 2019 year and third-edi
 ### Summary
 “Weaving the Universe Together” is a 2026 exhibition at the New Taipei City Art Museum (Yingge), on view 21 March – 6 September, with works dated 2023–2026. “Museum of Solar Flight” is an important extension project of the show, combining art-making, environmental thinking and public participation.
 
-Members of the public collectively collaged and painted recycled plastic bags to help make a floating sculpture that rises with solar heat. The report says the project has developed since 2007 and been carried out in more than 30 countries, and this is its first time in Taiwan; the work belongs to the artist’s Aerocene project, and the Taiwan version includes works by Taiwanese participants as well as results previously shown in Thailand and Korea.
+Members of the public collaged and painted recycled plastic bags together to help make a floating sculpture that rises with solar heat. Through a community college the museum linked schools and community groups in the Sanxia, Yingge, Tucheng and Shulin area; according to a report, 8 schools, 6 community groups and residents joined, with 26 workshops and nearly 800 members of the public, teachers and students. The project has developed since 2007, has been carried out in more than 30 countries, was in Taiwan for the first time, and belongs to the artist’s Aerocene project.
 
-The museum also held lift-off experiments, and the work was shown in the “Weaving the Universe Together” exhibition.
+A lift-off experiment was held in April 2026 around the museum’s first anniversary. The work was also shown in the exhibition; the Taiwan version includes works by Taiwanese participants and results previously shown in Thailand and Korea.
 
 ### What the sources say
 The report says the project has developed since 2007 and been carried out in more than 30 countries, and that this is its first time in Taiwan. The museum's page calls it an important extension of the exhibition, combining artistic creation, environmental thinking and public participation; exhibition coverage says the work belongs to the artist's Aerocene project, and the Taiwan version includes works by Taiwanese participants and results from earlier showings in Thailand and Korea.
@@ -617,9 +632,10 @@ The project uses “open source — everyone makes one big thing that flies” a
 - Use “everyone makes one big thing that flies” as the draw: low threshold, high sense of achievement.
 - Collage and paint with recycled plastic bags together, turning everyday waste into shared material.
 - Hold lift-off experiments beyond the exhibition so the work really takes off.
+- Use a community college to link schools and groups, building one large work over many workshops.
 
 ### Verification note
-Previously confirmed by human review (October 2026). The newly added museum page, Marie Claire, Yam and the international project page agree on the work's name, exhibition dates, citizen co-creation and the project's 2007 origin; no source describes the Taiwan co-creation process in detail.
+Previously confirmed by human review (October 2026). The newly added museum page, Marie Claire, Yam and the international project page agree on the work's name, exhibition dates, citizen co-creation and the project's 2007 origin; no source describes the Taiwan co-creation process in detail. Added on 6 Dec 2026: a UDN report on the lift-off and NOWnews add the scale of the Taiwan co-creation (26 workshops, nearly 800 people; those figures come from UDN only).
 
 ### Sources (original titles and links)
 - 新北市美術館「共織宇宙」報導（聯合新聞網）: https://udn.com/news/story/7266/9390560
@@ -627,6 +643,8 @@ Previously confirmed by human review (October 2026). The newly added museum page
 - 托馬斯．薩拉切諾「共織宇宙」（Marie Claire 台灣）: https://www.marieclaire.com.tw/lifestyle/art/92457
 - 「共織宇宙」展覽報導（Yam 天空新聞，2026-03-21）: https://n.yam.com/Article/20260321717541
 - Museo Aero Solar（Buckminster Fuller Institute，國際計畫介紹）: https://www.bfi.org/?p=7114
+- 回收塑膠袋變身大型飛行裝置 800新北市民共創「太陽能飛行博物館」（聯合新聞網，陳宛茜，2026-04-26）: https://udn.com/news/story/7323/9465023
+- 新北美特展即將登場 結合藝術與永續行動 共創太陽能飛行計畫（NOWnews，2026-03-19）: https://www.nownews.com/news/6797753
 
 ---
 
@@ -637,31 +655,36 @@ Previously confirmed by human review (October 2026). The newly added museum page
 - Team / organiser: Curated by Haobanshe; 9 artists and groups including Wei Chao-yi, Liu Kai-chen, Chang Cheng-chun, Hsu Chia-chen and Wei Theatre
 
 ### Summary
-Futurists: Living Exercises for Future Cities is public art shown in October 2025 at the Beitun social housing and the Wuqi Sanmin social housing.
+“Futurists: Living Exercises for Future Cities” was the results exhibition of Phase 2 of Taichung’s social-housing public art programme, organised by the city’s Housing Development and Engineering Office and carried out by the social enterprise Haobanshe, shown at the Beitun and Wuqi Sanmin social housing from 17 to 26 October 2025.
 
-Residents provided old photos and life stories, a theatre workshop invited them to talk about “moving house”, and spaces not usually open to the public, such as the rooftop and mailbox areas, were opened.
+Nine artist units first lived in the housing to do fieldwork; the works included installation, performance, video, a play-reading workshop and an exploration map. Residents provided old photos and life stories, a theatre workshop invited them to talk about “moving house”, and spaces not usually open, such as the rooftop and mailbox areas, were opened; some residents also recorded daily life with small cameras the artists provided, and the footage was edited into a film.
 
-The source for this case is a critical essay by the curator, who questions measuring community empowerment by KPIs and asks what public art leaves residents after the project ends.
+Workshops during the run included play reading and family crafts. A critical essay by the curator questions measuring community empowerment by KPIs and asks what public art leaves residents after the project ends.
 
 ### What the sources say
 This is a critical essay by a curator. The author questions measuring community empowerment by KPIs and asks what the public art will leave residents after the project ends.
 
 ### Takeaways for teaching
-The source is the curator’s own critical essay, which asks the question an educator should ask: once the project ends and the KPIs come down, what does public art leave residents? A reminder for anyone running community projects: do not treat “how many events, how many people” as proof of empowerment.
+The curator’s own critical essay asks the question an educator should ask: once the project ends and the KPIs come down, what does public art leave residents? A reminder for anyone running community projects: do not treat “how many events, how many people” as proof of empowerment.
 
 ### Techniques
 - Ask residents to provide old photos and life stories as material for the work.
 - Use a theatre workshop to invite residents to talk about “moving house” and voice a shared experience.
 - Open spaces not normally accessible, such as the rooftop and mailbox areas, so residents see their community in a new way.
 - At the end of a project ask: setting KPIs aside, what is left for residents?
+- Hand residents small cameras to record daily life, then edit the footage into a film.
+- Use play reading, board games, songs and other forms to give residents’ stories different outlets.
 
 ### Verification note
-Confirmed: besides The Reporter's on-site critique, an official Taichung City (Housing Development Engineering Office) news release (2025-10-18) and the Artemperor exhibition page independently corroborate the core facts — organized by the Taichung City Housing Development Engineering Office, curated and run by Haobanshe, shown at Beitun and Wuqi Sanmin social housing, 17-26 Oct 2025, 9 artists/groups, with artists doing prior in-residence fieldwork — matching The Reporter, so it is upgraded to confirmed. The resident-participation details (old photos and life stories, a theater/script-reading workshop on 'moving house', opening rooftops and mailbox areas) still rest mainly on The Reporter alone. (Daily source expansion, 2026-11-14)
+Confirmed: besides The Reporter's on-site critique, an official Taichung City (Housing Development Engineering Office) news release (2025-10-18) and the Artemperor exhibition page independently corroborate the core facts — organized by the Taichung City Housing Development Engineering Office, curated and run by Haobanshe, shown at Beitun and Wuqi Sanmin social housing, 17-26 Oct 2025, 9 artists/groups, with artists doing prior in-residence fieldwork — matching The Reporter, so it is upgraded to confirmed. The resident-participation details (old photos and life stories, a theater/script-reading workshop on 'moving house', opening rooftops and mailbox areas) still rest mainly on The Reporter alone. (Daily source expansion, 2026-11-14) Added on 6 Dec 2026: the project website and a Watchmedia report support residents’ video recording, their stories and the workshop schedule; the old photos and mailbox area are still only in The Reporter.
 
 ### Sources (original titles and links)
 - 《未來學家》公共藝術展評論（報導者，2026.1）: https://www.twreporter.org/a/photo-exhibition-public-art-social-housing-futurist-taichung
 - 開啟城市生活新想像 台中市社會住宅公共藝術計畫成果展《未來學家》開展（臺中市政府住宅發展工程處市政新聞，2025-10-18）：官方新聞，佐證臺中市政府住宅發展工程處主辦、好伴社計策劃執行「台中市社會住宅第二期公共藝術計畫A案」、展區位於北屯好宅與梧棲三民好宅、展期10/17–10/26、9組藝術家、藝術家前期入住社…: https://www.taichung.gov.tw/8868/8872/9962/3121372
 - 【未來學家—給未來城市的生活練習】台中社會住宅公共藝術展（非池中藝術網）：佐證主辦臺中市政府住宅發展工程處、策劃執行好伴社計、展於北屯社宅（北屯區江興街85號）與梧棲三民社宅（梧棲區文化路一段86號）、2025/10/17–10/26、9組藝術家（石孟鑫、柏星景觀、郭柏彥、唯劇場、張程鈞、張媛珍、許家禎、劉凱榛、魏肇…: https://artemperor.tw/tidbits/19046
+- For Future_未來學家 計畫網站：居民故事（主辦臺中市住宅發展工程處、執行好伴社計）: https://forfuture.tw/middle-%E2%80%94-story
+- For Future_未來學家 計畫網站：展覽日程: https://forfuture.tw/middle-%E2%80%94-exhibition-schedule
+- 探討藝術串連城市生活 《未來學家》計畫成果展開跑（觀傳媒，廖妙茜，2025-10-18，Yahoo 轉載）: https://tw.news.yahoo.com/%E6%8E%A2%E8%A8%8E%E8%97%9D%E8%A1%93%E4%B8%B2%E9%80%A3%E5%9F%8E%E5%B8%82%E7%94%9F%E6%B4%BB-%E5%8F%B0%E4%B8%AD%E5%B8%82%E7%A4%BE%E6%9C%83%E4%BD%8F%E5%AE%85%E5%85%AC%E5%85%B1%E8%97%9D%E8%A1%93-%E6%9C%AA%E4%BE%86%E5%AD%B8%E5%AE%B6-%E8%A8%88%E7%95%AB%E6%88%90%E6%9E%9C%E5%B1%95%E9%96%8B%E8%B7%91-143748363.html
 
 ---
 
@@ -729,40 +752,6 @@ Pending: the 'Symbiotic Window-Scene Poem' co-creation workshop is reported only
 
 ### Sources (original titles and links)
 - 桃園《共生窗景詩》共創工作坊報導（ETtoday 新聞雲）: https://www.ettoday.net/news/20260614/3183439.htm
-
----
-
-## K21 Picture-Book Creation Course for New Immigrants and Migrant Workers (Words, Paint, See)
-- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k21.html
-- Status: Verified
-- Place and year: Participants from New Taipei, Taoyuan and Hsinchu; awards held at Beida Park, Hsinchu City, 2019
-- Team / organiser: National Immigrants' Life Aesthetics Museum (the report elsewhere writes "National Hsinchu Life Aesthetics Museum"; the two are inconsistent)
-
-### Summary
-The picture-book course for new immigrants and migrant workers, “Talk · Draw · See”, is a 2019 art education course; learners came from New Taipei, Taoyuan and Hsinchu, and the awards ceremony was held at Beida Park in Hsinchu City.
-
-The course recruited new immigrants and foreign migrant workers from 8 countries, who used picture books to express memories of home and life in Taiwan, on themes including childhood memories, cross-border marriage, hometown scenery and cultural differences.
-
-The course produced more than 30 works and held an awards ceremony.
-
-### What the sources say
-The report says participants came from 8 countries, and themes included childhood memories, cross-border marriage, hometown scenery and cultural differences.
-
-### Takeaways for teaching
-The course uses picture books as the vehicle for new immigrants and migrant workers to draw their hometowns and their experiences in Taiwan; the barrier is low, yet it can handle private themes such as cross-border marriage and cultural difference. With learners who do not share a language, images are often the best common language. Note: the venue and instructors are not reported.
-
-### Techniques
-- Use picture books as the vehicle for learners to draw their hometowns and experiences in Taiwan.
-- Start from personal themes such as childhood memories, hometown scenery, cross-border marriage and cultural difference.
-- Use images as a common language with learners who do not share one.
-- End with an awards ceremony so the works are seen.
-
-### Verification note
-Verified: besides Taiwan News (2019), NOWnews (2022) reported that the 'Speak-Draw-See' picture-book project is run by the Ministry of Culture's Hsinchu Living Arts Center since 2019, corroborating the recruitment of new residents and migrant workers, picture books expressing homeland memory and life in Taiwan, and the works and awards (a later year of the same project).
-
-### Sources (original titles and links)
-- 新住民與移工繪本創作課程報導（台灣英文新聞）: https://www.taiwannews.com.tw/zh/news/3814675
-- 『話‧畫‧看—新住民暨移工母語繪本創作』分享會暨頒獎（NOWnews，2022-11-24）：文化部國立新竹生活美學館主辦、自 108 年起辦理，佐證新住民與移工以繪本表達故鄉記憶與在台生活、作品與獎項: https://www.nownews.com/news/5980186
 
 ---
 
@@ -2016,7 +2005,7 @@ Pending: an NTOU public relations news item (first-hand university source) was r
 
 ## K59 Tnunan: Returning Through Objects, Bound Together (Wuta Elementary x NTM Nan'ao Atayal artefacts special exhibition)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k59.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: 2F special-exhibition room, Atayal Culture Hall, Nan'ao Township, Yilan County, Opened 2026/10/6, runs to 2027/2/26
 - Team / organiser: Wuta Elementary School, Nan'ao Township, Yilan County (co-curators include teacher Wilang Mawi), the National Taiwan Museum, the Nan'ao Township Atayal Culture Hall, and the Yilan County History Museum
 
@@ -2040,7 +2029,7 @@ Starting from one name in a register and tracing it to families and settlements,
 - Turn results into lesson plans and a teaching kit so students become researchers and young guides.
 
 ### Verification note
-Pending: the organisers’ event description (first-hand official source) and a Yam News opening report were read this time, and the full Liberty Times article was also accessible; title, dates, venue and research method agree. However, several reports use wording close to the organisers’ and appear to derive from releases, so independence remains doubtful. It could be upgraded after manual confirmation.
+Verified: upgraded after manual confirmation by the user on 5 December 2026. Basis: the organisers’ event description (first-hand official source, Ministry of Culture events platform), Liberty Times and Yam News agree on title, dates, venue and research method. Limit: several reports use wording close to the organisers’ and may derive from releases, so they may not be independent of one another.
 
 ### Sources (original titles and links)
 - 武塔國小《Tnunan 循物而返，相繫共生》臺博館南澳泰雅文物特展（自由時報）: https://news.ltn.com.tw/news/life/breakingnews/5595761
@@ -2418,34 +2407,37 @@ Verified: Lu Pei-yi's study (academic) and the CNA report (via Storm Media) corr
 
 ## K71 The Ruin Image Crystal Project
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k71.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Sites across Taiwan abandoned through economic liberalisation / privatisation (Lu cites the Shulin Taiwan Bus depot), from 2012
 - Team / organiser: Kao Jun-honn
 
 ### Summary
-“The Ruin Image Crystal Project” (called the “Ruin Crystal Project” in Lü Pei-yi’s study) is a series of ruins projects by Kao Jun-honn begun in 2012. He enters spaces in Taiwan abandoned because of economic liberalisation and privatisation, makes charcoal wall drawings on site, then presents the change of eras through drama, photography and other forms, letting people see traces forgotten by their time.
+“The Ruin Image Crystal Project” (called the “Ruin Crystal Project” in Lü Pei-yi’s study) is a series of ruin projects that artist Kao Jun-honn began in 2012. He enters spaces in Taiwan abandoned because of economic liberalisation and privatisation, letting people see traces their era has forgotten.
 
-Among them, “The Thomson Project” redraws, on the walls of the Shulin Taiwan Motor Transport bus depot left derelict by privatisation, the images of the Laonong river valley taken in 1871 by British photographer John Thomson; the location later also became an important scene in Tsai Ming-liang’s film “Stray Dogs”.
+He draws on the walls on site in charcoal, then presents the change of eras through drama, photography and other forms. At an abandoned Taiwan Motor Transport bus facility in Shulin, holding the photograph in hand, he redrew on the wall an 1871 image of the Laonong River by British photographer John Thomson, leaving out the two Indigenous children in the original and keeping the natural landscape.
 
-“Reception Room” (2014) is recorded as a kind of sequel to this project, set in the abandoned Xindian prison, a disused mine in Sanxia and elsewhere. It has many ruins and no single location; it is the artist’s individual work, included for its theme of ruins and privatisation.
+While scouting locations for his film “Stray Dogs”, director Tsai Ming-liang came upon this ruin and its wall drawing, which later appeared in the film. “Reception Room” (2014) is recorded as a kind of sequel to the project, set in places such as an abandoned prison in Xindian and a disused mine in Sanxia. This is the artist’s individual work, spread across many ruins with no single location.
 
 ### What the sources say
 Lu Pei-yi's study lists The Ruins Crystal Project (2012) under 'art revealing reality', with Kao sketching on site in ruins and presenting era-change through theatre and photography; 'The Thomson Project' redraws Thomson's 1871 Laonong-valley image in charcoal at the Shulin Taiwan Bus depot, the scene becoming a location in Tsai Ming-liang's Stray Dogs. The Taiwan International Video Art Exhibition (twvideoart.org) Kao page notes Detention Center (2014) as 'a kind of sequel to The Ruin Image Crystal Project', set in an abandoned Xindian prison, Sanxia mines and so on.
 
 ### Takeaways for teaching
-The most borrowable thing is treating “ruins” as a site for reading political and economic history: not using ruins as a backdrop but entering, staying and drawing historical images on the walls so the space itself becomes teaching material. For courses on local history, urban change and industry / privatisation, it shows the approach of “the body entering the site and rewriting memory through drawing and images”.
+The most useful lesson is to treat a ruin as a place for reading political and economic history: go in, stay, and redraw historical images on its walls so the space itself becomes teaching material. Note: this is the artist’s individual work and the sources record no community participation; before taking students to a similar site, check safety and permission.
 
 ### Techniques
 - Enter ruins abandoned through privatisation and treat them as a site for reading political and economic history.
 - Draw on site with charcoal on the walls, redrawing historical images onto the space.
+- When redrawing an old photograph on site, deliberately leave out the people in the original and keep the natural landscape.
 - Then present the change of eras through drama, photography and other forms.
 
 ### Verification note
-Pending: Lu Pei-yi's study details the 2012 Ruins Crystal Project, the Shulin Taiwan Bus 'Thomson Project' and the Stray Dogs location, all as one detailed source. The Taiwan International Video Art Exhibition page independently confirms The Ruin Image Crystal Project exists (Detention Center 2014 is its sequel) but does not corroborate the 2012 year or the Shulin/Thomson specifics, so it stays pending until a second source directly corroborates the project's year and content.
+Verified: besides Lü Pei-yi’s study, an OKAPI interview with Kao (2015) and an essay by Sun Song-yong (ARTouch/Art Emperor, 2014) agree on the Shulin bus-depot ruin, the charcoal wall drawing and its appearance in “Stray Dogs”; Sun also records the redrawing of Thomson’s 1871 image. Note: this page follows Lü in dating the series from 2012, while Sun dates one work, set at the same site, to 2013; the two also name the facility slightly differently.
 
 ### Sources (original titles and links)
 - 呂佩怡〈轉向「藝術/社會」：社會參與藝術實踐研究〉（國藝會 2015 委託研究計畫案）：把《廢墟晶體計畫》(2012) 列為『以藝術揭露現實』，載高俊宏進入廢墟現地素描、戲劇攝影呈現時代更迭；《湯姆生計畫》樹林台汽調度場炭筆繪 1871 湯姆生下荖濃溪谷影像、該場景成為蔡明亮《郊遊》場景: https://www.ncafroc.org.tw/
 - 高俊宏《接待室》作品頁（台灣國際錄像藝術展 twvideoart.org）：載《接待室》(2014) 為『《廢墟影像晶體計畫》的某種後續』、場景為新店廢棄監獄、三峽廢棄礦坑等: https://twvideoart.org/tiva_14/works/KAO%20Jun-Honn.htm
+- 凝視諸眾，在帝國的時間之外──專訪藝術家高俊宏（OKAPI 閱讀生活誌，鄒欣寧，2015-05-29）：提及樹林台汽客運廢墟、炭筆作畫、壁畫成為電影《郊遊》畫面: https://okapi.books.com.tw/article/3708
+- 《郊遊》動靜之間的感性銀幕（非池中藝術網，孫松榮，2014-09-26）：《廢墟影像晶體計畫》(2013)《臺汽/回到》、樹林臺汽客運機料廠、重畫湯姆生 1871 年影像、蔡明亮勘景時發現: https://artemperor.tw/focus/559
 
 ---
 
@@ -2962,55 +2954,71 @@ Confirmed: the Ministry of Agriculture page and the newtalk citizen report corro
 
 ## K87 2017 Chenglong Wetlands International Environmental Art Festival — 'Act with Love, Change with Love'
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k87.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Chenglong Wetlands, Kouhu Township, Yunlin, 2017 (8th year; residency 13 Apr - 7 May, opening 5 May)
 - Team / organiser: Kuan-Shu Educational Foundation; Chenglong Community Development Association; resident artists
 
 ### Summary
-The 2017 edition, themed 'Act with Love, Change with Love', was the festival's 8th year. Seven groups of artists from Scotland, Georgia, the Netherlands, Poland and Taiwan (including the community association) were in residence from mid-April to early May, living in the community and making work from local materials. Residents also re-created a work called 'Rebirth' on the site of the previous year's German artist's piece, continuing their attachment to this place.
+The 2017 Chenglong Wetlands International Environmental Art Festival, themed “Act with Love, Change with Love”, was held at the Chenglong Wetlands in Kouhu Township, Yunlin. It was the festival’s 8th year, carried out by the Kuan-Shu Educational Foundation together with the Chenglong community.
+
+Seven artist groups were in residence (including the Chenglong Community Development Association), from Scotland, Georgia, the Netherlands, Poland and Taiwan. From mid-April to early May they lived in the community alongside villagers and worked with locally available materials. Works had to use natural, degradable materials and last outdoors for at least half a year, with local woodworkers and bamboo weavers giving guidance.
+
+Over the Labour Day holiday, villagers and volunteers helped carry Scottish artist Rob’s cube work into the wetland. Villagers also formed a team to make “Rebirth”, creating anew on the site of the previous year’s work by a German artist and carrying on their attachment to the place they live.
 
 ### What the sources say
 Reports note seven artist groups in residence, living with residents and using local materials; residents re-created 'Rebirth'.
 
 ### Takeaways for teaching
-By the 8th year residents could themselves 're-create' on the site of an earlier work, showing a community's build-up from being led to making on its own - a good case for how a long-running festival keeps creative capacity local.
+By the 8th year villagers could form a team and create anew on the site of an earlier work, a good case for seeing how a long-running festival keeps creative ability local. Note: the sources say little about how villagers divided the work or made decisions.
 
 ### Techniques
 - Artists live in the community during the residency and make work from local materials.
 - Have residents re-create on the site of a previous edition's work, keeping creative capacity in the community.
+- Require natural, degradable materials that last outdoors at least half a year, so the material limit becomes part of the environmental lesson.
+- Have local woodworkers and bamboo weavers guide the making.
 
 ### Verification note
-To be verified: so far only newtalk (1 May 2017) reports the 2017 'Act with Love' edition's artists and residency; a second independent source is needed.
+Verified: besides Newtalk, a 2017 first-person column on Smile Taiwan and a Forestry Bureau magazine article (2023) support the 2017 theme, the seven works, the villagers’ work “Rebirth” and the Kuan-Shu Foundation’s role. Artists’ nationalities and residency dates are still found only in Newtalk.
 
 ### Sources (original titles and links)
 - 〈邁入第8年的成龍溼地國際藝術節〉7 組國內外藝術家駐村、村民再創作『再生』（新頭殼 newtalk，2017-05-01）: https://newtalk.tw/news/view/2017-05-01/85683
+- 成龍阿伯奇遇記，來一趟濕地藝術導覽吧！（微笑台灣旅人專欄，署名「像風一樣的男子」，2017 年遊記）：主題「愛行動愛改變」、七件作品、天然可分解材料、木工與竹編師傅指導: https://smiletaiwan.cw.com.tw/article/526
+- 林故事（林務局刊物，陳儷方，2023-02；PDF）：2017 年「再生」為村民組隊報名的作品、觀樹教育基金會為執行單位: https://www.forest.gov.tw/MagazineFile/7106
+- 蘇格蘭藝術家創作「微妙的平衡」在台灣小村發光發亮（Newtalk，高美智，2017-05-02；與原來源同媒體）：7 組藝術家國籍、Rob 作品由村民與志工協助搬入濕地: https://newtalk.tw/news/view/2017-05-02/85687
 
 ---
 
 ## K88 2022 Chenglong Wetlands Environmental Art Festival (post-pandemic return)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k88.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Chenglong Wetlands, Kouhu Township, Yunlin, 2022 (returned 24 Sep)
 - Team / organiser: Kuan-Shu Educational Foundation / Chenglong community; resident artist Li Kuei-chih and others
 
 ### Summary
-The 2022 edition returned on 24 September after a two-year break. Resident artist Li Kuei-chih made a woven-bamboo installation called 'Seed', inspired by wetland plants, able to stabilise sand and shade birds and fish. Besides installations, local performing troupes gave immersive performances in the wetland's natural setting, using making and performance to renew public attention to wetland-and-people environmental issues.
+The 2022 Chenglong Wetlands Environmental Art Festival was held at the Chenglong Wetlands in Kouhu Township, Yunlin. It returned after a two-year break caused by the pandemic, on 24 and 25 September, with the Yunlin County Government, the Kuan-Shu Educational Foundation, artist Li Kuei-chih and others inviting the public to take part.
+
+Li Kuei-chih made a woven-bamboo installation called “Seed”, inspired by wetland plants, which can stabilise sand and also shade birds and fish. The Tairi music ensemble and the Sensen Buxi street theatre created “Huiguang”, an immersive performance using the natural wetland as its stage.
+
+This edition used installation and performance to draw residents and the wider public back to environmental questions about the wetland and its people; the Kuan-Shu Foundation also stationed itself locally to strengthen community participation.
 
 ### What the sources say
 Reports note the return on 24 Sep after two years, Li Kuei-chih's woven-bamboo 'Seed', and immersive performances by local troupes.
 
 ### Takeaways for teaching
-The post-pandemic edition pairs installation with immersive performance, so the work is not only seen but performed and walked into on the wetland - turning an environmental issue into an experience.
+The comeback edition combined installation and immersive performance, so people could not only look but step into a performance on the wetland, turning an environmental issue into an experience. Note: reports say little about how residents actually took part in the making.
 
 ### Techniques
 - Make bamboo installations inspired by wetland plants (e.g. 'Seed') that also stabilise sand and serve ecological functions.
 - Bring local performing troupes' immersive performances onto the wetland site.
 
 ### Verification note
-To be verified: so far only PTS reports the 2022 return edition (Li Kuei-chih's 'Seed', immersive performance); a second independent source is needed.
+Verified: besides PTS, ETtoday, China Times and CTS (each with named reporters) support the return after two years, Li Kuei-chih’s “Seed” and the immersive wetland performance “Huiguang” (woven bamboo is noted by PTS and CTS). The outlets may have drawn on the same county government material.
 
 ### Sources (original titles and links)
 - 〈成龍溼地藝術節9/24再度回歸〉停辦兩年回歸、李蕢至『種子』竹編裝置、沉浸式演出（公視新聞網）: https://news.pts.org.tw/article/601433
+- 睽違2年回歸 2022成龍溼地國際環境藝術季《種子》展出生生不息（ETtoday，蔡佩旻，2022-09-16）: https://www.ettoday.net/news/20220916/2339456.htm
+- 雲林成龍溼地藝術季回歸 地景超吸睛（中國時報，周麗蘭，2022-09-25）: https://www.chinatimes.com/newspapers/20220925000403-260107
+- 成龍溼地國際環境藝術季 9/24雲林口湖登場（華視新聞，2022-09-16）：載《種子》以竹編打造: https://news.cts.com.tw/cts/local/202209/202209162092219.html
 
 ---
 
@@ -3043,53 +3051,69 @@ Confirmed: CommonWealth and Yam News independently corroborate the 2022 edition'
 
 ## K90 2024 Nanhui Arts Festival — 'Realm of Light'
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k90.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Taimali, Dawu and Daren, Taitung (seaside sites along the Nanhui Highway), 2024 (opened 22 Aug)
 - Team / organiser: Organised by the Taitung County Government; artists incl. Lai Chun-chun, Tan Su-man (Malaysia), Nitjan Tagivalit, Lin Chun-yung
 
 ### Summary
-The 2024 Nanhui Arts Festival, themed 'Realm of Light', opened on 22 August 2024. Three artists were chosen from 44 open-call submissions, with two more invited from South Africa and Taiwan, for five works at seaside sites in Taimali, Dawu and Daren overlooking the Pacific - from day to night echoing Nanhui's light and sea.
+The 2024 Nanhui Arts Festival, themed “Realm of Light”, was held by the Taitung County Government and opened on 22 August 2024, bringing land art to Pacific-facing seaside sites along the Nanhui Highway in Taimali, Dawu and Daren.
+
+For the first time it combined invitation with open call: three artists were chosen from 44 submissions from Taiwan and abroad, and artists from South Africa and Taiwan were also invited, for five works in all. They include “Mother Earth” by Tan Su-man (Malaysia), with flowing lines built from driftwood; Lai Chun-chun’s “First Light”, with uneven mirror surfaces hammered into stainless steel; Nitjan Tagivalit’s “Is It There?”, inspired by oral stories; Lin Chun-yung’s “New Angel”, using the sperm whale as a symbol of the ocean; and “What Remains” by South African artist Marco Cianfanelli.
+
+From day to night the works respond to Nanhui’s light and sea. Two local people co-created “New Angel”; the works were expected to stay about a year, depending on how they fare outdoors.
 
 ### What the sources say
 Reports note three chosen from 44 plus two invited, five works along the Nanhui coast echoing light and sea from day to night.
 
 ### Takeaways for teaching
-Mixing open call (3 from 44) with invited artists and placing works at Pacific-facing seaside sites across day and night - the transferable idea is to make time (day/night) and landscape together into conditions of the work.
+This edition mixed open call with invitation and set works on Pacific-facing coastal sites; the transferable idea is to let time (day and night) and landscape together become conditions of the work. Note: the works are mainly artist-made, with little record of residents taking part.
 
 ### Techniques
 - Mix open call (3 chosen from 44) with invited artists, extending works along the coast from day into night.
+- Let materials answer the coastal site: driftwood, mirrored stainless steel and others each respond to the same sea and light.
 
 ### Verification note
-To be verified: so far only Taiwan Travel (LINE TODAY, 2024) reports the 2024 'Realm of Light' edition; a second independent source is needed.
+Verified: besides the LINE TODAY travel report, CNA (22 Aug 2024), the county government release and 500 Times agree on the theme, the 22 August opening, three artists chosen from 44 submissions and five works. The release and 500 Times swap the exact sites of two works (by Tan Su-man and Nitjan Tagivalit), so this page does not state them.
 
 ### Sources (original titles and links)
 - 《2024南迴藝術季—光之迴境》8/22 開展、5 件作品於太麻里大武達仁（LINE TODAY／台灣旅行趣，2024-08-22）: https://today.line.me/tw/v2/article/Zak0KE7
+- 南迴藝術季新驚艷 5作品矗立海邊等待遊客發現（中央社，盧太城，2024-08-22）: https://www.cna.com.tw/news/acul/202408220252.aspx
+- 「2024南迴藝術季—光之迴境」最美公路閃耀開展（中央社訊息平台，訊息來源：臺東縣政府，2024-08-22）: https://www.cna.com.tw/postwrite/chi/379451
+- 2024南迴藝術季8/22光之回境開展（500輯／聯合新聞網，詹筱苹，2024-09-02）：各作品名稱、材料與構想、預計展出一年: https://500times.udn.com/wtimes/story/12672/8201007
 
 ---
 
 ## K91 2025 Nanhui Arts Festival (Zhengxing community, 'Becoming the Shape of a Mountain')
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k91.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Zhengxing community, Jinfeng Township, Taitung, 2025
 - Team / organiser: Organised by the Taitung County Government; artist An Chun-shih (Rukai); Sinapayan Youth Station, Zhengxing community, Jinfeng, Taitung
 
 ### Summary
-The 2025 Nanhui work 'Becoming the Shape of a Mountain', in the Zhengxing community of Jinfeng, Taitung, was made by Rukai artist An Chun-shih. It extends the community's self-founded 'Sinapayan Youth Station' - a place of cultural transmission and a community living room - into a space joining people and mountain. It is both residents' everyday space and a place for visitors to pause before entering; community leader Kao Kuo-hsi says he hopes visitors stay briefly, respect the place and ready themselves before entering.
+“Becoming the Shape of a Mountain” is one of the works of the 2025 Nanhui Arts Festival, “Symphony of Mountain and Sea”, standing in front of the Zhengxing health station in the Zhengxing community of Jinfeng Township, Taitung. The festival is organised by the Taitung County Government and was in its 5th year in 2025.
+
+Artist An Chun-shih (Rukai) co-created it with the Zhengxing community: an open spatial installation shaped as a person merging with a mountain range, following the terrain and letting wind and light pass through. It extends the spirit of the community’s self-founded “Sinapayan Youth Station” as a place of cultural transmission and a community living room.
+
+It is now an everyday place shared by travellers and residents, and a spot where visitors rest before entering the community. Community leader Kao Kuo-hsi says he hopes visitors will stop briefly here, respect the place and ready themselves before going in.
 
 ### What the sources say
 Reports note the work extends the Sinapayan Youth Station, a self-founded community living room for gathering youth, transmitting culture and receiving visitors.
 
 ### Takeaways for teaching
-Making a festival work into a village 'community living room' that also sets the etiquette for entering the community shows how an Indigenous community can use a festival work to shape 'how visitors enter'.
+Turning a festival work into a village “community living room”, both an everyday space and a buffer before visitors enter, shows how an Indigenous community can use art to set the etiquette of entering. Note: reports do not detail what residents actually did in the co-creation.
 
 ### Techniques
 - Make the work a village 'community living room', serving both as residents' everyday space and as a place for visitors to pause before entering the community.
+- Artist and community co-create, letting the form follow the terrain and the image of the mountain while leaving room for wind and light.
 
 ### Verification note
-To be verified: so far only the Commercial Times (want rich, 2025) reports the 2025 work and the Zhengxing community; a second independent source is needed.
+Verified: besides the Commercial Times, the county government’s news and event pages and TITV support that An Chun-shih’s work was co-created with the Zhengxing community and stands before its health station. The artist’s Rukai identity, the Sinapayan Youth Station and Kao Kuo-hsi’s remarks are still found only in the Commercial Times.
 
 ### Sources (original titles and links)
 - 2025南迴藝術季《成為山的形狀》安君實、台東金峰正興部落 Sinapayan 青年工作站（工商時報／want rich，2025-07-12）: https://wantrich.chinatimes.com/news/20250712900126-420501
+- 《2025南迴藝術季》開幕 邀請全國鄉親參與山海共鳴的藝術對話（臺東觀光旅遊網，臺東縣政府）: https://tour.taitung.gov.tw/zh-tw/news/details/6142
+- 2025南迴藝術季—山海交響 活動頁（臺東縣政府）：作者 Pasulange Druluan 安君實、地點正興衛生站前方: https://tour.taitung.gov.tw/zh-tw/event-calendar/details/5895
+- 年度南迴藝術季展開 共築山海交響體驗（TITV 原視新聞網，2025-08-27）：安君實與正興部落共創: https://news.ipcf.org.tw/178995
 
 ---
 
@@ -3775,11 +3799,15 @@ Confirmed: UDN/Reading, Artemperor and La Vie, plus the independent blog essay '
 ## K117 'Speak, Draw, See' Picture-Book Empowerment for New Immigrants & Migrant Workers (NHCLAC)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k117.html
 - Status: Verified
-- Place and year: Hukou, Hsinchu County (old Hukou Catholic church, Xiao-wo-kou arts corridor, Hukou Old Street), since 2022 (2026 'Migrant Workers Speak and Draw', 18 Jul)
+- Place and year: Hukou, Hsinchu County (old Hukou Catholic church, Xiao-wo-kou arts corridor, Hukou Old Street), since 2019 (2026 'Migrant Workers Speak and Draw', 18 Jul)
 - Team / organiser: National Hsinchu Living Arts Center (Ministry of Culture); with the Hukou Township Office, old Hukou Catholic church, the Da-wo-kou Association and the returnee brand 'Xiao-wo-kou pizza'; empowered creators incl. Filipino creator Stephanie
 
 ### Summary
-'Speak, Draw, See - mother-tongue picture-book empowerment for new immigrants and migrant workers' is a programme run by the Ministry of Culture's National Hsinchu Living Arts Center in Hukou, Hsinchu, using picture books and image-making as a language for migrant workers and new immigrants to tell home flavours and life memories in their mother tongue. From 2022 it showed 'Home Flavours', food-related pictures by migrants, at the Xiao-wo-kou arts corridor on Hukou Old Street; on 18 July 2026 it held 'Migrant Workers Speak and Draw' at the old Hukou Catholic church, where the programme's Filipino creator Stephanie shared her picture book 'Carnival' and participants made images on 'home flavours', 'most-missed food' and 'life memories in Taiwan'. Near the Hsinchu Industrial Park, Hukou has many migrant workers and new immigrants; the event was deliberately held at a church they know, recruiting through church and local trust networks.
+'Talk, Draw, See - mother-tongue picture-book creation by new residents and migrant workers' is a long-term programme run by the National Hsinchu Living Art Center (Ministry of Culture) since 2019, using picture books and image-making as a language so migrant workers and new residents can tell the tastes and memories of home in their mother tongue.
+
+The 2019 picture-book course recruited new-resident and migrant-worker participants from eight countries (from New Taipei, Taoyuan and Hsinchu), on themes such as childhood memories, cross-border marriage, home-town scenery and cultural difference; it produced over 30 works, with a sharing and award event at Beida Park in Hsinchu City. From 2022 the programme moved to Hukou, Hsinchu County, holding 'Home Flavours' at the Xiaowokou art corridor on Hukou Old Street, showing food-related paintings.
+
+On 18 July 2026 it held 'Migrant Workers Speak and Draw' at the Old Hukou Catholic Church, where Filipina creator Stephanie, developed through the programme, shared her picture book 'Carnival'; participants created and shared images on themes such as 'the taste of home', 'the food I miss most' and 'memories of life in Taiwan'. Hukou is near the Hsinchu industrial zone with many migrant workers and new residents; the activities were deliberately held at a church familiar to migrant workers, recruiting through church and local trust networks so more people would step into cultural venues.
 
 ### What the sources say
 Center director Yeh Yu-zheng says Hukou, near the Hsinchu Industrial Park, has many migrant workers and new immigrants, forming a multicultural environment; the event was held at the familiar old Catholic church, recruiting through networks of trust.
@@ -3800,6 +3828,8 @@ Confirmed: the 2026 'Speak and Draw' is reported by CNA (Wang Bao-er), the Jin B
 - 以圖像創作為語言 新竹生活美學館『移工說說畫』分享文化記憶（自由藝文網，2026）：7/18 以『家鄉的味道』等為題圖像創作、菲印越緬籍移工與新住民參與: https://art.ltn.com.tw/article/breakingnews/5510753
 - 從家鄉味到在地情 竹美館『移工說說畫』繪本活動促進多元文化交流（勁報／蕃薯藤，2026-07-19，羅蔚舟）：與湖口鄉公所、天主堂、大窩口促進會、小窩口 pizza 合作: https://n.yam.com/Article/20260719486456
 - 家香味『話·畫·看—新住民暨外籍移工母語繪本創作展』湖口登場（文化部，2022-06-16）：2022 起在小窩口藝文長廊展出移工與新住民的食物畫作: https://www.moc.gov.tw/information_250_146107.html
+- 新住民與移工繪本創作課程報導（台灣英文新聞，2019）：『話．畫．看』課程、學員來自 8 國、以繪本表達故鄉記憶與在台生活、產出 30 多本作品: https://www.taiwannews.com.tw/zh/news/3814675
+- 『話‧畫‧看—新住民暨移工母語繪本創作』分享會暨頒獎（NOWnews，2022-11-24）：文化部國立新竹生活美學館主辦、自 108 年（2019）起辦理: https://www.nownews.com/news/5980186
 
 ---
 
@@ -3875,11 +3905,140 @@ Confirmed: core facts are cross-checked by several independent sources - The Rep
 
 ---
 
+## K120 The Huannan Table: 365 Days of Market Flavours (public art at Huannan Market)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k120.html
+- Status: Verified
+- Place and year: Huannan Market and Xinfu Market (Wanhua, Taipei), 2023 (20 May - 6 Aug; teams embedded for 18 months from 2021)
+- Team / organiser: Taipei Market Administration Office and Department of Cultural Affairs (commissioners, Huannan Market reconstruction public-art case); JUT Foundation for Arts and Architecture (curator-organiser); participating teams: Chen Yung-hsien x You-Yi, Walking Grass Agriculture, Prototype Paradise ('Hundred Trades: the Huannan Nightingale'), Sandwichmen
+
+### Summary
+'The Huannan Table: 365 Days of Market Flavours' is a 2023 public-art programme for the reconstruction of Huannan Market, commissioned by Taipei's Market Administration Office and Department of Cultural Affairs and organised by the JUT Foundation, shown at Huannan Market and Xinfu Market in Wanhua, Taipei (20 May - 6 Aug, free).
+
+Four teams embedded in the market from 2021, over 18 months, entering vendors' daily routines: Chen Yung-hsien x You-Yi recorded market trades in photography and video; Walking Grass pushed a cart of virtual produce characters, gathering vendors' stories through song requests; Sandwichmen designed food-education lessons and a cooking contest with Huajiang Senior High and Longshan Junior High students; and Prototype Paradise made the sound-theatre piece 'Hundred Trades: the Huannan Nightingale', turning vendors' confessions during fragmentary sleep into intimate whispers.
+
+Through art action and food education the programme gathers local knowledge and everyday wisdom of the market, builds local identity and cross-field exchange, and leaves a record of a traditional market about to be rebuilt. (Prototype Paradise took part; see its team entry K40.)
+
+### What the sources say
+The curatorial idea is to show the close tie between a traditional market and daily life through long-term interaction between artists and market people; Prototype Paradise describes its work as less 'gathering material' than 'disturbance' (per ARTouch and CTWANT).
+
+### Takeaways for teaching
+The key lesson is 'embed long-term and do close fieldwork, turning vendors' local knowledge into works': the teams spent 18 months in vendors' daily life, then translated it through video, sound theatre, a mobile cart and food lessons. For courses on local memory, everyday life and market reconstruction, it shows how art can grow from the vendors' own setting rather than merely taking material from outside.
+
+### Techniques
+- Embed in the market long-term, gathering vendors' local knowledge through close fieldwork and interviews, then turn it into works.
+- Use sound theatre to turn interviewees' confessions into intimate 'whispers', keeping their voices as subjects.
+- Combine food education with schools, having students visit the market and respond to local ingredients through cooking.
+
+### Verification note
+Confirmed: ARTouch and CTWANT independently corroborate the commissioners and curator, the four teams and works, the dates (20 May - 6 Aug), the two venues and the 18-month embedding.
+
+### Sources (original titles and links)
+- 傳統綜合市場與藝術共生《環南的餐桌—365天的市場旬味》揭幕（非池中藝術網，2023-06-03）：市場處／文化局興辦、忠泰策劃、四團隊 2021 起進駐 18 個月、展期 5/20–8/6、原型樂園《百工圖—環南夜鶯》聲音劇場: https://artemperor.tw/focus/5464
+- 走進環南市場看展覽 透過錄像、聲音劇場探索攤商日常（CTWANT，2023-06-06）：環南市場與新富町文化市場雙展區、四團隊作品與形式、至 8/6、五感導覽與紀錄片: https://www.ctwant.com/article/261295/
+
+---
+
+## K121 Travelling Around Taipei with Garbage Trucks
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k121.html
+- Status: Pending verification
+- Place and year: Sanchong, Daan and Songshan, Taipei, 2015 (30 Oct - 21 Nov, three weekends)
+- Team / organiser: Prototype Paradise (curator; director Yoyo Gong); Taipei sanitation workers as performers and guides
+
+### Summary
+'Travelling Around Taipei with Garbage Trucks' is a 2015 participatory-performance project by Prototype Paradise in Taipei (Sanchong, Daan and Songshan), on the three weekends from 30 October to 21 November.
+
+It turns the daily garbage collection into a space of interaction between residents and sanitation workers: Sanchong turned bins into carnival floats, Daan turned discarded objects into light dolls, and Songshan staged several 5-10 minute 'garbage-collecting experimental theatres'; a 'BusStory' invited participants to bring a piece of 'trash that represents Taipei' and exchange life stories with a cleaner acting as tour guide.
+
+The sanitation workers laboured alongside the team during collection, as both workers and performers/guides; through performance, theatre, installation and music the project lets people see the city anew from the cleaners' viewpoint.
+
+### What the sources say
+Prototype Paradise centres on 'interacting with reality', inviting people who are not professional artists (here, sanitation workers) to be 'experts of everyday life', turning a real workplace into a performance.
+
+### Takeaways for teaching
+The key lesson is 'turn a daily labour site (garbage collection) into a theatre where people meet': front-line workers shift from the served to guides and performers. For courses on labour, the city and public services, it shows how one everyday object (a bag of trash) can be a medium to exchange life stories and flip how we see sanitation workers.
+
+### Techniques
+- Have front-line workers (sanitation workers) act as guides and performers, seeing the city from their viewpoint.
+- Use an everyday object (a piece of 'trash that represents Taipei') as a medium to exchange life stories between participants and workers.
+- Turn collection routes into three kinds of street performance (floats, dolls, short plays) staged in the real setting.
+
+### Verification note
+To-verify: only one source so far (Institute for Public Art case study, a third-party art-institution archive); a second independent source is pending.
+
+### Sources (original titles and links)
+- 原型樂園《Travelling Around Taipei with Garbage Trucks（搭垃圾車遊台北）》案例研究（Institute for Public Art）：2015、三重／大安／松山三條路線、10/30–11/21 三個週末、清潔隊員為演出與導覽、BusStory 以垃圾交換生命故事: https://instituteforpublicart.org/case-studies/travelling-around-taipei-with-garbage-trucks
+
+---
+
+## K122 Revisit the Taitung Art Museum by Ear (Prototype Paradise workshop, 2023 Taitung Sound Art Festival)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k122.html
+- Status: Pending verification
+- Place and year: Taitung Art Museum grounds, 2023 (22 Oct)
+- Team / organiser: Led by Prototype Paradise (director Yoyo Gong and long-term partner Hsiao Yu-chin); organised by Taitung County Government (2023 Taitung Sound Art Festival); teenagers from Baosang Junior High as 'voice collectors'
+
+### Summary
+This is one of the sound workshops of the 2023 Taitung Sound Art Festival - Prototype Paradise's 'Revisit the Taitung Art Museum by Ear' performance-workshop, held on 22 October 2023 in the grounds of the Taitung Art Museum (two sessions of about an hour, with different content).
+
+Led by Prototype Paradise's Yoyo Gong and long-term partner Hsiao Yu-chin, it invited current or graduated teenagers from Baosang Junior High to be 'voice collectors', leading audiences through the museum grounds as performers to hear their recorded interviews with the museum's front-line workers.
+
+The activity uses sound to record the museum's front-line workers, and lets the teenagers practise listening and expression by collecting and re-presenting others' voices. Free, capped at 20 people.
+
+### What the sources say
+Continuing Prototype Paradise's interest in 'front-line workers' and non-professional participation, it hands teenagers the role of collectors and keeps the museum workers' voices.
+
+### Takeaways for teaching
+The key lesson is 'let teenagers be voice collectors': rather than treating them as pupils, it gives them the task of collecting, interviewing and re-presenting others' voices. For courses on sound, listening and knowing a place, it shows how a site (the museum grounds) and a role (collector) can let students practise listening to front-line workers and give it back as a sound performance.
+
+### Techniques
+- Have teenagers act as 'voice collectors' who interview and re-present front-line workers' voices.
+- Use the museum grounds as the performance site, with collectors leading audiences on a walk to hear the interview recordings in place.
+
+### Verification note
+To-verify: only one organiser's official page (Taitung County Government); a second independent source is pending.
+
+### Sources (original titles and links)
+- 【2023臺東聲音藝術節─隱沒的孕震帶】聲音工作坊（四）用耳朵 Revisit 臺東美術館（臺東縣政府，台東藝文平台）：原型樂園主導、寶桑國中青少年為心聲採集者、2023/10/22 兩場、臺東美術館園區、貢幼穎與蕭於勤帶領、上限 20 人: https://culture.taitung.gov.tw/activity/%E3%80%902023%E8%87%BA%E6%9D%B1%E8%81%B2%E9%9F%B3%E8%97%9D%E8%A1%93%E7%AF%80%E2%94%80%E9%9A%B1%E6%B2%92%E7%9A%84%E5%AD%95%E9%9C%87%E5%B8%B6%E3%80%91%E8%81%B2%E9%9F%B3%E5%B7%A5%E4%BD%9C%E5%9D%8A-4
+
+---
+
+## K123 Poor People's Taipei: Transfer Station (2024 pre-exhibition)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k123.html
+- Status: Verified
+- Place and year: Experimental gallery, Museum of Contemporary Art Taipei (Datong, Taipei), 2024 (27 Apr - 16 Jun)
+- Team / organiser: Co-organised by the Alliance for Learning from the Poor and Do You a Flavor (Zhu Gang-yong); curator Zhu Guan-zhen; MoCA Taipei; partner NGOs and people with experience of poverty (homeless people, migrant workers, mothers in precarity) as creators
+
+### Summary
+'Poor People's Taipei: Transfer Station' is the 2024 pre-exhibition of the 'Poor People's Taipei' project, co-organised by the Alliance for Learning from the Poor and Zhu Gang-yong of Do You a Flavor, entering an art venue for the first time - the experimental gallery of the Museum of Contemporary Art Taipei (27 Apr - 16 Jun).
+
+The show lets people with experience of poverty - homeless people, migrant workers, mothers in precarity - peel off their labels and speak of their Taipei as 'creators', with the display deliberately not marking their identity or status. They co-created with NGOs and artists: mothers in precarity told their stories through clay and scent-making; Dream City Youth looked back on their lives through painting and clay; Le Wo and a photographer made a hand-drawn 'migration map'; Wanderer's Kitchen interviewed people in parks. The show was divided into three zones: 'the nameless city', 'the lives of the infamous', 'another island'. (Numbers differ by source: CNA says 13 artist groups; Right Plus says 19 partner NGOs and artists.)
+
+Using 'Transfer Station' to echo Taipei as a city of migrants where many come to chase dreams but meet setbacks, the curator stresses that homeless and poor people have not 'left society' - they contribute to the city yet their history goes unremembered. That year the project also changed from annual to a biennial format.
+
+### What the sources say
+Curator Zhu Guan-zhen stresses that homeless and poor people have not 'left society' - they give to the city but their history is unremembered; the show deliberately omits creators' identity labels to foreground the works.
+
+### Takeaways for teaching
+The key lesson is 'let those concerned speak as creators and deliberately remove identity labels': rather than speaking for the vulnerable, it lets people with experience of poverty tell their own Taipei through clay, scent, painting and maps. For courses on poverty, housing and urban inclusion, it shows how co-creation and label-free curating can turn the labelled into listened-to subjects.
+
+### Techniques
+- Have people with experience of poverty co-create as 'artists', with the display deliberately not marking their identity or status.
+- Use accessible media - clay, scent-making, painting, hand-drawn maps - so participants can tell their own life experiences.
+- Curate in themed zones such as 'Transfer Station', linking individual stories into a question about the city's inclusiveness.
+
+### Verification note
+Confirmed: CNA and Right Plus independently corroborate the venue, dates, theme, people with experience of poverty co-creating as artists, and the shift to a biennial. Participant counts differ by source and are shown side by side (CNA 13 artist groups / Right Plus 19 partner NGOs and artists); Right Plus has a date typo (ending year 2022), so CNA's 27 Apr - 16 Jun is used.
+
+### Sources (original titles and links)
+- 首都另一面 在美術館看見貧窮人的台北（中央社，王寶兒，2024-04-26）：台北當代藝術館實驗展場、4/27–6/16、13 組藝術家及團體、貧窮經驗者以創作者身分、刻意不標示身分、館長駱麗真、張羽儀『友善的椅子計畫』: https://www.cna.com.tw/news/acul/202404260292.aspx
+- 到美術館看不一樣的臺北／2024 貧窮人的台北《轉運站》（Right Plus 多多益善，2024-06-07）：首次進藝術場館、改為雙年展、19 個合作 NGO 與藝術家共創、脆弱母親捏陶調香、樂窩『遷徙地圖』、三大展區、策展朱冠蓁: https://rightplus.org/2024/06/07/transfer-station-24/
+
+---
+
 # Glossary (86)
 
 ## Term: Issue-based art (議題本位藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html
-- Related cases: K01, K02, K03, K04, K13, K14, K20, K21, K27, K31, K37, K38, K39, K57, K58, K05, K40, K49, K78
+- Related cases: K01, K02, K03, K04, K13, K14, K20, K27, K31, K37, K38, K39, K57, K58, K05, K40, K49, K78, K117
 
 Definition: Art or projects defined by, and starting from, a specific social issue rather than by style or medium.
 
@@ -3935,7 +4094,7 @@ Under the Regulations for Public Art Installation, an installation plan must inc
 
 ## Term: Arts education (藝術教育)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-ed.html
-- Related cases: K31, K04, K21, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117
+- Related cases: K31, K04, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117
 
 Definition: Education that cultivates aesthetic sense, expression and understanding through learning and making art, often in schools or communities.
 
@@ -4467,7 +4626,7 @@ The platform's "urban development" issue tag is broader than urban renewal and a
 
 ## Term: New immigrants (新住民)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/new-immigrants.html
-- Related cases: K117, K05, K21
+- Related cases: K117, K05
 
 People who have settled in Taiwan through marriage or migration, such as foreign and mainland-Chinese spouses; their children are called the second generation.
 
@@ -4479,7 +4638,7 @@ In the platform's cases new immigrants often appear with migrant workers, as in 
 
 ## Term: Migrant workers (移工)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/migrant-workers.html
-- Related cases: K117, K14, K05, K20, K21, K65
+- Related cases: K117, K14, K05, K20, K65
 
 Foreign workers who come to Taiwan for industrial or caregiving work; official statistics split them into industrial and social-welfare categories.
 
@@ -4956,7 +5115,7 @@ Americans for the Arts' essay 'The Right to Culture' (citing Adams and Goldbard)
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -4973,7 +5132,7 @@ Local memory, family history, elders; especially kind to people less at ease wit
 
 ## Teaching method: Photovoice
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/photovoice.html
-- Cases using this method: K14, K38, K40
+- Cases using this method: K14, K38, K40, K18
 
 Hand the camera to participants and let them decide what to shoot and how they want to be seen.
 
@@ -5007,7 +5166,7 @@ Communities, classes, across generations; room for non-professionals and elders.
 
 ## Teaching method: Sound collection & soundscape
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/sound.html
-- Cases using this method: K07, K34, K40, K44, K04, K26
+- Cases using this method: K07, K34, K40, K44, K04, K26, K13
 
 Use recording to gather the sounds of a place or a group of workers into sound stories or an audio tour.
 
@@ -5024,7 +5183,7 @@ Labour, local memory; suits participants who would rather not be seen.
 
 ## Teaching method: Local & found-material making
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html
-- Cases using this method: K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101
+- Cases using this method: K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90
 
 Make work from local or discarded materials — fishing nets, driftwood, marine debris, old banners — so the material itself carries the issue.
 
@@ -5092,7 +5251,7 @@ Local memory, Hakka and ethnic cultures; care-station and senior settings.
 
 ## Teaching method: Working inside historical sites and military remains
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/site.html
-- Cases using this method: K112, K113, K08, K44, K45, K46, K64, K79, K07, K41, K96, K102
+- Cases using this method: K112, K113, K08, K44, K45, K46, K64, K79, K07, K41, K96, K102, K71
 
 Don’t treat the historical site as a backdrop; create or perform straight inside bomb shelters, bunkers, villages and old houses, so the space itself becomes both lesson and material; it is one educational application of site-specific art to memory-laden places.
 
@@ -5126,7 +5285,7 @@ Social housing, communities, elder care and cross-cultural settings that need tr
 
 ## Teaching method: Local masters and elders as teachers
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/craft.html
-- Cases using this method: K114, K09, K26, K33, K34, K57
+- Cases using this method: K114, K09, K26, K33, K34, K57, K87
 
 Deliberately invert the teacher–student roles: invite the community’s craftspeople and elders to teach, and co-create with participants through living local crafts (weaving, dyeing, ceramics, paper-craft, etc.).
 

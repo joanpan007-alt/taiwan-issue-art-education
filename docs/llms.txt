@@ -10,7 +10,7 @@
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：119 筆案例、86 條名詞、12 種教學方法，約 540 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：122 筆案例、86 條名詞、12 種教學方法，約 563 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -42,7 +42,6 @@
 - [《未來學家：給未來城市的生活練習》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k18.html)：台中・2025（10 月）
 - [補龍計畫（Open, and next 藝想實驗場）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k19.html)：桃園・2026（官方頁面：7/1–8/31；先前報導：6–8 月駐村、9 月台灣設計展）
 - [《共生窗景詩》公共藝術共創工作坊](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k20.html)：桃園・2026（工作坊 6/26、6/28，依報導日期推得）
-- [新住民和移工繪本創作課程（話．畫．看）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k21.html)：新竹・2019
 - [2019 浪漫台三線藝術季（首屆）「有的是時間」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k22.html)：桃園,新竹,苗栗,台中・2019（首屆）
 - [2025 成龍濕地國際環境藝術節「土地親像花」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k23.html)：雲林・2025（4/7–4/27 駐村）
 - [再。嘉義鄉村藝術行動](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k24.html)：嘉義・2022 起（報導稱今年為第 4 年）
@@ -138,9 +137,13 @@
 - [東河部落賽夏織女服飾復振（含 2026「從百年回望：賽夏族服飾文化展」）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k114.html)：苗栗・2017 起（2026 新展）
 - [慢島劇團《南薑．香茅．罌粟花》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k115.html)：桃園・2013 起（2026 全本首演，5/8–5/10）
 - [新竹市美術館《百合——直到觸及我們的情感象限》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k116.html)：新竹・2026（5/26–8/2）
-- [「話·畫·看」新住民暨移工母語繪本創作培力計畫（新竹生活美學館）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k117.html)：新竹・2022 起（2026「移工說說畫」7/18）
+- [「話·畫·看」新住民暨移工母語繪本創作培力計畫（新竹生活美學館）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k117.html)：新竹・2019 起（2026「移工說說畫」7/18）
 - [tamas 起源的路徑——游恩恩 Lihan Umaw 個展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k118.html)：高雄・2026（10/31–12/13）
 - [海筆子（台灣海筆子／海筆子 TENT16-18）帳篷劇](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k119.html)：新北・2004 起
+- [環南的餐桌—365天的市場旬味（環南市場公共藝術展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k120.html)：台北・2023（5/20–8/6；團隊 2021 起進駐 18 個月）
+- [搭垃圾車遊台北（Travelling Around Taipei with Garbage Trucks）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k121.html)：台北・2015（10/30–11/21，三個週末）
+- [用耳朵 Revisit 臺東美術館（2023 臺東聲音藝術節 原型樂園工作坊）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k122.html)：台東・2023（10/22）
+- [貧窮人的台北：轉運站（2024 前導展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k123.html)：台北・2024（4/27–6/16）
 
 ## 名詞解釋
 
