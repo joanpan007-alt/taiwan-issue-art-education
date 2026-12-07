@@ -6,11 +6,11 @@
 - 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
 - 語言：繁體中文為主；英文版另見 llms-full-en.txt。
 - 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
-- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-06
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-07
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：122 筆案例、86 條名詞、12 種教學方法，約 563 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：124 筆案例、90 條名詞、12 種教學方法，約 590 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -144,6 +144,8 @@
 - [搭垃圾車遊台北（Travelling Around Taipei with Garbage Trucks）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k121.html)：台北・2015（10/30–11/21，三個週末）
 - [用耳朵 Revisit 臺東美術館（2023 臺東聲音藝術節 原型樂園工作坊）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k122.html)：台東・2023（10/22）
 - [貧窮人的台北：轉運站（2024 前導展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k123.html)：台北・2024（4/27–6/16）
+- [美濃黃蝶祭](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k124.html)：高雄・1995 起（源於 1992 反美濃水庫運動；2016 起改雙年展）
+- [森川里海濕地藝術季](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k125.html)：花蓮・2018 起（溯自 2011 水梯田濕地生態環境裝置藝術展、2017 米粑流藝術季；每三年一次）
 
 ## 名詞解釋
 
@@ -233,6 +235,10 @@
 - [社會設計（參與式設計）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-design.html)：把設計方法用來處理複雜社會問題、以社會效益而非商業利益為優先的設計取向。
 - [批判教育學](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/critical-pedagogy.html)：把批判理論用到教育上的教育哲學與運動，主張教學應喚起「批判意識」、朝解放與社會正義前進。
 - [文化民主](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/cultural-democracy.html)：主張人人都有參與、創造文化的權利，重視由下而上的多元文化表達，而非只把既有藝術「普及」給大眾。
+- [環境美學](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/environmental-aesthetics.html)：對自然與人文環境的美感經驗與再發現；不只是自然景觀，也包含在地文化、集體記憶、日常生活風格與人際連結。
+- [里山倡議](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/satoyama.html)：2010 年聯合國生物多樣性公約大會提出的國際倡議，追求人與自然和諧共生、以永續方式管理森林—社區—農業構成的社會—生…
+- [大地倫理](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/land-ethic.html)：李歐波（Aldo Leopold）提出的環境倫理觀：把人際間的義務關係擴張到整個生態系，動力來自對大地的愛、尊重與對生…
+- [跨教育學](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/trans-pedagogy.html)：Pablo Helguera 提出的概念：把教育重新想像為一種只能發生在藝術中的創造歷程，融滲於社會參與式藝術與地方藝…
 
 ## 教學方法
 
