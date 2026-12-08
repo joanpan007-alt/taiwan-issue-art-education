@@ -6,7 +6,7 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-07
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-08
 - Contents: 124 cases, 90 terms, 12 teaching methods
 
 ---
@@ -3554,27 +3554,37 @@ To be verified: this run also read Money Weekly (4 Jul 2025, reporter Wu Shun-yu
 
 ## K106 2026 Sixteen Coming-of-Age Arts Festival (12th year) — 'Touch: Frequency of Youth'
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k106.html
-- Status: Pending verification
-- Place and year: Tainan Cultural Center, Taijiang Cultural Center, Wuyuan Hall, Tainan Public Library main branch, 2026 (12th year)
+- Status: Verified
+- Place and year: Tainan Cultural Center, Taijiang Cultural Center, Wuyuan Hall, Tainan Public Library main branch, 2026 (12th year, 18 Jul - 23 Aug)
 - Team / organiser: Tainan City Cultural Affairs Bureau; Lab Theatre
 
 ### Summary
-The 2026 festival reached its 12th year, themed 'Touch: Frequency of Youth', spread across Tainan Cultural Center, Taijiang Cultural Center, Wuyuan Hall and the new main branch of Tainan Public Library, continuing the Youth Theatre Project.
+The Sixteen Coming-of-Age Arts Festival is a youth arts festival run by the Tainan City Cultural Affairs Bureau. 2026 was its 12th year, themed 'Touch: Frequency of Youth', from 18 July to 23 August at venues including Tainan Cultural Center, Taijiang Cultural Center, Wuyuan Hall and the new main branch of Tainan Public Library.
+
+Its core Youth Theatre Project is run by the Bureau with Lab Theatre, supported by the Ministry of Culture and the TSMC Education and Culture Foundation. From March, 16- to 18-year-olds from 16 senior high and vocational schools across 19 districts of Tainan, Yunlin and Kaohsiung co-created an original play, 'Feel Seen'. The festival also offered taster classes in DJing, graffiti, street dance and rap, plus talks, a dance showcase, markets, a youth theatre observer programme and drama sessions for older residents in the community.
+
+'Feel Seen', the youth theatre's 12th original work, was scheduled for 22 and 23 August at Taijiang Theatre, with a market and outdoor performances in the Taijiang Cultural Center plaza on the same two days.
 
 ### What the sources say
 Reports note the 12th year, themed 'Touch: Frequency of Youth', spans Tainan Cultural Center, Taijiang Cultural Center, Wuyuan Hall and the new main library, continuing the Youth Theatre Project.
 
 ### Takeaways for teaching
-Themed 'Frequency of Youth', it spreads the youth festival from one theatre to several cultural venues across the city.
+The festival lets teenagers be makers, not only audiences; the techniques below can inform cross-school or club projects. Note: the sources do not say how much say students had over script and staging, and most of the material comes from the organiser.
 
 ### Techniques
+- Recruit teenagers across counties and schools and co-create an original play over several months.
+- Turn street culture (DJing, graffiti, street dance, rap) into taster classes within the festival.
+- Add a 'youth theatre observer' programme alongside performances, offering another way to take part.
 - Spread the youth festival from a single theatre to multiple cultural venues across the city.
 
 ### Verification note
-To be verified: so far only one report (UDN) covers the 2026 theme and venues; a second source is needed.
+Confirmed: the official Tainan Cultural Center event page (first-hand), ETtoday and Minjim News, together with the earlier UDN report, agree on the dates, theme, venues and the 'Feel Seen' performances. The media pieces largely draw on Cultural Affairs Bureau material, so they are not fully independent reporting.
 
 ### Sources (original titles and links)
 - 2026 第 12 年『Touch 青春的頻率』（聯合報，2026）: https://udn.com/news/story/7326/9615270
+- 臺南文化中心「十六歲正青春藝術節」活動頁（官方）：2026/7/18–8/23、節目表、《觸 Feel Seen》: https://www.tmcc.gov.tw/Project/C000021/18651d72-739c-43eb-b3e3-56b0ac4d9651
+- 台南「十六歲正青春藝術節」12週年登場（ETtoday，2026-07-08，林東良）：主題、據點、青少年扮戲計畫: https://www.ettoday.net/news/20260708/3197497.htm
+- 「十六歲正青春藝術節」台江文化中心邀你Touch青春頻率（民正新聞，2026-08-11）：工作坊、市集與《觸 Feel Seen》: https://www.minjim.com/archives/62139
 
 ---
 
@@ -3585,47 +3595,67 @@ To be verified: so far only one report (UDN) covers the 2026 theme and venues; a
 - Team / organiser: Miaoli County Traditional Settlement Culture Association (founder Lin Guang-qing)
 
 ### Summary
-The 2023 festival reached its 10th year, themed 'Reunion', on 5 February (before the Lantern Festival) at the Luzhunan old houses. It continued customs - the tortoise offering, digging radish lanterns, a costumed village parade and the Lantern-Festival procession - and showed 'Window Scenes', a year's co-creation by returnee artist Xu Xuan-chun (Ni Hua Studio) with community elders. The parade gathered five nearby primary schools and elders in self-painted costumes.
+The Luzhunan Haocaitou Arts Festival is a community arts festival held around the Lantern Festival in the old-house settlement of Luzhunan, Toufen, Miaoli, since 2014. 2023 was its 10th year, themed 'Reunion', calling villagers home to join the fun.
+
+It continued customs such as the tortoise offering and radish-lantern making, with lantern carving open to adults and children from 22 January to 5 February, and showed 'Window Scenes', a year's co-creation by returning young artist Xu Xuan-chun (Ni Hua Studio) with community elders.
+
+On the afternoon of 5 February a costumed village parade brought together five primary schools (Liuhe, Houzhuang, Xinyi, Yongzhen and Jianguo) and elders from the village's art companionship class, all wearing clothes they had painted themselves; in the evening lanterns were lit at Tongtian Temple and a blessing procession followed.
+
+### What the sources say
+The organiser says that for its 10th year, themed 'Reunion', it continued to show works by past artists together with 'Window Scenes', co-created by a young artist accompanying the elders.
 
 ### Takeaways for teaching
-Making a whole year of a returnee artist accompanying elders in co-creation the festival's backbone shows that community art is about long-term accompaniment, not a one-off show.
+Making a year of a returning artist's co-creation with elders the backbone of the exhibition shows that community art is about long-term accompaniment, not a one-off show. Note: the sources only briefly mention how the elders worked and how much say they had.
 
 ### Techniques
 - Make a whole year of a returnee artist accompanying community elders in co-creation the exhibition's backbone.
-- Have nearby schoolchildren and elders parade through the village in self-painted costumes, folding the show into Lantern-Festival customs.
+- Have nearby schoolchildren and elders parade together in self-painted costumes, folding the show into Lantern Festival customs.
+- Invite adults and children to carve radish lanterns, linking hands-on making to festival memory.
 
 ### Verification note
-Confirmed: the Miaoli travel site (official) and HiNet/Bo News corroborate the 2023 10th edition 'Reunion', the date, the radish-lantern procession and the 'Window Scenes' show.
+Confirmed: besides the official Miaoli tourism page, NVN News (17 Jan 2023) and a magazine excerpt on China Times (12 Jan 2023) read this time support the 10th year, the 'Reunion' theme, the 5 February events, radish lanterns and the parade of pupils and elders. The 'Window Scenes' show appears only on the official page.
 
 ### Sources (original titles and links)
 - 《團圓》2023蘆竹湳好采頭藝術祭（苗栗文化觀光旅遊網）：邁入第 10 個年頭、『團圓』、2/5、『窗情·窗景』特展: https://miaolitravel.net/Article.aspx?sNo=04007966
 - 2023蘆竹湳好采頭藝術祭《團圓》 鍾東錦點亮蘿蔔燈祈福繞境（HiNet 生活誌／波新聞）：第 10 個年頭、團圓、挖蘿蔔燈與遶境: https://times.hinet.net/news/24390579
+- 2023苗栗火旁龍・蘆竹湳好采頭 邀民眾苗栗鬧元宵（視傳媒，2023-01-17）：第十年、2/5、五所國小與藝術陪伴課長輩踩庄: https://nvns.net/news_view.php?new_sn=30354&new_csn=1467
+- 古厝聚落感受家與藝術氛圍 手作蘿蔔燈惜福過好年（中時新聞網，摘自《行遍天下》，2023-01-12）：十週年、「團圓」、1/22–2/5 蘿蔔燈: https://www.chinatimes.com/realtimenews/20230112000042-264215
 
 ---
 
 ## K108 2020 Luzhunan Haocaitou Arts Festival — 'Original Heart'
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k108.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Luzhunan old settlement and Tongtian Temple, Toufen, Miaoli, 2020 (through 30 Apr)
 - Team / organiser: Miaoli County Traditional Settlement Culture Association (founder Lin Guang-qing)
 
 ### Summary
-The 2020 festival, themed 'Original Heart' (Year of the Rat), ran through 30 April at Luzhunan. Hong Cui-juan made a cute 'QQ rat' blending the rat year with the local radish-lantern image; Ni Rui-hong painted a village doctor's family story; Zhang Bo-jie lit an old house with stained glass; returnee youth Chen Jie-wei made new radish lanterns - all around the Tongtian Temple's tortoise offering and procession.
+The Luzhunan Haocaitou Arts Festival is a community arts festival held around the Lantern Festival in the old-house settlement of Luzhunan, Toufen, Miaoli. It was started in 2014 by Lin Guang-qing, founder of a porcelain brand, and friends. 2020 was its 7th year, themed 'Original Heart'.
+
+Six artists (Hong Cui-juan, Ni Rui-hong, Zhang Bo-jie, Chen Jie-wei, Chen Mei-yu and Zhan Yun-xuan) worked with kindergarten children to show installations in the settlement. For example, Hong Cui-juan made a 'QQ rat' joining the Year of the Rat with radish lanterns, Ni Rui-hong painted the family story of a village doctorate holder, Zhang Bo-jie lit an old house with stained glass, and returning youth Chen Jie-wei made new radish lanterns. The Lin family ancestral house also showed the ceramic udu instruments from the Ju Percussion Group's percussion theatre 'Mud'.
+
+The installations ran until 30 April. On Lantern Festival day, 8 February, events included radish-lantern carving, a blessing procession with a radish-lantern sedan chair and the children's play 'Flaming Mountain'.
 
 ### What the sources say
 Reports note the 2020 'Original Heart' edition tied the Year of the Rat to Luzhunan's radish-lantern imagery, with resident artists turning the community's people and stories into works.
 
 ### Takeaways for teaching
-Using 'Original Heart' to summon returnees' longing for home, with resident artists turning the community's people and stories into works, is classic community residency art.
+The festival puts art back into a lived-in old settlement and ties it to Lantern Festival customs, a model for 'community stories plus festival' lessons. Note: the reports do not detail what the kindergarten children and residents actually made.
 
 ### Techniques
-- Invite artists in residence to turn the community's people and stories into local works.
+- Have artists create installations together with kindergarten children.
+- Turn the community's people and stories (a local scholar's family, radish lanterns) into local works.
+- Place installations in the old settlement so visitors see them in a lived-in space.
+- Connect hands-on making to Lantern Festival custom through lantern carving and a procession.
 
 ### Verification note
-To be verified: so far only one report (Yam/Dacheng) covers the 2020 edition; a second source is needed.
+Confirmed: the Yam / Dacheng report and UDN agree on the theme 'Original Heart', the artists, the run to 30 April and the 8 February events. The Miaoli tourism site carries the same text as Dacheng and counts only as an official repost; the '7th year' and kindergarten collaboration appear only in UDN.
 
 ### Sources (original titles and links)
 - 2020蘆竹湳好采頭藝術祭（蕃薯藤 Yam／大成報）：主題『初心』、鼠年、洪翠娟 QQ 鼠、倪瑞宏、張博傑、陳杰蔚駐村創作: https://n.yam.com/Article/20200205395099
+- 蘆竹湳好采頭藝術祭 裝置藝術融入古厝（聯合新聞網，2020）：6 位藝術家與幼兒園學童合作、展至 4/30: https://udn.com/news/story/7324/4306245
+- 蘆竹湳好采頭藝術祭「初心」3千盞陶瓷蘿蔔燈（聯合新聞網，2020）：第 7 年、蘿蔔燈轎遶境、元宵節目: https://udn.com/news/story/7324/4323281
+- 2020蘆竹湳好采頭藝術祭（苗栗文化觀光旅遊網，2020-02-06；與大成報同稿）: https://www.miaolitravel.net/Article.aspx?sNo=04007472
 
 ---
 
@@ -3636,19 +3666,32 @@ To be verified: so far only one report (Yam/Dacheng) covers the 2020 edition; a 
 - Team / organiser: Residents and elders of the Kaadaadaan (Dianguang) community, adapting and self-performing
 
 ### Summary
-The drama version of 'The Tale of Leigonghuo' was first staged in the Dianguang tribe in 2013. In the 1896 Battle of Leigonghuo, the Amis of Dianguang (old name Leigonghuo, for its mud volcano) repelled remnant Qing troops with bamboo cannon; elders adapted the history into a play, first performed in the harvested rice field as part of a community-regeneration series, winning local acclaim with its comic acting, home-made props and invention - the origin of the yearly 'Rice-Fragrance Theatre'.
+Dianguang (Kaadaadaan) in Guanshan, Taitung, was formerly called Leigonghuo. In the 1896 Battle of Leigonghuo the local Amis used bamboo cannon to repel remnant Qing troops who coveted their land. 'The Tale of Leigonghuo' is the tribe's play bringing that history to the stage.
+
+Elders adapted the history into a play performed by the people themselves. A 2013 citizen-journalism report records the drama version, part of a community-regeneration series, being performed for the first time in the harvested Dianguang rice field: it opened with Amis songs and retold the story with home-made props and comic, exaggerated acting.
+
+The play went on being performed. A 2019 account describes it as performed entirely in the mother tongue with sets built from rice straw, with participation widening from mostly elders in the first year to three generations. 2023 reports call that year's staging the 11th, by then expanded into the 'Leigonghuo Culture and Life Festival'.
+
+### What the sources say
+A citizen journalist recorded this drama version of the Battle of Leigonghuo, adapted by elders and performed for the first time in the Dianguang rice field, showing the historical repelling of Qing soldiers with bamboo cannon.
 
 ### Takeaways for teaching
-Elders adapting the tribe's collective memory into a play staged in their own rice field is the most elemental start of a community preserving oral history through theatre - performers and audience are all the tribe's own.
+Elders adapting tribal memory into a play staged in their own rice field is a simple, direct way to keep oral history alive through theatre. Note: this is the tribe's own history and language, so classes borrowing the method should not simply act out another people's story.
 
 ### Techniques
 - Have tribal elders adapt collective historical memory into a play, self-performed in the harvested rice field.
+- Open with Amis songs and use home-made props to restage the historical event.
+- Perform in the mother tongue with rice-straw sets, making language and land part of the play.
+- Over the years, bring three generations onto the stage together.
 
 ### Verification note
-To be verified: so far only PeoPo citizen journalism (2013) records the first drama staging; a second source is needed.
+To be verified: details of the 2013 first rice-field staging still rest on a single 2013 PeoPo citizen report. Sources from 2019 and 2023 read this time confirm the play kept being performed (2023 was the 11th time, consistent with a 2013 start), but none states a 2013 premiere outright, and the 2013 report itself mentions 'recent performances', so whether it was the very first staging is unconfirmed.
 
 ### Sources (original titles and links)
 - 雷公火之役電光首演（戲劇版）（PeoPo 公民新聞，2013）：1896 雷公火之役、耆老改編、首度在電光稻田演出: https://www.peopo.org/news/226173
+- 『戲說雷公火』電光部落稻香劇場開演（PeoPo 公民新聞，2023-12-18，王政魁）：第 11 次演出: https://www.peopo.org/news/666941
+- 關山電光火生活節 邀民眾認識電光部落（原視新聞網，2023-12-22）：邁入演出第 11 年: https://news.ipcf.org.tw/107386
+- 戲說雷公火×巴歌浪辦桌（台東製造，2019-09-27）：收割後農田舞台、全母語演出、三代參與: https://www.zztaitung.com/16377/1071215
 
 ---
 
@@ -3659,20 +3702,29 @@ To be verified: so far only PeoPo citizen journalism (2013) records the first dr
 - Team / organiser: Institute of Arts Management and Entrepreneurship, NSYSU (project lead Xie Feng-yi; advisor Xie Rong-feng); in collaboration with Tu Yi-wen (NYCU)
 
 ### Summary
-'Zhongzhou Jin-Yu Festival 2.0', led by NSYSU graduate student Xie Feng-yi, continued with support from the Kaohsiung Cultural Affairs Bureau's community-building and village-culture programme. Compared with the first edition, 2.0 centred on documentary research, working with NYCU researcher Tu Yi-wen to trace Zhongzhou's relocation under state policy, the building of the Zhongxing public housing and residents' sense of space, and publishing Zhongzhou's first local journal.
+The Zhongzhou Jin-Yu Festival is an installation art festival founded in 2021 in Zhongzhou, Qijin, Kaohsiung, by teachers and students of the Institute of Arts Management and Entrepreneurship at National Sun Yat-sen University; its name evokes the lingering echo after the waves. 'Jin-Yu Festival 2.0' was carried on by graduate student Xie Feng-yi with support from the Kaohsiung Cultural Affairs Bureau's community-building and village-culture programme.
+
+2.0 offered installations, guided tours, workshops and talks, with works by Lu Yun-shan, Huang Chen-feng and Su Jui-hao on the sea, daily-life celebration and life below sea level. Built around documentary research, the team worked with National Yang Ming Chiao Tung University researcher Tu Yi-wen to trace Zhongzhou's relocation under state policy, the building of the Zhongxing public housing and residents' sense of space.
+
+The team published the first local journal of Zhongzhou; the university says its history and art tours drew 130 participations.
+
+### What the sources say
+Reports say 2.0 took the community art festival as its form and documentary research as its backbone, preserving the traditional settlement sense of space common among Zhongzhou residents.
 
 ### Takeaways for teaching
-The second edition shifts from 'holding an installation show' to 'leaving a record' - working with a sociology researcher to document relocation history and publish a local journal, showing how a community festival can settle into durable local knowledge.
+The second edition extends from showing installations to leaving a record: working with a researcher to trace relocation history and publishing a local journal, so a festival settles into lasting local knowledge. Note: the material comes mostly from the university, and residents' role in the research and journal is not described.
 
 ### Techniques
 - Work with a sociology researcher to document the relocation history and residents' sense of space, publishing a local journal.
+- Pair installations with history-and-art tours that walk people through the community.
 
 ### Verification note
-Confirmed: 1111 and Epoch Times corroborate '2.0' led by Xie Feng-yi, supported by the city's community-building programme, the collaboration with NYCU's Tu Yi-wen, and the local journal.
+Confirmed: besides the earlier 1111 and Epoch Times reports, the NSYSU institute's own news page (first-hand) was read this time. The three share similar headlines and appear to come from one university release, so independence is limited. That page says 2.0 was funded under the 2023 programme year, which differs from the 2024 shown here and needs checking.
 
 ### Sources (original titles and links)
 - 青年返鄉再造 中山大學藝管所『中洲津餘祭』協力地方創生（1111 產經新聞網，2024）: https://www.1111.com.tw/news/jobns/156983
 - 青年返鄉再造『中洲津餘祭』協力地方創生（大紀元，2024-07-22）：津餘祭 2.0、謝鳳儀、高市文化局社造計畫、涂懿文（陽明交大）、遷村中興國宅、《津洲刊》: https://www.epochtimes.com/b5/24/7/22/n14296032.htm
+- 青年返鄉再造－藝管所「中洲津餘祭」協力地方創生（中山大學藝管所；一手資料）：2021 首屆、2.0 作品與《津州刊》、112 年計畫、導覽 130 人次: https://artsmanagement.nsysu.edu.tw/p/406-1312-336311,r4706.php?Lang=zh-tw
 
 ---
 
@@ -3695,10 +3747,12 @@ Continuing the community-theatre model, it brings the temple courtyard into the 
 - Continue the community-theatre model, bringing the temple courtyard (Putian Temple) into the performance space.
 
 ### Verification note
-To be verified: so far only one report (UDN) covers the 2026 dates and programme; a second source is needed.
+To be verified: the official site and UDN both show the 2026 edition in Fangyuan, Changhua, closing on 1 August. However, the official site gives a 25 July opening and names the closing work 'My Vow', performed at the fishermen's plaza and interpreting the 'Universal Gate' sutra chapter through Nanguan music. This page's wording, based on UDN (from 26 July, closing with 'Universal Gate' at Putian Temple), does not match and awaits editorial correction.
 
 ### Sources (original titles and links)
 - 彰化『潮芳苑』四大系列活動開跑 『普門品』壓軸（聯合報，2026-07-26，簡慧珍）：2026 屆 7/26–8/1、四大系列: https://udn.com/news/story/7325/9652179
+- 2026潮芳苑｜看見灘地藝術季官方網站：新聞「彰化灘地成劇場 芳苑立約『十願』」（主辦方一手資料）: https://fyi.artfest.com.tw/newsdetail/70
+- 2026潮芳苑官方網站「潮劇場」節目頁：《我願》8/1、芳苑漁民廣場、社區劇場成員演出: https://fyi.artfest.com.tw/theater
 
 ---
 
@@ -3709,7 +3763,11 @@ To be verified: so far only one report (UDN) covers the 2026 dates and programme
 - Team / organiser: Organised by the Taoyuan City Cultural Affairs Bureau (confirm level via official site); project lead Chen Hsuan-cheng; curators Lin Yu-chieh, Huang Wan-wen; artists incl. Yang Shih-yi, Li Kuei-chih, Takahito Kimura, Wang Wen-chih
 
 ### Summary
-The 2026 Taoyuan Land Art Festival, themed 'Pearl Coast', turned about 35 km of Taoyuan's western coast into the venue, 4 Jul - 30 Aug, around the ports, dunes, algal reefs and stone weirs of Dayuan, Guanyin and Xinwu. Led by project lead Chen Hsuan-cheng and the curatorial team, it invited artists to make site-specific works where migratory birds and marine life meet fishing, industry and residents' lives, often asking how people can live with the coast - some referencing local stone-weir techniques, some imaging beach-cleanup volunteers. The organiser says campus camps and community co-creation workshops were held in preparation, with walking tours and art workshops during the run. Reports cite about 70-72 works and 13 countries, with over 2.45 million visits (a single-source figure); some works are to be kept on or off site.
+The 2026 Taoyuan Land Art Festival, themed 'Pearl Coast', turned about 35 km of Taoyuan's western coast into its venue from 4 July to 30 August, around the fishing ports, dunes, algal reefs and stone weirs of Dayuan, Guanyin and Xinwu.
+
+Led by project lead Chen Hsuan-cheng and the curatorial team, it invited artists from Taiwan and abroad to make site-specific works where migratory birds and marine life meet fishing, industry and residents' lives. Works often ask how people can live with the coast, some referencing local stone-weir techniques and some picturing beach-cleanup volunteers. The organiser says campus camps and community co-creation workshops were held in preparation, with walking tours and art workshops during the run.
+
+The city government announced 72 works and art teams from 13 countries (some early reports said about 70). It reported 40 cultural-heritage campus camps and community co-creation workshops in preparation, over 2.45 million visits during the run, and about 40 works to be kept on site or moved for preservation. From this edition the festival became a biennial.
 
 ### What the sources say
 The organiser frames it on the 'Pearl Coast', with principles of coexistence with nature and sustainability; works approach settlement memory, ecological migration, coastal landscape and human-nature coexistence.
@@ -3723,7 +3781,7 @@ Treating a whole stretch of coast as the venue, with works hugging ports, dunes,
 - Make works imaging beach-cleanup volunteers, tied to corporate-adopted coastal cleanups.
 
 ### Verification note
-Confirmed: the theme, locations and dates are corroborated by two Liberty Times reports (different reporters), UDN, Shopping Design and CTi; Yuan Ze students' participation is a non-organiser record. Visitor numbers, session counts, the 70/72 figure and specific community co-creation are to be verified.
+Confirmed: the theme, locations and dates are corroborated by two Liberty Times reports (different reporters), UDN, Shopping Design and CTi; Yuan Ze students' participation is a non-organiser record. A Taoyuan News item (credited to the Cultural Affairs Bureau) and TMNU were also read: the 72 works, 2.45 million visits and session counts are organiser figures with no independent count, and specific community co-creation works and communities remain to be verified.
 
 ### Sources (original titles and links)
 - 桃園地景藝術節以珍珠海岸線為主題（自由時報，2026-06-15，李容萍）：自然共生、永續經營、部分為社區共創: https://news.ltn.com.tw/news/life/breakingnews/5473289
@@ -3732,6 +3790,8 @@ Confirmed: the theme, locations and dates are corroborated by two Liberty Times 
 - 桃園地景藝術節 72 件、13 國（Shopping Design）：策展團隊以田野踏查、地方訪談與社區協作發展作品: https://www.shoppingdesign.com.tw/post/view/13563
 - 桃園地景藝術節 58 天逾 245 萬人次（中天新聞網，2026-09-04，賴韻如）：40 場校園工作營與社區共創工作坊、22 場走讀小旅行與工作坊、約 40 件原地或移地保存: https://ctinews.com/news/items/bKxrXzk7W9
 - 元智大學師生參與策展與創作、《重生：拾光者》以淨灘志工為意象（1111 新聞／元智相關稿）: https://www.1111.com.tw/news/jobns/166951
+- 2026桃園地景藝術節圓滿落幕 58天吸引逾245萬人次（桃園新聞網，2026-09-03；出處為市府文化局）：72 件、40 場工作營與工作坊、約 40 件保存: https://tnews.cc/03/News/View/1102384
+- 2026桃園地景藝術節7/4登場 打造地景藝術品牌（TMNU，2026-07-04；來源桃園市政府）：改為雙年展、13 國藝術團隊: https://www.tmnu.org.tw/news/3303
 
 ---
 
@@ -3742,7 +3802,11 @@ Confirmed: the theme, locations and dates are corroborated by two Liberty Times 
 - Team / organiser: Organised by the Hsinchu City Government; 2026 curated by Jiego Creative; artists incl. Takahito Kimura, Elena Redaelli, Chou Hsueh-han, Chu Wei-lung, Chen Sheng-wen, Ting Chien-chung, Mu-Zi-11 studio
 
 ### Summary
-The 2026 Xiangshan Wetland Art Festival, themed 'Step by Step', ran 2 Oct - 1 Nov, placing works across Xiangshan's tidal flats, fishing port and communities so viewing and observing the tides and wetland ecology happen together. The edition had 8 works; Chou Hsueh-han invited Meishan community residents to co-create, with the result placed in the Bao'an Temple pavilion, and another work collected residents', travellers' and wetland patrollers' memories of Xiangshan. Held in a migratory-bird habitat, the tension between art and ecology is part of its subject: in 2024 birdwatchers criticised a large installation as possibly disturbing waterbirds (the city said it was temporary), and in 2025 budget cuts shrank it to 5 works - making it a case for discussing how art and ecology coexist.
+The 2026 Xiangshan Wetland Art Festival, themed 'Step by Step', ran 2 Oct - 1 Nov, placing works across Xiangshan's tidal flats, fishing port and communities so viewing and observing the tides and wetland ecology happen together.
+
+The edition had 8 works. Chou Hsueh-han's work for Xiangshan turned the coast, oyster farming and oyster shells into repeating patterns, using cut and collaged everyday paper, and invited Meishan community residents to co-create, with the result placed in the Bao'an Temple pavilion. Another work collected residents', travellers' and wetland patrollers' memories of Xiangshan. Held in a migratory-bird habitat and tidal flat, the festival has the tension between art and ecology as part of its subject.
+
+In 2024 birdwatchers criticised a large installation as possibly disturbing waterbirds (the city said it was temporary and painted in the studio), and in 2025 budget cuts shrank the show to 5 works, drawing criticism from a councillor. These disputes make it a case for discussing how art and ecology coexist.
 
 ### What the sources say
 The curators say they put the wetland's tides, ecology and community life into the works, inviting visitors to walk Xiangshan and leave a connection with the place.
@@ -3752,17 +3816,19 @@ Holding the festival in a bird habitat and tidal flat itself makes 'does art int
 
 ### Techniques
 - Place works across the tidal flat, fishing port and community so viewing and observing the tides and ecology happen together.
-- Invite local Meishan community residents to co-create, returning the result to a community space.
+- Share a way of making repeating patterns by cutting and collaging paper, invite Meishan residents to co-create, and return the result to the temple pavilion in the community.
 - Collect the memories of residents, travellers and wetland patrollers about the place, and turn them into a work.
 
 ### Verification note
-To be verified: the 2026 edition's reports appear to share a source with a city-government advertorial; its standalone independence is weak. The series' existence and the wetland-installation / ecology theme are supported by independent 2024 (CNA + UDN, the birdwatching controversy) and 2025 (Liberty Times) reporting.
+To be verified: the 2026 edition's reports appear to share a source with a city-government advertorial; its standalone independence is weak. The series' existence and the wetland-installation / ecology theme are supported by independent 2024 (CNA + UDN, the birdwatching controversy) and 2025 (Liberty Times) reporting. A UDN 500 Times piece and a Yam report read this time closely follow city material, with no interviews of residents or artists, so they do not add independent support.
 
 ### Sources (original titles and links)
 - 2026 香山濕地藝術季『踏走一道波痕』（客新聞，2026-10-08）：新竹市府主辦、擷果創意策展、8 件作品、美山社區共創: https://hakkanews.tw/2026/10/08/306391/
 - 2026 香山濕地藝術季（經濟日報轉欣傳媒，2026-10-16）：展期與作品、賞蟹步道與香山濕地: https://money.udn.com/money/story/123060/9818426
 - 2026 香山濕地藝術季（Shopping Design，2026-10-12，大量採用策展方圖文）：主題與作品介紹: https://www.shoppingdesign.com.tw/post/view/13846
 - 新竹香山濕地免費看展打卡（bella，2026-10-28）：展點與作品: https://www.bella.tw/articles/travel%26foodies/60733/hsinchu-free-exhibition-photo-spots-xiangshan-wetland-2026
+- 2026香山濕地藝術季登場（聯合 500 輯，2026-10-06）：周學涵《履寶磚：香山》的圖案元素、紙張拼貼與居民共創（內容與市府資料相近）: https://500times.udn.com/wtimes/story/12672/9798307
+- 海風與潮汐化身藝術！香山濕地藝術季登場（蕃新聞／Yes新聞，2026-10-08；轉述市府）: https://n.yam.com/Article/20261008664993
 
 ---
 
@@ -3773,7 +3839,11 @@ To be verified: the 2026 edition's reports appear to share a source with a city-
 - Team / organiser: Donghe Community Development Association, Nanzhuang, Miaoli (2026 Miaoli show organiser); Donghe tribal weavers (Feng Li-chu, Feng Yu-ting, etc.); mentors Yuma Taru, Lin Shu-li
 
 ### Summary
-Saisiyat weaving had suffered a break in transmission. Weavers of the Donghe tribe in Nanzhuang, Miaoli analysed techniques from museum collections and heirloom garments and, over several years, relearned them and remade costumes - some so family could wear them to ceremonies. In 2017 Donghe and Walo communities co-curated with NTU's Museum of Anthropology, remaking about ten garments from c.1900 under mentors Yuma Taru and Lin Shu-li, partly for the 2016 Pasta'ay decennial ritual. In 2026 their work was shown at the Shung Ye Museum in Taipei and the Saisiyat Folklore Museum in Miaoli, the latter organised by the Donghe association, showing weaving instruction, collection analysis and remaking. The costumes are not only to be looked at - they return to the tribe's life and ritual, a community-led revival made by the members' own hands.
+Saisiyat weaving had suffered a break in transmission. Women weavers of the Donghe tribe in Nanzhuang, Miaoli analysed techniques from museum collections and heirloom garments and relearned them. According to a new book compiled by the Donghe Community Development Association, this revival began around 2014, rebuilding the craft through workshops, fieldwork and cross-disciplinary collaboration.
+
+In 2017 the Donghe and Walo communities worked with National Taiwan University's Museum of Anthropology on an exhibition about recovering a century of Saisiyat dress. Under mentors Yuma Taru and Lin Shu-li the weavers remade about ten garments from around 1900, partly so family members could wear them at the 2016 decennial Pasta'ay ritual.
+
+From April 2026 the Shung Ye Museum of Formosan Aborigines in Taipei showed work by 13 Donghe weavers. From 2 October to 29 November the Donghe association held a Saisiyat costume culture exhibition at the Saisiyat Folklore Museum in Miaoli, presenting weaving instruction, collection analysis and remaking. The garments are not only to be looked at; they return to the people's life and ritual.
 
 ### What the sources say
 Reports: the Shung Ye show featured work by 13 Donghe weavers who spoke of the time and setbacks of weaving and of blessing rituals and hoped to open a weaving class; the 2017 literature records weavers taking three years to relearn and remaking about ten c.1900 garments.
@@ -3785,15 +3855,18 @@ Relearning a nearly-lost weaving craft makes cultural revival a community's long
 - Analyse weaving techniques from museum collections and heirloom garments, relearning and remaking the costumes step by step.
 - Remake costumes so family can wear them to ceremonies, reconnecting the craft to life and ritual.
 - Have the community organisation lead the curation, with tribal members themselves weaving and exhibiting.
+- Rebuild a lost weaving technique step by step through workshops and fieldwork.
 
 ### Verification note
-Confirmed: the weavers' costume revival is corroborated by TITV News (15 Apr 2026, interviews with weavers Feng Li-chu / Feng Yu-ting and curator Lin Shu-li) and the Indigenous Peoples' Literature no. 33 (2017: NTU Museum of Anthropology collaboration, about ten c.1900 garments remade, mentors Yuma Taru and Lin Shu-li, for the 2016 Pasta'ay decennial). The two October 2026 Miaoli pieces are similar and county-sourced, corroborating only that the 2026 show took place.
+Confirmed: the weavers' costume revival is corroborated by TITV News (15 Apr 2026, interviews with weavers Feng Li-chu / Feng Yu-ting and curator Lin Shu-li) and the Indigenous Peoples' Literature no. 33 (2017: NTU Museum of Anthropology collaboration, about ten c.1900 garments remade, mentors Yuma Taru and Lin Shu-li, for the 2016 Pasta'ay decennial). The two October 2026 Miaoli pieces are similar and county-sourced, corroborating only that the 2026 show took place. A bookshop description of a 2026 book (compiled by the community association, published by the Shung Ye Museum) and a listing for the 2017 NTU exhibition were also read; the start 'around 2014' appears only in the book description.
 
 ### Sources (original titles and links)
 - 順益博物館展出 13 位東河部落織女作品（原視新聞網，2026-04-15）：織女風麗珠、風育婷與策展人林淑莉受訪，談織布耗時、祈福儀式、盼開織布教室: https://news.ipcf.org.tw/199572
 - 台大人類學博物館與東河、瓦祿社區合作策展（原住民族文獻第 33 期，2017-08）：織女花三年重學、重製約 1900 年代十件衣物、尤瑪・達陸與林淑莉指導、為 2016 巴斯達隘十年大祭: https://ihc.cip.gov.tw/EJournal/EJournalCat/392
 - 苗栗『從百年回望：賽夏族服飾文化展』由東河社區發展協會主辦（自由藝文網，2026-10-02，蔡政珉）: https://art.ltn.com.tw/article/breakingnews/5593270
 - 苗栗賽夏族服飾文化展（聯合新聞網，2026-10-03，胡蓬生；資訊主要來自縣府）: https://udn.com/news/story/7324/9792488
+- 《從百年回望，走向下一個百年：Walo賽夏織女的服飾復振之路》書籍介紹（台灣e店；東河社區發展協會編著、順益博物館 2026-06 出版）：約 2014 年起復織: https://www.taiouan.com.tw/zh-TW/product/bg2519
+- 「織出祖先的紋路：尋回賽夏百年服飾風華展」展覽資訊（iMuseum，簡體）：2017/9/22–11/20、台大人類學博物館、瓦祿部落與東河社區: https://art.icity.ly/events/h4qwbk1
 
 ---
 
@@ -3804,26 +3877,35 @@ Confirmed: the weavers' costume revival is corroborated by TITV News (15 Apr 202
 - Team / organiser: Slow Island Theatre (director Wang Ke-yao; playwright-director Chiang Fu-chin)
 
 ### Summary
-'Galangal, Lemongrass, Poppies' is a theatre work by Taoyuan's Slow Island Theatre on a Yunnan-Myanmar-Thailand migrant family, premiered in full at the 2026 Taoyuan Iron Rose Arts Festival (Taoyuan Performing Arts Center, 8-10 May). Its core is Yang Qian-ya, a second-generation migrant from northern Thailand, trying to recover the recipe of her father's 'beef offal soup' - a search for flavour that becomes a circular tracing of her father's and her own origins. Playwright-director Chiang Fu-chin spent a month and a half on fieldwork in northern Myanmar and Thailand in 2014, polishing this atypical 'borderland story' over thirteen years. The work shows that lives labelled 'marginal', 'minority' or 'other' are deeply part of Taiwan's making, trying to narrow the distance between communities; in 2026 TNUA Press prepared the script for publication.
+'Galangal, Lemongrass, Poppies' is a theatre work by Taoyuan's Slow Island Theatre about a Yunnan-Myanmar-Thailand migrant family, starting from the family of company head Wang Ke-yao. Its full production premiered at the 2026 Taoyuan Iron Rose Arts Festival (Taoyuan Performing Arts Center, 8-10 May).
+
+Its protagonist, Yang Qian-ya, a second-generation migrant from northern Thailand, tries amid hardship to recover the recipe for the Yunnanese beef offal soup of her father's memory, uncovering his origins and her own. Playwright-director Chiang Fu-chin spent about thirteen years on it: reading nearly thirty history books, doing about a month and a half of fieldwork in northern Myanmar and Thailand in 2014 and interviewing 25 people, then going through several play readings and related works before the full production.
+
+On stage, projections show poppy fields, jungle, maps of the competing forces and a timeline of events, and the cast includes children of migrants. The work shows that lives labelled 'marginal' or 'other' are deeply part of the making of Taiwan; the Taipei National University of the Arts press was preparing the script for publication.
 
 ### What the sources say
 Director Chiang says she first thought she could write a 'lone-army Formosa Village', but fieldwork showed reality was far more complex and that single voices easily dominate, so she went into the field for truer life samples.
 
 ### Takeaways for teaching
-Using an 'irreproducible home dish' as the narrative trigger to stage a migrant history obscured by mainstream narratives models entering a sensitive community's history through food memory and long fieldwork. Note: this is theatrical representation, not the community's own account - mind the question of voice.
+An 'irreproducible home dish' sparks the narrative, and long fieldwork opens up a rarely told migrant history. Note: this is theatrical representation, not the community's own account. A review on the NCAF performing-arts review site found it moving but noted that the vast narrative and unfamiliar background are demanding, so give students historical context first.
 
 ### Techniques
 - Use an irreproducible home dish (beef offal soup) as the narrative trigger, entering a migrant family's history through food memory.
 - Gather migrant families' life stories through long fieldwork (in northern Myanmar and Thailand) and turn them into a theatre script.
 - Use theatre to tell stories of marginalised groups obscured by mainstream narratives, narrowing distance between communities.
+- Project maps of the competing forces and a timeline so the audience can follow unfamiliar history.
+- Cast children of migrants and bring languages such as Yunnanese onto the stage.
 
 ### Verification note
-Confirmed: a money.udn feature and PAR performing-arts magazine corroborate the theme (a second-generation migrant's root-search), Chiang Fu-chin's 13 years of fieldwork and the 2026 Iron Rose premiere (8-10 May); the NCAF grant archive (official) corroborates the development since 2013. The troupe's own blog is a first-person account, not independent.
+Confirmed: a money.udn feature and PAR performing-arts magazine corroborate the theme (a second-generation migrant's root-search), Chiang Fu-chin's 13 years of fieldwork and the 2026 Iron Rose premiere (8-10 May); the NCAF grant archive (official) corroborates the development since 2013. The troupe's own blog is a first-person account, not independent. An independent review by Bai Fei-lan on the NCAF review site, the OPENTIX programme page and a 2017 NCAF grant report were also read. The grant report gives 40 days of fieldwork; the Economic Daily News says a month and a half.
 
 ### Sources (original titles and links)
 - 橫跨四國、三代人生命溯源 慢島劇團《南薑 香茅 罌粟花》上演（經濟日報／聯合，2026）：泰北移民第二代尋父親的牛趴脯湯配方、姜富琴 13 年田野、2026 鐵玫瑰藝術節 5/8–5/10: https://money.udn.com/money/story/122328/9490742
 - 《南薑．香茅．罌粟花》溫柔訴說被掩蓋的故事（PAR 表演藝術雜誌）：以味覺記憶出發的尋根、2026 鐵玫瑰藝術節桃園展演中心: https://par.npac-ntch.org/tw/article/doc/HHSTPDT67C
 - 慢島劇團國藝會補助成果檔案（國藝會補助成果檔案庫）：2013 滇緬移民故事集讀劇會、2016 華山烏梅劇院讀劇、2020 中原大學讀劇等發展史: https://archive.ncafroc.org.tw/result?id=ff493d8318684381b6ffa9e82ff36e80
+- 故土、血脈與國家，誰才能定義「家」？（表演藝術評論台，白斐嵐，2026-05-28）：獨立評論，投影手法與保留意見: https://pareviews.ncafroc.org.tw/comments/3705e687-2598-4d97-a38b-2b64da0010b2
+- 2026桃園鐵玫瑰藝術節《南薑．香茅．罌粟花》節目頁（OPENTIX）：十三年創作、演員與語言顧問: https://www.opentix.life/event/2004900898499624960
+- 滇緬泰移民影音書寫計畫（國藝會補助成果檔案庫）：史書閱讀、2014 田調訪問 25 人、讀劇與《雲裡的女人》: https://archive.ncafroc.org.tw/result?id=07897c2696db4cb78e17a5cd6bddf4e0
 
 ---
 
@@ -3834,7 +3916,11 @@ Confirmed: a money.udn feature and PAR performing-arts magazine corroborate the 
 - Team / organiser: Hsinchu Museum of Art; curators Wang Yung-lin, Lin Ying-ying; 9 artist groups from Taiwan, Japan, Korea and Canada (incl. Jeong Eun-young, Huang Hai-hsin, Ciwas Tahos, Wang Liang-yin, Liu Wen-hsuan, Au Over Mountain, and the Hsinchu Girls' High manga club)
 
 ### Summary
-'Yuri: Until It Touches Our Emotional Quadrants' is the Hsinchu Museum of Art's 2026 annual exhibition, 26 May - 2 Aug, taking 'Yuri' - from 1970s Japanese subculture - as its theme to discuss emotion and self-identity among women. Curated by Wang Yung-lin and Lin Ying-ying, it gathers 9 artist groups from Taiwan, Japan, Korea and Canada across manga, film, photography, video, installation and a co-creation project (incl. the Hsinchu Girls' High manga club), treating 'Yuri' as a way of looking at women's feelings and connection - not only about love or desire between women, but rethinking emotional projection, gender imagination and bodily experience, loosening existing categories and the fear of same-sex feeling. It also hosted a talk by novelist Yang Shuang-zi and screened Lee Mei-mi's 1982 film 'Girls' School'. It is a public museum's attempt to bring women's same-sex feeling into a formal art discourse.
+'Yuri: Until It Touches Our Emotional Quadrants' is the Hsinchu Museum of Art's 2026 annual exhibition, 26 May - 2 August, taking 'Yuri', a term from 1970s Japanese subculture, as its theme to discuss emotion and self-identity among women.
+
+Curated by Wang Yung-lin and Lin Ying-ying, it gathers 9 artist groups from Taiwan, Japan, Korea and Canada across manga, film, photography, video, installation and co-creation, treating 'Yuri' as a way of looking at women's feelings and connections: not only love or desire between women, but a rethinking of emotional projection, gender imagination and bodily experience that loosens existing categories and the fear of same-sex feeling. It also hosted a talk by novelist Yang Shuang-zi and screened Lee Mei-mi's 1982 film 'Girls' School'. The music duo in the show, starting from their album 'Hidden Album', worked with the Hsinchu Girls' High School manga club to create 13 short Yuri comics, and there was a satellite venue at the Out-of-Print Image Museum.
+
+It is a public museum's attempt to bring women's same-sex feeling into a formal framework of art discourse.
 
 ### What the sources say
 The curators say 'Yuri' is not a fixed relationship but a way of looking at women's feelings and connection, asking how it can open a cultural and emotional space of women's own subjectivity today.
@@ -3844,16 +3930,18 @@ Bringing a subcultural concept (Yuri) into a public museum's formal curation and
 
 ### Techniques
 - Use 'Yuri' as an emotional coordinate, weaving manga, film, photography, contemporary art and archives to discuss women's feelings and identity.
-- Invite a local girls' high-school manga club to co-create, bringing youth work into a formal museum exhibition.
+- A music duo and a local girls' school manga club turn an album into 13 short Yuri comics, bringing youth work into a formal museum show.
 
 ### Verification note
-Confirmed: UDN/Reading, Artemperor and La Vie, plus the independent blog essay 'Yuri on the gallery wall', corroborate the theme (women's feeling and self-identity via 'Yuri'), curators Wang/Lin, the 9 groups, the Hsinchu Girls' High co-creation, the 26 May - 2 Aug run and the Yang Shuang-zi talk. Some reports still rely on museum materials, so independent pieces are used as the main support.
+Confirmed: besides UDN Reading, Artemperor and La Vie, FLAT43 (22 June 2026) and a Yam opening report read this time agree on the theme, curators, 9 artist groups, dates and the manga club collaboration. Some pieces share wording and draw on museum material. The previously listed personal-blog link now shows only the blog's home page; the essay could not be read and needs checking.
 
 ### Sources (original titles and links)
 - 《百合——直到觸及我們的情感象限》從漫畫到電影 揭示性別認同新觀點（聯合／琅琅悅讀）：楊双子擴延『百合』意義、9 組藝術家、新竹女中沂風漫研社參與: https://reading.udn.com/read/story/122858/9529103
 - 【百合——直到觸及我們的情感象限】（非池中藝術網）：把『百合』視為觀看女性情感與連結的方式、鬆動對同性情感的恐懼: https://artemperor.tw/tidbits/20016
 - 新竹市美術館《百合》集結 9 組藝術家，梳理當代女性的情感經驗（La Vie）：展期 2026/5/26–8/2: https://www.wowlavie.com/article/260027088
 - 〈百合上了展牆，次文化的賬該怎麼算〉（JustFLY 個人評論）：公立美術館用機構信用把女性同性愛情題材送進正式藝術論述框架: https://justfly.idv.tw/
+- 《百合》梳理戰後至當代女性情感史（FLAT43，2026-06-22）：各藝術家作品、凹與山與沂風漫研社 13 部短篇漫畫: https://theflat43.com/culture/836-yuri
+- 竹市美術館「百合展」開幕（蕃新聞／報新聞，2026-05-26；取材市府）：參展名單、衛星展區: https://n.yam.com/Article/20260526628843
 
 ---
 
@@ -4001,33 +4089,36 @@ Confirmed: ARTouch and CTWANT independently corroborate the commissioners and cu
 
 ## K121 Travelling Around Taipei with Garbage Trucks
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k121.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Sanchong, Daan and Songshan, Taipei, 2015 (30 Oct - 21 Nov, three weekends)
 - Team / organiser: Prototype Paradise (curator; director Yoyo Gong); Taipei sanitation workers as performers and guides
 
 ### Summary
-'Travelling Around Taipei with Garbage Trucks' is a 2015 participatory-performance project by Prototype Paradise in Taipei (Sanchong, Daan and Songshan), on the three weekends from 30 October to 21 November.
+'Travelling Around Taipei with Garbage Trucks' is a 2015 participatory-performance project by Prototype Paradise, staged along three garbage-collection routes in Sanchong, Daan and Songshan on three weekends from 30 October to 21 November. Chinese coverage at the time used a title meaning 'Following the garbage truck around Taipei'.
 
-It turns the daily garbage collection into a space of interaction between residents and sanitation workers: Sanchong turned bins into carnival floats, Daan turned discarded objects into light dolls, and Songshan staged several 5-10 minute 'garbage-collecting experimental theatres'; a 'BusStory' invited participants to bring a piece of 'trash that represents Taipei' and exchange life stories with a cleaner acting as tour guide.
+Each route worked differently. Sanchong held a 'garbage float carnival' and an election for a cleaning ambassador in which residents' trash served as ballots. Daan turned recycled objects into object puppets such as a 'plastic-bag monster' and a 'great egret'. Songshan staged short trash-throwing plays of 5 to 10 minutes, joined by students from a National Taiwan University drama course. In 'BusStory', participants boarded with a piece of 'trash that represents Taipei' and exchanged life stories with sanitation workers acting as tour guides.
 
-The sanitation workers laboured alongside the team during collection, as both workers and performers/guides; through performance, theatre, installation and music the project lets people see the city anew from the cleaners' viewpoint.
+The sanitation workers worked alongside the team during collection; one crew leader said it was the first time he had taken part in an arts performance on the job. Producer Yoyo Gong noted that most people hear the truck's music for only a few minutes, while the workers hear it for hours every day. The project lets people see the city anew from their point of view.
 
 ### What the sources say
 Prototype Paradise centres on 'interacting with reality', inviting people who are not professional artists (here, sanitation workers) to be 'experts of everyday life', turning a real workplace into a performance.
 
 ### Takeaways for teaching
-The key lesson is 'turn a daily labour site (garbage collection) into a theatre where people meet': front-line workers shift from the served to guides and performers. For courses on labour, the city and public services, it shows how one everyday object (a bag of trash) can be a medium to exchange life stories and flip how we see sanitation workers.
+The project turns daily garbage collection into a theatre where people meet, making front-line workers guides and part of the performance; it suits lessons on labour, the city and public services. Note: the workers took part while on duty, so anyone adapting the idea should first consider work safety and their consent.
 
 ### Techniques
-- Have front-line workers (sanitation workers) act as guides and performers, seeing the city from their viewpoint.
-- Use an everyday object (a piece of 'trash that represents Taipei') as a medium to exchange life stories between participants and workers.
-- Turn collection routes into three kinds of street performance (floats, dolls, short plays) staged in the real setting.
+- Have front-line sanitation workers act as guides and performers, seeing the city from their viewpoint.
+- Use an everyday object (a piece of 'trash that represents Taipei') to exchange life stories between participants and workers.
+- Make object puppets from recycled items and perform them along the collection route.
+- Hold a 'cleaning ambassador election' in which residents vote with the trash in their hands.
+- Turn real collection routes into street performance: floats, object puppets and short plays.
 
 ### Verification note
-To-verify: only one source so far (Institute for Public Art case study, a third-party art-institution archive); a second independent source is pending.
+Confirmed: the Institute for Public Art case study and a feature in The News Lens (with remarks from a crew leader and the producer) agree on the three routes, the workers' participation and the short plays; exact dates and BusStory appear only in the former. The Chinese title also appears as 'Following the garbage truck', and Sanchong is administratively in New Taipei.
 
 ### Sources (original titles and links)
 - 原型樂園《Travelling Around Taipei with Garbage Trucks（搭垃圾車遊台北）》案例研究（Institute for Public Art）：2015、三重／大安／松山三條路線、10/30–11/21 三個週末、清潔隊員為演出與導覽、BusStory 以垃圾交換生命故事: https://instituteforpublicart.org/case-studies/travelling-around-taipei-with-garbage-trucks
+- 這是台灣獨步全球的人文風景：人們生活與垃圾車的關係如此靠近（關鍵評論網，Jin）：《跟著垃圾車遊台北》三條路線、清潔隊員與製作人談話: https://www.thenewslens.com/article/32409
 
 ---
 
@@ -5279,7 +5370,7 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -5347,7 +5438,7 @@ Labour, local memory; suits participants who would rather not be seen.
 
 ## Teaching method: Local & found-material making
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html
-- Cases using this method: K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90
+- Cases using this method: K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121
 
 Make work from local or discarded materials — fishing nets, driftwood, marine debris, old banners — so the material itself carries the issue.
 
@@ -5364,7 +5455,7 @@ Environment, community; fuses action (a cleanup) with creation.
 
 ## Teaching method: Field walks, maps & perception archives
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/walk.html
-- Cases using this method: K04, K19, K40, K03, K01, K07, K93
+- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110
 
 Take participants on a field walk and gather their observations with maps, worksheets or a stamp-and-file system.
 
@@ -5398,7 +5489,7 @@ History, identity, aesthetic education; the key move for letting issues emerge f
 
 ## Teaching method: Cross-generational co-creation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/intergen.html
-- Cases using this method: K114, K10, K24, K33, K54, K59
+- Cases using this method: K114, K10, K24, K33, K54, K59, K107
 
 Deliberately put different generations — elders with students or dancers — in the same group, so memory and skills pass on through interaction.
 

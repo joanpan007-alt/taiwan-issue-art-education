@@ -1,18 +1,18 @@
 {
-  "extracted_at": "2026-12-07T03:25:08.415Z",
-  "platform_version": "1796612037-2443",
-  "source": "https://claude.ai/artifact/eef2679d-2fd9-4781-909a-9514225326a3 (slug WWMo1NHxCjhQiLoFkzaJmp)",
+  "extracted_at": "2026-12-08T03:24:24.877Z",
+  "platform_version": "1796698669-af69",
+  "source": "線上平台 slug WWMo1NHxCjhQiLoFkzaJmp (UUID eef2679d-2fd9-4781-909a-9514225326a3)",
+  "note": "線上平台才是唯一真實來源；本倉庫所有檔案皆為其副本。",
   "counts": {
-    "cases.json": 124,
-    "terms.json": 90,
-    "methods.json": 12,
-    "series.json": 26,
-    "dims.json": 7,
-    "case_en.json": 124,
-    "terms_en.json": 90,
-    "sources.json": 128,
-    "sources_en.json": 128,
-    "ui_dict.json": 244
-  },
-  "note": "線上平台才是真實來源；本目錄為其唯讀副本。"
+    "cases": 124,
+    "terms": 90,
+    "methods": 12,
+    "series": 26,
+    "dims": 7,
+    "case_en": 124,
+    "terms_en": 90,
+    "sources": 128,
+    "sources_en": 128,
+    "ui_dict": 244
+  }
 }

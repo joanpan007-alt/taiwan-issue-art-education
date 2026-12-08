@@ -6,11 +6,11 @@
 - 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
 - 語言：繁體中文為主；英文版另見 llms-full-en.txt。
 - 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
-- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-07
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-08
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：124 筆案例、90 條名詞、12 種教學方法，約 590 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：124 筆案例、90 條名詞、12 種教學方法，約 601 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -126,7 +126,7 @@
 - [2022 PALAFANG 花蓮跳浪藝術節（第2屆）「變化球」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k103.html)：花蓮・2022（第2屆，10/22–2023/1/2）
 - [2023 十六歲正青春藝術節（第9屆）青少年扮戲《Detour》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k104.html)：台南・2023（第9屆；扮戲演出 8/11–13）
 - [2025 十六歲正青春藝術節（第11屆）「Real Me 真實的我」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k105.html)：台南・2025（第11屆）
-- [2026 十六歲正青春藝術節（第12年）「Touch 青春的頻率」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k106.html)：台南・2026（第12年）
+- [2026 十六歲正青春藝術節（第12年）「Touch 青春的頻率」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k106.html)：台南・2026（第12年，7/18–8/23）
 - [2023 蘆竹湳好采頭藝術祭（第10屆）「團圓」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k107.html)：苗栗・2023（第10屆，2/5 元宵前）
 - [2020 蘆竹湳好采頭藝術祭「初心」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k108.html)：苗栗・2020（即日起至 4/30）
 - [2013《戲說雷公火》電光部落稻田首演](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k109.html)：台東・2013（戲劇版首演）
