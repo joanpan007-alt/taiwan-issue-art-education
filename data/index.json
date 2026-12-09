@@ -1,18 +1,18 @@
 {
-  "extracted_at": "2026-12-08T03:24:24.877Z",
-  "platform_version": "1796698669-af69",
-  "source": "線上平台 slug WWMo1NHxCjhQiLoFkzaJmp (UUID eef2679d-2fd9-4781-909a-9514225326a3)",
-  "note": "線上平台才是唯一真實來源；本倉庫所有檔案皆為其副本。",
-  "counts": {
-    "cases": 124,
-    "terms": 90,
-    "methods": 12,
-    "series": 26,
-    "dims": 7,
-    "case_en": 124,
-    "terms_en": 90,
-    "sources": 128,
-    "sources_en": 128,
-    "ui_dict": 244
-  }
+ "extracted_at": "2026-12-09T03:24:38.577Z",
+ "platform_version": "1796784832-efe4",
+ "source": "線上平台 slug WWMo1NHxCjhQiLoFkzaJmp (UUID eef2679d-2fd9-4781-909a-9514225326a3)",
+ "note": "線上平台才是唯一真實來源；本倉庫內的一切資料均為其副本。",
+ "counts": {
+  "cases": 128,
+  "terms": 90,
+  "methods": 12,
+  "series": 27,
+  "dims": 7,
+  "case_en": 128,
+  "terms_en": 90,
+  "sources": 128,
+  "sources_en": 128,
+  "ui_dict": 244
+ }
 }

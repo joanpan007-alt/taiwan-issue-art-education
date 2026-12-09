@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-08
-- Contents: 124 cases, 90 terms, 12 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-09
+- Contents: 128 cases, 90 terms, 12 teaching methods
 
 ---
 
-# Cases (124)
+# Cases (128)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -24,7 +24,7 @@ This is a community art project in Gangshan, Kaohsiung, run by the USR team of t
 
 The team invited Gangshan residents to start from their own memories and each make a “memory box”. It also worked with Shoutian Elementary School, using walks along the old street and box-making so that children could record Gangshan from their own point of view. Supporting partners included the Gangshan military dependents’ village culture association, Taiwan Fu Hsing Industrial Co. and the Gangshan District Office.
 
-The team first held an exhibition at the Gangshan Cultural Center in 2022. The 2.0 exhibition ran from 30 March to 4 June 2023 in the third-floor corridor of the Kaohsiung Museum of History, showing 75 boxes together with footage of the making process.
+The team first held an exhibition at the Gangshan Cultural Center in 2022; besides residents’ memory boxes, artist Cheng Jen-pei led elders from the military dependents’ villages in making ‘food sculptures’ from cooking memories, and another section used lockers to present migrant workers’ memories of moving across borders. The 2.0 exhibition ran from 30 March to 4 June 2023 in the third-floor corridor of the Kaohsiung Museum of History, showing 75 boxes together with footage of the making process.
 
 ### What the sources say
 The report says the project team and local residents made the boxes together, students inventoried the cultural resources of the old street, and elementary school teachers and pupils were among the creators. The exhibition also gave background on workshops about exploring the old street and discussing its future.
@@ -38,6 +38,8 @@ This project shows how to turn the abstract theme of ‘local memory’ into a t
 - Take pupils on a walk along the old street first, then have each finish a memory box, recording the place from a child’s point of view.
 - Have students first survey the old street’s cultural resources, then bring what they find into the making.
 - Show the boxes together with footage of the making, so the process is seen too.
+- Have elders start from cooking memories and personal objects to make ‘food sculptures’.
+- Use lockers as a display frame for migrant workers’ memories of moving across borders.
 
 ### Verification note
 Verified: besides the 1111 report on the 2.0 opening and the 2022 Yam report on 1.0, a College of Management (NSYSU) opening report, a first-hand university source, was read this time. It supports the co-hosting with the Kaohsiung Museum of History, the dates 30 March to 4 June 2023, the partners and the participation of Shoutian Elementary School. The figure of 75 boxes still rests on the 1111 report. The partners of 1.0 and 2.0 differ.
@@ -46,6 +48,8 @@ Verified: besides the 1111 report on the 2.0 opening and the 2022 Yam report on 
 - 中山大學攜高史博「打開岡山．記憶的箱子2.0」開展（1111 產經新聞網）: https://www.1111.com.tw/news/jobns/150742
 - 《打開岡山 記憶的箱子》地方共創展（今傳媒／蕃新聞，2022-06-16）：報導前一屆 1.0 展，佐證居民製作記憶箱子與地方共創，1.0 由中山大學公管所、台灣福興文教基金會、岡山眷村文化協會合辦（未含高史博）: https://n.yam.com/Article/20220616510649
 - 【管院USR】「打開岡山．記憶的箱子2.0」特展開幕 乘載地方文史最柔軟的情思（中山大學管理學院，沈瑜報導；校方一手資料）：展期 2023/3/30–6/4、高史博三樓迴廊、合作單位、壽天國小老街走讀與記憶箱子創作: https://www.cm.nsysu.edu.tw/p/406-1024-306214,r4613.php?Lang=zh-tw
+- 岡山記憶的箱子展出 陸淑美想把小飛機放進去（中時，林瑞益，2022-06-16）：1.0 展在岡山文化中心、居民記憶箱子、程仁珮帶眷村長輩做食物雕塑、移工置物櫃單元: https://www.chinatimes.com/realtimenews/20220616003908-260421
+- 以藝術方法探照，走進岡山人的記憶迴廊（阿公店溪社區雜誌部落格，2023-01-13）：八位眷村長輩食物雕塑、移工置物櫃、老街走讀: http://gangshancity.blogspot.com/2023/01/blog-post_33.html
 
 ---
 
@@ -76,7 +80,7 @@ This case shows how residents’ “memory objects” can be set into an artist-
 - Run workshops so students from nearby schools can take part (16 sessions, nearly 1,000 students).
 
 ### Verification note
-Verified: besides Storm Media, ARTouch and the Kaohsiung City Government project report, CNA (12 July 2018) and Newtalk (25 July 2018) were read this time and support the artist, the components and the memory objects. The opening date differs between sources: this page says early July 2018, CNA says it would open at the end of July, and Newtalk gives an unveiling on the 28th. This awaits human review.
+Verified: besides Storm Media, ARTouch and the Kaohsiung City Government project report, CNA (12 July 2018) and Newtalk (25 July 2018) were read this time and support the artist, the components and the memory objects. The opening date differs between sources: this page says early July 2018, CNA says it would open at the end of July, and Newtalk gives an unveiling on the 28th. This awaits human review. On 2026-12-09 Hit FM (28 July 2018, reporting the inauguration that day) and CM Media (1 August 2018, ‘a few days ago’) were also read, both pointing to late July. Hit FM names the fourth component differently from the official report.
 
 ### Sources (original titles and links)
 - 串起「記憶漣漪」 高雄氣爆紀念裝置藝術盼承接土地記憶（風傳媒）: https://www.storm.mg/article/467344
@@ -84,6 +88,8 @@ Verified: besides Storm Media, ARTouch and the Kaohsiung City Government project
 - 《高雄市氣爆紀念裝置藝術 詢價結果專案報告》（高雄市政府，2019-12-02，提報市議會）：官方文件，載明作品《記憶的漣漪》四組件（時光迴音／行走的記憶／漣漪／人行道景觀空間）、設於五權國小、106（2017）.07.02 決選選出顏名宏為優先議價廠商、107（2018）年完工設置、作品四收集住民與學生的記憶物件重…: https://cissearch.kcc.gov.tw/Upload/Attachment/ProjectReport/103/de7b30be-8876-4305-9f61-2765e03a85c9.pdf
 - 記憶的漣漪 高雄氣爆紀念裝置藝術將啟用（中央社，程啟峰，2018-07-12）：顏名宏及團隊設計製作、五權國小旁、寫「7月底將啟用對外開放」: https://www.cna.com.tw/news/aloc/201807120295.aspx
 - 揮別高雄氣爆陰影 象徵重生裝置藝術將揭幕（Newtalk 新聞，2018-07-25）：四個組件、氣體輸送管與轉接閥、居民「記憶物件」鑲嵌路面、徵選過程的社區參與；寫「28日揭幕」: https://newtalk.tw/news/view/2018-07-25/132774
+- 高雄氣爆裝置藝術落成 陳菊向受難者道歉（Hit FM 新聞，2018-07-28）：當天舉行落成典禮、四件作品、民眾參與「疊影盒」: https://www.hitoradio.com/newweb/21739hotnews
+- 高雄氣爆四週年》當年災區裡的那些人、那些事（信傳媒，徐珍翔，2018-08-01）：寫作品「幾天前」剛落成、含當年丙烯輸送管: https://www.cmmedia.com.tw/home/articles/11098
 
 ---
 
@@ -1140,10 +1146,11 @@ Collecting stories through interviews first, then putting residents and professi
 - Handle life themes through the body and dance, suiting residents who are not used to putting things into words.
 
 ### Verification note
-Only the Hakka News (2026-09-07) source, which reads like a press release; awaiting your review. A 2026-11-15 search for additional independent coverage found none; held as pending. (daily source expansion, 2026-11-15)
+Only the Hakka News (2026-09-07) source, which reads like a press release; awaiting your review. A 2026-11-15 search for additional independent coverage found none; held as pending. (daily source expansion, 2026-11-15) On 2026-12-09 a Power News report (4 Sep 2026) was also read; it agrees with Hakka News but both appear to rest on the Center’s release, so independence is doubtful and the case stays pending.
 
 ### Sources (original titles and links)
 - 植物染融入舞步！苗栗斗煥社區居民搭現代舞者共演「客庄日常」（客新聞 HakkaNews，2026-09-07）: https://hakkanews.tw/2026/09/07/301706/
+- 舞出客庄生活故事 竹美館百大文化基地銅鑼茶廠「藝術域承」首場成果發表（勁報，羅蔚舟，2026-09-04；經天天上新聞轉載）：訪談採集、工作坊、居民與舞者共演、9/4 銅鑼茶廠: https://mknews.com.tw/2026/09/988495/
 
 ---
 
@@ -4131,25 +4138,29 @@ Confirmed: the Institute for Public Art case study and a feature in The News Len
 ### Summary
 This is one of the sound workshops of the 2023 Taitung Sound Art Festival - Prototype Paradise's 'Revisit the Taitung Art Museum by Ear' performance-workshop, held on 22 October 2023 in the grounds of the Taitung Art Museum (two sessions of about an hour, with different content).
 
-Led by Prototype Paradise's Yoyo Gong and long-term partner Hsiao Yu-chin, it invited current or graduated teenagers from Baosang Junior High to be 'voice collectors', leading audiences through the museum grounds as performers to hear their recorded interviews with the museum's front-line workers.
+From June, Prototype Paradise director Yoyo Gong and long-term partner Hsiao Yu-chin worked with teenagers (current or former pupils of Baosang Junior High in Taitung) as ‘voice collectors’: they interviewed the museum’s front-line workers, then wrote, recorded and edited the material into short sound stories. On the day, the teenagers led audiences through the museum grounds; participants first listened with their eyes closed, then used questions and body movement to help them remember.
 
-The activity uses sound to record the museum's front-line workers, and lets the teenagers practise listening and expression by collecting and re-presenting others' voices. Free, capped at 20 people.
+An image standing for each story, together with participants’ names, was hung on umbrella structures under the trees; during the festival the public could also hear the students’ stories through the city-guide app Chito. The activity keeps a sound record of front-line workers and lets teenagers practise listening and expression. Free, capped at 20 people.
 
 ### What the sources say
 Continuing Prototype Paradise's interest in 'front-line workers' and non-professional participation, it hands teenagers the role of collectors and keeps the museum workers' voices.
 
 ### Takeaways for teaching
-The key lesson is 'let teenagers be voice collectors': rather than treating them as pupils, it gives them the task of collecting, interviewing and re-presenting others' voices. For courses on sound, listening and knowing a place, it shows how a site (the museum grounds) and a role (collector) can let students practise listening to front-line workers and give it back as a sound performance.
+Worth borrowing: treat teenagers as ‘voice collectors’ who interview, edit and then lead audiences to hear museum workers’ voices. Note: the material does not say how much the students decided about the final presentation.
 
 ### Techniques
 - Have teenagers act as 'voice collectors' who interview and re-present front-line workers' voices.
 - Use the museum grounds as the performance site, with collectors leading audiences on a walk to hear the interview recordings in place.
+- Write up the interviews first, then record and edit them into short sound stories.
+- Have participants listen with eyes closed, then use questions and body movement to remember the story.
 
 ### Verification note
-To-verify: only one organiser's official page (Taitung County Government); a second independent source is pending.
+To be verified: the county government’s activity page and its own festival e-book agree, but both come from the organiser; one other festival article only lists Prototype Paradise as a participant. No independent source yet describes the workshop.
 
 ### Sources (original titles and links)
 - 【2023臺東聲音藝術節─隱沒的孕震帶】聲音工作坊（四）用耳朵 Revisit 臺東美術館（臺東縣政府，台東藝文平台）：原型樂園主導、寶桑國中青少年為心聲採集者、2023/10/22 兩場、臺東美術館園區、貢幼穎與蕭於勤帶領、上限 20 人: https://culture.taitung.gov.tw/activity/%E3%80%902023%E8%87%BA%E6%9D%B1%E8%81%B2%E9%9F%B3%E8%97%9D%E8%A1%93%E7%AF%80%E2%94%80%E9%9A%B1%E6%B2%92%E7%9A%84%E5%AD%95%E9%9C%87%E5%B8%B6%E3%80%91%E8%81%B2%E9%9F%B3%E5%B7%A5%E4%BD%9C%E5%9D%8A-4
+- 臺東聲音藝術節合輯電子書（臺東縣政府，2025-12 初版）：收錄〈用耳朵 Revisit 臺東美術館〉，寶桑國中學生訪談美術館工作者、寫作、錄音、剪輯，10/22 工作坊內容與城市導覽 App Chito: https://d237miqxy05qvh.cloudfront.net/taitungsoundart_ebook.pdf
+- 隱沒的孕震帶：啟動臺東聲音資料庫的聆聽與想像｜2023 臺東美術館聲音藝術節（zztaitung，2023-10-20）：僅列出原型樂園為參展者，未寫本工作坊細節: https://www.zztaitung.com/22067/taitung-sound-art-festival-2
 
 ---
 
@@ -4170,7 +4181,7 @@ Using 'Transfer Station' to echo Taipei as a city of migrants where many come to
 Curator Zhu Guan-zhen stresses that homeless and poor people have not 'left society' - they give to the city but their history is unremembered; the show deliberately omits creators' identity labels to foreground the works.
 
 ### Takeaways for teaching
-The key lesson is 'let those concerned speak as creators and deliberately remove identity labels': rather than speaking for the vulnerable, it lets people with experience of poverty tell their own Taipei through clay, scent, painting and maps. For courses on poverty, housing and urban inclusion, it shows how co-creation and label-free curating can turn the labelled into listened-to subjects.
+The key lesson: let people with experience of poverty tell their own Taipei as ‘creators’, deliberately without identity labels. Note: the material does not say, work by work, how much those concerned decided.
 
 ### Techniques
 - Have people with experience of poverty co-create as 'artists', with the display deliberately not marking their identity or status.
@@ -4178,11 +4189,12 @@ The key lesson is 'let those concerned speak as creators and deliberately remove
 - Curate in themed zones such as 'Transfer Station', linking individual stories into a question about the city's inclusiveness.
 
 ### Verification note
-Confirmed: CNA and Right Plus independently corroborate the venue, dates, theme, people with experience of poverty co-creating as artists, and the shift to a biennial. Participant counts differ by source and are shown side by side (CNA 13 artist groups / Right Plus 19 partner NGOs and artists); Right Plus has a date typo (ending year 2022), so CNA's 27 Apr - 16 Jun is used.
+Confirmed: CNA and Right Plus independently corroborate the venue, dates, theme, people with experience of poverty co-creating as artists, and the shift to a biennial. Participant counts differ by source and are shown side by side (CNA 13 artist groups / Right Plus 19 partner NGOs and artists); Right Plus has a date typo (ending year 2022), so CNA's 27 Apr - 16 Jun is used. On 2026-12-09 the MoCA Taipei exhibition page (official) was also read; it supports the dates, venue and participating groups, but names Zhu Gang-yong as curator, which differs from ‘curator Zhu Guan-zhen’ on this page; to be confirmed.
 
 ### Sources (original titles and links)
 - 首都另一面 在美術館看見貧窮人的台北（中央社，王寶兒，2024-04-26）：台北當代藝術館實驗展場、4/27–6/16、13 組藝術家及團體、貧窮經驗者以創作者身分、刻意不標示身分、館長駱麗真、張羽儀『友善的椅子計畫』: https://www.cna.com.tw/news/acul/202404260292.aspx
 - 到美術館看不一樣的臺北／2024 貧窮人的台北《轉運站》（Right Plus 多多益善，2024-06-07）：首次進藝術場館、改為雙年展、19 個合作 NGO 與藝術家共創、脆弱母親捏陶調香、樂窩『遷徙地圖』、三大展區、策展朱冠蓁: https://rightplus.org/2024/06/07/transfer-station-24/
+- 貧窮人的台北：轉運站（台北當代藝術館展覽頁）：展期、MoCA Studio 實驗展場、策展團隊、參展團體與作品名稱: https://www.mocataipei.org.tw/tw/ExhibitionAndEvent/Info/%E8%B2%A7%E7%AA%AE%E4%BA%BA%E7%9A%84%E5%8F%B0%E5%8C%97%EF%BC%9A%E8%BD%89%E9%81%8B%E7%AB%99
 
 ---
 
@@ -4197,21 +4209,29 @@ The Meinong Yellow Butterfly Festival, run by the Meinong People's Association, 
 
 After the anti-dam movement succeeded in 2000, the festival turned to broader ecological conservation and Hakka cultural concern; since 2016 it has become a biennial positioned around environmental education, fieldwork and issue-linkage, with ongoing concerts, workshops, ecological observation and youth creative camps, collaborating with Assignment Theatre (Back to Satoyama; In Search of Satoyama, dir. Chung Chiao), the Sheng-Xiang & Band and Qimei Community University printmaking classes (artist Lin Chun-yung).
 
-Rather than an ordinary environmental art festival, it is a social-movement practice that uses culture and art to move and connect locals—sustained for decades by residents to guard rural ecology and pass on Hakka culture.
+Rather than an ordinary environmental art festival, it is a social-movement practice that uses culture and art to move and connect locals—sustained for decades by residents to guard rural ecology and pass on Hakka culture. The 25th festival in 2025, themed ‘Stand’, marked 30 years of the conservation movement for the Yellow Butterfly Valley; the butterfly rite on 12 July combined Hakka bayin music, an ecological ritual address and literary readings. Meinong and Guangxing elementary schools have also brought the valley’s conservation into their curricula.
 
 ### What the sources say
 The organisers hold to 'revering heaven and loving the earth' and guarding the Yellow Butterfly Valley and rural ecology, insisting on remembering the anti-dam origins and rethinking sustainable human–nature interdependence.
+
+### Takeaways for teaching
+This community-driven environmental art festival shows how art can move from an anti-dam protest into decades of local action. Note: there is no edition-by-edition information on how far residents and young people took part in making.
 
 ### Techniques
 - Combine a Hakka worship ritual (butterfly worship) with ecological conservation, planting Senna siamea to restore the butterfly habitat.
 - Work with a theatre troupe to turn the local anti-dam story into performance (Back to Satoyama), touring to an international art festival.
 - Engage residents and youth through printmaking classes, youth creative camps and ecological-observation workshops.
+- Build Hakka bayin music, an ecological ritual address and literary readings into the butterfly rite.
+
+### Verification note
+Verified: Tung Wei-hsiu (2022, academic), The News Lens, Taipei Times (2009), CommonWealth Smile Taiwan, Global Views and a Forestry Bureau report corroborate the core facts: first held in 1995 out of the 1992 anti-dam movement, run by the Meinong People’s Association, turning to ecology and Hakka culture after 2000, biennial since 2016. Details of individual editions have not been aligned. On 2026-12-09 a CNA report (10 July 2025) was also read, supporting the origin and the 25th edition.
 
 ### Sources (original titles and links)
 - 董維琇〈臺灣環境美學復興：社會參與式藝術實踐與地方藝術祭的啟示〉（《藝術評論》第 43 期，2022，頁 219–254）：以美濃黃蝶祭為以藝術文化喚起在地環境意識、守護農村生態的範例，述 2015「黃蝶二十、重返美濃」與差事劇團《回到里山》日台巡演、2016 改雙年展、定位環境教育／田野調查／議題連結: https://ericdata.com/tw/detail.aspx?no=906085
 - 〈反水庫到返里山：『美濃黃蝶祭』二十年農村文化行動的轉型〉（The News Lens 關鍵評論網，劉姿逸）：1995 首辦、源於反水庫運動，2000 年起轉向生態保育與客家文化: https://www.thenewslens.com/article/44052
 - The 14th Yellow Butterfly Festival（Taipei Times，2009-07-17）：1995 年為喚起黃蝶翠谷環境保育而辦、美濃愛鄉協進會主辦、客家祭蝶儀式: https://www.taipeitimes.com/News/feat/archives/2009/07/17/2003448889
 - 2019 第二十二屆美濃黃蝶祭成果報告書（農委會林務局林業發展計畫，申請單位美濃愛鄉協進會）: https://conservation.forest.gov.tw/File.aspx?fno=74448
+- 美濃黃蝶翠谷生態保育運動三十而「立」 7/12 祭蝶（中央社，2025-07-10）：第 25 屆、祭蝶儀式內容、美濃國小與廣興國小課程: https://www.cna.com.tw/news/acul/202507100190.aspx
 
 ---
 
@@ -4226,21 +4246,188 @@ The festival takes place in the Amis communities of Fengbin, Hualien. It grew fr
 
 In 2017 it was named the 'Mipaliw Art Festival' (Mipaliw means 'mutual help' in Amis), and in 2018 it linked the Gangkou, Fuxing, Xinshe and Jiqi communities and was renamed the 'Forest-River-Village-Sea Wetland Art Festival', held every three years as a vehicle for tribal production, ecological restoration and Indigenous culture. The curatorial team includes Hualien-based curator Su Su-min; tribal members lead artists in learning local culture and crafts, and forums and workshops address youth return, ocean sustainability and cultural tourism.
 
-The 2021 edition, themed 'Rich People—Walking Slowly Is Faster', had 10 artists across 5 communities; Chen Chien-pei's 'Ama Mama Tama (Father)' used a looping film installation to record elders' and youths' memories of their fathers, and Kang Ya-chu's 'Spinning and Imitating the (In)tangible' worked with tribal weaving culture and elders. The festival weaves 'satoyama' and 'satoumi' human–nature coexistence into contemporary art.
+The 2021 edition, themed 'Rich People—Walking Slowly Is Faster', had 10 artists across 5 communities; Chen Chien-pei's 'Ama Mama Tama (Father)' used a looping film installation to record elders' and youths' memories of their fathers, and Kang Ya-chu's 'Spinning and Imitating the (In)tangible' worked with tribal weaving culture and elders. The festival weaves 'satoyama' and 'satoumi' human–nature coexistence into contemporary art. The 2024 edition, themed ‘Articulation’, opened on 15 September and ran to 31 October; from July, eight artists or teams worked in the Xinshe, Fuxing, Maogong and Gangkou communities, Chen Shu-yen invited villagers to dye cloth with dye yam and mud, and young people from the communities organised a forum and tours.
 
 ### What the sources say
 The curators centre the Amis concept of 'Mipaliw (mutual help)' and the satoyama/satoumi spirit, using art to convey harmonious human–nature coexistence and to root and sustain tribal culture.
+
+### Takeaways for teaching
+A festival grown out of restoring terraced wetlands, useful for discussing how art connects the passing on of community culture with ecology. Note: the material does not detail who decides between the outside curatorial team and the communities.
 
 ### Techniques
 - Grow the festival out of ecological restoration (friendly farming of the terraced wetlands), tying art to agriculture and ecological recovery.
 - Have tribal members lead artists in learning local culture and crafts, then co-create works (weaving, filmed interviews).
 - Use forums and workshops for tribe-led discussion of issues (youth return, ocean sustainability, cultural tourism).
+- After settling into the community, an artist invites villagers to dye cloth together with dye yam and mud.
+
+### Verification note
+Verified: Tung Wei-hsiu (2022, academic), CommonWealth Smile Taiwan, Crossing, The News Lens and a Forestry Agency report corroborate the core facts: from the 2011 terraced-wetland installation show, the 2017 Mipaliw festival and the 2018 renaming, organised by the Forestry Bureau’s Hualien office with Amis communities. The number of communities varies by edition and source. On 2026-12-09 CNA and Environmental Information Center reports on the 2024 edition were also read, supporting the organiser, the four communities and local participation.
 
 ### Sources (original titles and links)
 - 董維琇〈臺灣環境美學復興：社會參與式藝術實踐與地方藝術祭的啟示〉（《藝術評論》第 43 期，2022，頁 219–254）：以森川里海濕地藝術季為原住民文化與自然共生的社群參與式藝術範例，述 2017 米粑流、2018 定名、2021 陳建北《Ama Mama Tama 父親》與康雅筑《紡仿那有無形的》: https://ericdata.com/tw/detail.aspx?no=906085
 - 花蓮豐濱海岸的藝術策展，2021『森川里海濕地藝術季』（天下微笑台灣，2021）：林務局 2010 起與港口部落復育水梯田、2011 水梯田濕地裝置藝術展、2017 米粑流、2018 串連四部落更名: https://smiletaiwan.cw.com.tw/article/4691
 - 必訪推薦！『森川里海濕地藝術季』Mipaliw 精神（換日線 Crossing，劉政暉）：2018 首屆後林務局持續挹注、策展人蘇素敏推動耆老訪談與文化盤點: https://crossing.cw.com.tw/article/15276
 - 2021 森川里海濕地藝術季（The News Lens 關鍵評論網，2021）：林務局花蓮林管處主辦、10 組藝術家 10 件作品、涵蓋磯崎／復興／新社／貓公／港口 5 部落、主題『好野人』: https://www.thenewslens.com/article/155572
+- 花蓮森川里海藝術季重新編織原民傳統 9/15 豐濱揭幕（中央社，李先鳳，2024-09-10）：主題「銜接」、展至 10/31、四部落、藝術家 7 月起駐村與族人共作: https://www.cna.com.tw/news/acul/202409100040.aspx
+- 傳統與新生 2024「森川里海藝術季」將部落生活化作地景藝術（環境資訊中心，廖彥甄整理，2024-10-04）：8 組藝術家、陳淑燕邀村民以薯榔與泥染布: https://e-info.org.tw/node/240022
+
+---
+
+## K126 On the Road to Freedom Art Festival
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k126.html
+- Status: Verified
+- Place and year: Taichung (Jiguang St. and old-town venues in Central District), Since 2019 (around 28 Feb to the April Freedom of Speech Day)
+- Team / organiser: Co-organised by the Good Folk Cultural Action Association and the Taichung New Culture Association (since 2019); curators over the years incl. Lin Fang-ju
+
+### Summary
+Since 2019, civic groups in Taichung (the Good Folk Cultural Action Association and the Taichung New Culture Association) have run the On the Road to Freedom Art Festival to honour Deng Nan-jung's pursuit of free speech, centring on the history of White Terror victims and transitional justice, usually from late February to the April Freedom of Speech Day.
+
+The programme spans cultural-salon talks, exhibitions, picture-book workshops, documentary screenings, human-rights walking tours and reading groups, plus an 'On the Road to Freedom Music Festival x Human Rights Market' on a closed-off Jiguang Street in the old town. Through varied forms it questions the landscape of White Terror suffering and dangwai social movements, and extends to contemporary human-rights concerns such as Tibet and the Uyghurs.
+
+The 2024 edition, themed 'It's Real / To Know', opened with a blindfolded Chiang Kai-shek cutout and slogans while participants pinned green ribbons and lilies; that year's music festival drew over 1,600 people and was funded by the Transitional Justice fund. It shows how civic groups can bring heavy history and human-rights issues into a city's everyday public space through art. In 2026, its eighth year, the theme was ‘Unfinished Branches’; Good Folk co-organised it with the Taichung New Culture Association, the Yang Kui culture and education association and others, with 19 civic groups assisting. Running until 19 May, it included old-town walks, reading groups, scenario-based interactive workshops, a music festival, a human rights market and a film programme.
+
+### What the sources say
+The organisers frame it around commemorating Deng Nan-jung, defending free speech and advancing transitional justice, calling for recognising the authoritarian past.
+
+### Takeaways for teaching
+A civic-group-run, issue-driven art festival that shows how heavy topics such as transitional justice and free speech can be brought into a city's public space through participatory forms like walking tours, workshops and a music festival. Worth noting in discussion: it carries an explicit political stance (e.g. removing authoritarian symbols, calls for national normalisation), making it a good case for weighing how art and political expression run together, with both sides presented.
+
+### Techniques
+- Bring authoritarian legacies onto the street: close a street for a music festival, erect a blindfolded authoritarian-symbol cutout, and invite the public to pin green ribbons and lilies as a shared gesture.
+- Use human-rights walking tours to let the public encounter the local traces of the White Terror and the democracy movement on foot.
+- Turn transitional-justice issues into participatory arts activities through picture-book workshops, cultural-salon talks and documentary screenings.
+
+### Verification note
+Verified: a Ministry of the Interior record of Transitional Justice fund support (official), The News Lens, CNA and GVM CityLens corroborate the core facts: held in Taichung since 2019, co-organised by the Good Folk and Taichung New Culture associations, centred on the White Terror and transitional justice. Edition themes and attendance follow each source. On 2026-12-09 a CNA report (27 February 2026) was also read, supporting that 2026 was the eighth year and its programme.
+
+### Sources (original titles and links)
+- 內政部「促進轉型正義基金補助」2024 自由路上藝術節紀錄（官方）：社團法人臺中市好民文化行動協會辦理，主題「有影_知影」，4/7 言論自由日繼光街封街音樂節逾 1,600 人，補助促轉基金 10 萬元: https://www.moi.gov.tw/cp.aspx?n=21146
+- 自由路上藝術節（The News Lens 關鍵評論網）：由好民文化行動與臺中市新文化協會共同主辦，以白色恐怖受難史及轉型正義為核心，節目含文化沙龍講座、展覽、繪本工作坊，邀紀錄片《狂飆一夢》參展: https://www.thenewslens.com/article/131880
+- 自由路上藝術節活動開幕 盼傳遞民主自由思想（中央社，記者蘇木春，2024-02-25）：好民文化行動協會等與臺中市新文化協會共同舉辦、理事長鍾瀚樞、策展人林芳如，2/25–4/14 在台中，南園酒家開幕: https://www.cna.com.tw/news/acul/202402250066.aspx
+- 2026 全台音樂祭整理（遠見《城市學》）：自 2019 年起好民文化行動協會在台中舉辦自由路上藝術節、紀念鄭南榕，含人權走讀、講座、讀書會與自由路上音樂節 x 人權市集: https://city.gvm.com.tw/article/129144
+- 自由路上藝術節邁入第8年 音樂走讀推廣轉型正義（中央社，趙麗妍，2026-02-27）：主題「未竟枝葉」、合辦與協力團體、至 5/19、節目內容: https://www.cna.com.tw/news/acul/202602270096.aspx
+
+---
+
+## K127 Taiping Blue: dyeing, weaving and community in Toubiankeng (incl. the 2025 Toubiankeng Dyeing and Weaving Craft Festival)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k127.html
+- Status: Verified
+- Place and year: Toubiankeng, Taiping District, Taichung (Taiping indigo workshop, Taiping tobacco-purchasing station, Taiping old farmstead, Taiping regional revitalisation youth base), Since after the 921 earthquake (brand founding given as 2012 or 2013); 2024 dye festival, 2025 and 2026 dyeing and weaving craft festivals
+- Team / organiser: Water Source Cultural and Educational Foundation (chair Yeh Chin-yu) and its indigo brand Taiping Blue; partners include community craft groups, craft makers, fibre artists, local youth teams and residents
+
+### Summary
+Toubiankeng is in the hills of Taiping District, Taichung. After the 921 earthquake of 1999 the area pursued community building over many years. The indigo brand Taiping Blue was born during this recovery; run by the Water Source Cultural and Educational Foundation, it aims to revive local industry and to provide work for disaster-affected households, middle-aged and older women and people with disabilities.
+
+The team dyes cloth with indigo and local plants, and ‘Plant-Dye Village House’, developed by a youth team, turns farm waste such as branches, leaves and fruit-tree wood into natural dyes. According to the organisers’ website, the 2024 Toubiankeng Dye Festival, themed as a picture book of mountains and rivers, co-created 11 exhibits with artists, residents and schools through workshops. The Toubiankeng Dyeing and Weaving Craft Festival of 14 to 28 September 2025 brought together 10 community dyeing and weaving groups, eight craft makers, three fibre artists, a local youth team and residents, and showed the indigo process, results from community learners’ workshops, and dyed works combined with bamboo, lacquer, ceramic, metal and cord crafts.
+
+In 2025 the Taichung Fiber Arts Museum and the foundation also held the exhibition ‘Dyed and Woven Landscapes’, showing community co-creations from past dye festivals. The 2026 festival, themed ‘Land of Shared Weaving’, ran until 2 October and extended to Toubian Elementary School and 10 shops along the route: a youth team made plant-dyed door curtains for the shops, and pupils guided by art teacher Wu Tai-ying made natural watercolours from local plants and collaged hometown scenes. Reports in 2026 also say the youth base has a permanent plant-dye display and hands-on classes, that one of the team’s works was installed in a reception room of the Presidential Office, and that the team exhibited in Los Angeles. The case links one dyeing craft to disaster recovery, jobs and the environment; how many residents take part is not detailed in the material.
+
+### What the sources say
+The organisers’ website describes the 2024 dye festival as using mountains and rivers as canvas and dyeing craft as brush, telling a dyed fairy tale co-created by nature and local residents. A CNA report carried by udn (12 July 2026) gives founder Yeh Chin-yu’s idea as ‘the more local, the more international’.
+
+### Takeaways for teaching
+Start from nearby plants and farm leftovers so students see where colour comes from, then discuss recovery after disaster and work opportunities. Note: the case leans towards craft and local industry, and the material does not say what residents decided in the making.
+
+### Techniques
+- Turn farm waste such as branches, leaves and fruit-tree wood into natural dyes, so the material itself raises the issue of reuse.
+- Use workshops for artists, residents and schools to make exhibits together.
+- Show the indigo process and tools, learners’ results and artists’ works side by side, so visitors see the path from dye to artwork.
+- Have pupils make natural watercolours from local plants and collage hometown scenes with paper-mulberry bark.
+- Have a youth team and shopkeepers make plant-dyed door curtains, so the work hangs in the everyday street.
+
+### Verification note
+Verified: udn, CNA, the Liberty Times and Taiwan Hot News, among others, agree that the Water Source foundation runs the festival, uses natural dyes and involves the community, and that the 2025 festival ran from 14 to 28 September. Open points: the brand’s founding year is given as 2012 or 2013; the 11 co-created exhibits of 2024 appear only on the organisers’ website; for 2026 the Liberty Times gives 11 September as the start while CNA reports an opening on 20 September.
+
+### Sources (original titles and links)
+- 台中頭汴坑染織節登場 以天然染料展環境友善（聯合新聞網）：水源地文教基金會主辦、三個場館、社區學員成果、農業廢棄物染料: https://udn.com/news/story/7325/9003993
+- 太平藍染翻轉在地 青年培力基地盼推深度旅遊（聯合新聞網轉中央社，2026-02-21）：九二一後成立、提供工作、常設展與課程: https://udn.com/news/story/7325/9336166
+- 客家工藝太平藍驚艷洛杉磯（聯合新聞網轉中央社，2026-07-12）：葉晉玉身分、洛杉磯展出與手作課: https://udn.com/news/story/6812/9622718
+- 太平藍 Taiping Blue（臺灣工藝研究發展中心工藝平台單位介紹頁）：水源地文教基金會營運、2012 年創立: https://tctest.ntcri.gov.tw/taiwancraftgathering/zh-tw/crafthub/7457812?limit=12&offset=0&sort=openStart&order=desc&query=null&search=
+- 青年社區參與行動 2.0 在地課程頁（教育部青年發展署 Changemaker）：太平藍 2013 年創立、2025 染織工藝生活節: https://changemaker.yda.gov.tw/Lesson?u=828
+- 2024 頭汴坑染物祭「山河繪本」（主辦團隊網站）：工作坊共創 11 件展品: https://toubiankengdw2023.wixsite.com/mysite/blog
+- 使用者提供的 Facebook 分享連結（未能讀取內文，不列為佐證）: https://www.facebook.com/share/19pDdBfhMA/?mibextid=wwXIfr
+- 2025 太平頭汴坑染織工藝生活節開幕 打造社區共創農村魅力（台灣好新聞，林重鎣，2025-09-14）：展期 9/14–9/28、10 個染織社區單位、8 位工藝家、3 位纖維藝術家、青年團隊與居民: https://www.taiwanhot.net/news/1114065/2025%E5%A4%AA%E5%B9%B3%E9%A0%AD%E6%B1%B4%E5%9D%91%E6%9F%93%E7%B9%94%E5%B7%A5%E8%97%9D%E7%94%9F%E6%B4%BB%E7%AF%80%E9%96%8B%E5%B9%95+%E6%89%93%E9%80%A0%E7%A4%BE%E5%8D%80%E5%85%B1%E5%89%B5%E8%BE%B2%E6%9D%91%E9%AD%85%E5%8A%9B
+- 台中太平頭汴坑染織工藝生活節 展現農村文化魅力（自由藝文網，陳建志）：水源地文教基金會主辦、展區與社區學員成果: https://art.ltn.com.tw/article/breakingnews/5177784
+- 纖博館《染織山河》特展登場（大媒體新聞網，刊於 LINE TODAY，2025-05-10）：臺中市纖維工藝博物館與基金會合辦、展出歷年染物祭社區共創作品: https://today.line.me/tw/v2/article/kEJE0DZ
+- 台中太平頭汴坑染織工藝生活節 串聯店家展在地風貌（中央社，蘇木春，2026-09-20）：主題「共織之地」、五大展區、青年團隊與 10 家店鋪做植物染門簾: https://www.cna.com.tw/news/aloc/202609200105.aspx
+- 台中「太平頭汴坑染織生活節」盛大開幕 五大展區串聯開跑（自由時報，陳建志，經 Yahoo 刊登，2026-09-20）：頭汴國小學童「土地的顏色」工作坊、台中科大學生參與: https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD-%E5%A4%AA%E5%B9%B3%E9%A0%AD%E6%B1%B4%E5%9D%91%E6%9F%93%E7%B9%94%E7%94%9F%E6%B4%BB%E7%AF%80-%E7%9B%9B%E5%A4%A7%E9%96%8B%E5%B9%95-%E4%BA%94%E5%A4%A7%E5%B1%95%E5%8D%80%E4%B8%B2%E8%81%AF%E9%96%8B%E8%B7%91-135929933.html
+
+---
+
+## K128 Art in the lanes of the Nanguo dormitory quarter, Changhua (2019 lane art project; 2021 ‘Nanguo On Site’)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k128.html
+- Status: Verified
+- Place and year: Nanguo dormitory quarter (Japanese-era houses), Changhua City, 2019; 2021 (works shown until 20 February 2022)
+- Team / organiser: Changhua County Cultural Affairs Bureau (the 2021 release names the County Government as organiser); 2019 with Wang Chen-wei Art Studio, the Department of Fine Arts of National Changhua University of Education and Nanguo Elementary School; 2021 curator Chen Sung-chih, project lead Chen Yi-fan (professor of fine arts, NCUE)
+
+### Summary
+The Nanguo dormitory quarter in Changhua City is a group of Japanese-era houses built before 1920, with 16 courtyards, including the county-listed District Governor’s Residence. Over time more and more people moved away, and in January 2019 a fire destroyed two of the houses.
+
+In 2019 the county’s Cultural Affairs Bureau worked with Wang Chen-wei Art Studio, the fine arts department of National Changhua University of Education and Nanguo Elementary School to bring art into the lanes, for example bamboo fences, cat platforms on red-brick walls and ‘grime drawings’ on cement. Pupils also scrubbed dirt off the walls with wire brushes rather than painting over them. The Bureau described it as participatory public art made together by residents, schools and artists.
+
+In 2021 ‘Nanguo On Site’, part of the 2021 Changhua International Arts Festival, curated by Assistant Professor Chen Sung-chih of the university’s fine arts department, presented eight installations on view from 4 November 2021 to 20 February 2022, with the university adding NT$100,000 from its University Social Responsibility (USR) programme. Nanguo pupils, guided by Associate Professor Lien Chen-yu of Chung Yuan Christian University’s landscape architecture department, also created ‘Longing for Nanguo’. What residents actually did is not detailed in the material read.
+
+### What the sources say
+NOWnews (3 May 2019) reports the Bureau saying that residents, schools and artists worked together to develop participatory public art. PTS (3 May 2019) reports department chair Chen Yi-fan hoping that tidying the space would let residents come back to rest there.
+
+### Takeaways for teaching
+To get students caring about old houses, try ‘clean first, then create’: instead of covering surfaces with paint, let the original walls and salvaged materials speak. Note: residents’ participation appears only in the organisers’ general statement.
+
+### Techniques
+- Work directly in the lanes and on the old walls of the dormitories, cleaning grime away instead of painting over, to keep their original look.
+- Build a cat stage from salvaged wooden pallets and remake PET bottles, bringing local and discarded materials into the work.
+- Have pupils create their hopes for Nanguo through ‘five senses’ and design thinking.
+
+### Verification note
+Verified: the 2019 stage is reported by NOWnews and PTS (same launch event); for ‘Nanguo On Site’ in 2021, the NCUE fine arts department page, the county Cultural Affairs Bureau release and a China Times report agree on the dates, the curator and the eight installations. Open points: the China Times text is close to the official release; residents’ participation rests on the Bureau’s general statement; treating the two stages as one thread is the platform’s inference; whether the works survive is unclear.
+
+### Sources (original titles and links)
+- 影／光影與藝術的對話 南郭宿舍群巷弄美學新裝上場（NOWnews，陳雅芳，2019-05-03）：合作單位、作品名稱、火災與搬離: https://www.nownews.com/news/3358398
+- 南郭宿舍群投入美學藝術 規劃青年創業基地（公視新聞網，邱植培，2019-05-03）：學童清除牆面污垢、不彩繪覆蓋: https://news.pts.org.tw/article/430672
+- 彰化國際藝術節-南郭宿舍群巷弄美學計畫《南郭現場》（中央社訊息服務，2021-11-04；屬發布稿，經蕃新聞刊登）：8 件裝置、USR 經費、《想望南郭》: https://n.yam.com/Article/20211104550614
+- 南郭周邊新建工程報導（自由時報，2025-12-03）：僅提及南郭宿舍群為周邊日式老建物，作場域近況，不佐證藝術計畫: https://news.ltn.com.tw/news/life/paper/1734506
+- 南郭現場│2021 南郭宿舍群巷弄美學計畫（國立彰化師範大學美術學系活動頁）：展期 2021/11/4–2022/2/20、策展人陳松志、計畫主持人陳一凡、參展藝術家名單: https://artwww.ncue.edu.tw/activity/item/164
+- 彰化國際藝術節-南郭宿舍群巷弄美學計畫歡喜發表（彰化縣文化局新聞，2021-11-04；與中央社訊息服務發布稿同一事件）：8 件裝置、USR 經費、《想望南郭》: https://www.bocach.gov.tw/News_Content.aspx?n=20&s=41426
+- 彰化國際藝術節 《南郭現場》巷弄美學計畫率先登場（中時，吳敏菁，2021-11-04）：8 件新作、與彰師大美術系合作、《想望南郭》: https://www.chinatimes.com/realtimenews/20211104004971-260421
+
+---
+
+## K129 Pocket Road Life Theatre Festival (Zhongxing New Village, Nantou)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k129.html
+- Status: Verified
+- Place and year: Zhongxing New Village, Nantou City, Nantou County, Since 2022 (third edition 25–26 October 2024)
+- Team / organiser: Theatre maker Chang Chun-kai (a NOWnews caption writes the given name with a different character), a member of the regional revitalisation group Provincial Capital Daily Strolls
+
+### Summary
+Zhongxing New Village in Nantou is home to many civil servants and their families who stayed on from the provincial government era; residents average over 80 years old and are mostly women. Theatre maker Chang Chun-kai returned here during the pandemic and is also a member of the local revitalisation group Provincial Capital Daily Strolls. He studied theatre design at Taipei National University of the Arts.
+
+From 2022 he has run the Pocket Road Life Theatre Festival in the village. He planned the first edition alone with two resident artists, and ticket sales were disappointing; for the second he raised the share of local non-professional actors and local artists, with better results. Over time, older residents became willing to tell their own stories and perform them on stage. The festival is named after a street form found in the village, the cul-de-sac (‘pocket road’).
+
+The third edition, on 25–26 October 2024, was themed ‘Land, People in the Sky’, expressing the feelings of young people who had returned home and combining theatre, dance and music; local shops also held an exhibition of handmade works by village elders. The material does not say who wrote the scripts or whether the festival has continued. The third edition was part of the 2024 Provincial Government Life Festival programme.
+
+### What the sources say
+NOWnews (2 October 2024) writes of letting people ‘tell their own stories’ to strengthen community identity and participation. The Nantou County tourism site says the third edition’s theatre grew from the land, history and stories of Zhongxing New Village.
+
+### Takeaways for teaching
+The lesson is not to rush people on stage: spend time together first, wait until elders want to tell their stories, then bring the stories to the stage. Note: the material does not say how far elders shaped the script.
+
+### Techniques
+- Raise the share of local non-professional actors so residents perform the stories of their own place.
+- Build trust through long contact, so elders first want to tell their stories and then step on stage.
+- Show elders’ handmade works alongside the performances, so contributions off stage are seen too.
+
+### Verification note
+Verified: a Taiwan Hot News report and the Nantou County tourism site (citing the Liberty Times) support the dates, theme and form of the third edition; a DailyView interview and NOWnews support that Chang founded the festival. Open points: the NOWnews piece uses photos supplied by Sinyi Realty, and the account of the first two editions and of elders taking the stage comes only from that line of releases; whether it ran after 2025 is unchecked.
+
+### Sources (original titles and links)
+- 年輕人返鄉搞藝術 囊底路生活戲劇節說出故鄉事（NOWnews 綜合報導，2024-10-02；圖片由信義房屋提供，內容引「社區一家」）：各屆發展與長者上台: https://www.nownews.com/news/6541622
+- 省府生活祭系列（南投縣旅遊網）：第三屆日期、主題、形式與村民生活特展: https://travel.nantou.gov.tw/news-press/%E7%9C%81%E5%BA%9C%E7%94%9F%E6%B4%BB%E7%A5%AD%E7%B3%BB/
+- 省府日常散策團隊報導（天下《微笑台灣》，2022-12-26）：僅團隊背景，未寫戲劇節；進件時讀過，本次未能重新開啟: https://smiletaiwan.cw.com.tw/article/6246
+- 囊底路生活戲劇節 YouTube 頻道（僅讀到頻道名稱，不列為佐證）: https://www.youtube.com/channel/UCH-8fmPj1nFCDAC-MggBZ1g
+- 囊底路生活戲劇節 Facebook 專頁（未能讀取內文，不列為佐證）: https://www.facebook.com/p/%E5%9B%8A%E5%BA%95%E8%B7%AF%E7%94%9F%E6%B4%BB%E6%88%B2%E5%8A%87%E7%AF%80-100081538059719/
+- 使用者提供的 Facebook 分享連結（未能讀取內文，不列為佐證）: https://www.facebook.com/share/1ENW1ERreJ/?mibextid=wwXIfr
+- 中興新村華麗變身！青年攜手創業 舊聚落改造成潮流基地（網路溫度計 DailyView／中時，2024-09-30）：張竣凱北藝大劇場設計系畢業、創辦囊底路生活戲劇節、名稱由來: https://dailyview.tw/popular/detail/27553
+- 啟動時光機穿越到省府時空 中興新村「2024省府生活祭」系列活動（台灣好新聞，賴淑禎）：第三屆日期 10/25–10/26、主題、形式: https://www.taiwanhot.net/news/focus/1083638/%E5%95%9F%E5%8B%95%E6%99%82%E5%85%89%E6%A9%9F%E7%A9%BF%E8%B6%8A%E5%88%B0%E7%9C%81%E5%BA%9C%E6%99%82%E7%A9%BA+%E4%B8%AD%E8%88%88%E6%96%B0%E6%9D%91%E3%80%8C2024%E7%9C%81%E5%BA%9C%E7%94%9F%E6%B4%BB%E7%A5%AD%E3%80%8D%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%E7%86%B1%E9%AC%A7%E5%B1%95%E9%96%8B/94/%E5%8D%97%E6%8A%95
 
 ---
 
@@ -4264,7 +4451,7 @@ In the international art-education literature the approach is well defined. Atki
 
 ## Term: Socially engaged art (社會參與式藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sea.html
-- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117
+- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117, K119, K120, K121, K122, K123, K124, K125, K126
 
 Definition: Art practice that treats the real participation of people and communities as part of the work, through collaboration and interaction, where process often matters as much as the result.
 
@@ -4280,7 +4467,7 @@ In Education for Socially Engaged Art (Chinese ed. trans. Wu Dai-Rong and Su Yao
 
 ## Term: Community art (社區藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-art.html
-- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111
+- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111, K127, K129, K124, K125, K128
 
 Definition: Art activities carried out within a particular community, interacting with or made together with its residents.
 
@@ -4292,7 +4479,7 @@ In Taiwan, community art is often mentioned together with "community building," 
 
 ## Term: Public art (公共藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/public-art.html
-- Related cases: K84, K80, K82, K02, K13, K20, K28, K52, K12, K18, K24, K44, K63
+- Related cases: K84, K80, K82, K02, K13, K20, K28, K52, K12, K18, K24, K44, K63, K128, K120
 
 Definition: Art placed in public space for the public; in Taiwan, public buildings and major public works are required by law to commission it.
 
@@ -4304,7 +4491,7 @@ Under the Regulations for Public Art Installation, an installation plan must inc
 
 ## Term: Arts education (藝術教育)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-ed.html
-- Related cases: K31, K04, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117
+- Related cases: K31, K04, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117, K122, K126, K127, K128
 
 Definition: Education that cultivates aesthetic sense, expression and understanding through learning and making art, often in schools or communities.
 
@@ -4330,7 +4517,7 @@ Platform note: no Chinese or English source was found that formally defines this
 
 ## Term: Curation (策展)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/curation.html
-- Related cases: K116, K94, K95, K92, K93, K80, K79, K31, K10, K15, K18, K35, K36, K55, K57, K59, K05, K17, K30, K39, K45, K46, K47, K64, K65, K78, K07, K85, K96, K97, K100, K102, K103, K110, K112
+- Related cases: K116, K94, K95, K92, K93, K80, K79, K31, K10, K15, K18, K35, K36, K55, K57, K59, K05, K17, K30, K39, K45, K46, K47, K64, K65, K78, K07, K85, K96, K97, K100, K102, K103, K110, K112, K123
 
 Definition: The work of planning an exhibition - setting its theme, selecting works and arranging how they are interpreted and shown.
 
@@ -4342,7 +4529,7 @@ The platform labels projects presented as exhibitions and planned by a curatoria
 
 ## Term: Arts festivals (藝術節與藝術祭)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/festival.html
-- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111
+- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K127, K129, K124, K125, K126
 
 Definition: An arts event that concentrates performances, workshops and activities within a set period, often staged in a particular place.
 
@@ -4354,7 +4541,7 @@ The platform groups festivals with residencies because the two often appear toge
 
 ## Term: Artist residency (駐村)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/residency.html
-- Related cases: K89, K90, K91, K79, K19, K16, K23, K34, K56, K22, K27, K32, K41, K42, K45, K46, K47, K48, K49, K50, K53, K54, K58, K62, K78, K80, K83, K84, K85, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K112, K113
+- Related cases: K89, K90, K91, K79, K19, K16, K23, K34, K56, K22, K27, K32, K41, K42, K45, K46, K47, K48, K49, K50, K53, K54, K58, K62, K78, K80, K83, K84, K85, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K112, K113, K124, K125, K126, K129
 
 Definition: An arrangement in which an artist stays in a place for a period to research and create there.
 
@@ -4366,7 +4553,7 @@ In issue-based projects, residencies often give artists time to get to know a pl
 
 ## Term: Co-creation (共創／共同創作)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/co-creation.html
-- Related cases: K113, K86, K87, K88, K84, K81, K83, K17, K01, K20, K13, K37, K34, K54, K57, K09, K23, K41, K61, K65, K78
+- Related cases: K113, K86, K87, K88, K84, K81, K83, K17, K01, K20, K13, K37, K34, K54, K57, K09, K23, K41, K61, K65, K78, K127, K128
 
 Artists and participants decide on and complete the work together, rather than the artist creating alone.
 
@@ -4477,7 +4664,7 @@ Whether empowerment is truly achieved is hard to measure. The Futurists review, 
 
 ## Term: Social housing (社會住宅（社宅）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-housing.html
-- Related cases: K13, K18, K12, K49, K63, K65, K77
+- Related cases: K13, K18, K12, K49, K63, K65, K77, K123
 
 Housing built by government or with government incentives, for rent only.
 
@@ -4555,7 +4742,7 @@ Among the platform's cases, the Yijia Art Museum project envisions turning the v
 
 ## Term: Installation art (裝置（裝置藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/installation.html
-- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118
+- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125
 
 Large-scale, mixed-media work, often made for a specific place or time, in which the whole space is the work.
 
@@ -4567,7 +4754,7 @@ In the platform's "art form" filter, installation is one of the most common form
 
 ## Term: Sound art (聲音（聲音藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sound-art.html
-- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113
+- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113, K120, K121, K122, K126
 
 Art that uses sound as both its medium and its subject.
 
@@ -4602,7 +4789,7 @@ The term also appears around "art to the countryside": for example, Taitung Coun
 
 ## Term: 921 earthquake (九二一地震)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/quake921.html
-- Related cases: K30, K51
+- Related cases: K30, K51, K127
 
 The major earthquake that struck central Taiwan on September 21, 1999.
 
@@ -4689,7 +4876,7 @@ Cases often say "resident participation" without saying at which rung. The platf
 
 ## Term: Artistic intervention (yishu jieru) (藝術介入)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-intervention.html
-- Related cases: K119
+- Related cases: K119, K128
 
 Definition: A common term in Taiwanese contemporary art for art entering society, space or community; scholars note its usage is inconsistent.
 
@@ -4703,7 +4890,7 @@ The platform therefore prefers more specific terms such as community art or soci
 
 ## Term: Community empowerment / community building (shequ yingzao) (社區營造)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-building.html
-- Related cases: K114, K85, K83, K78
+- Related cases: K114, K85, K83, K78, K127
 
 Definition: A policy approach promoted by Taiwan's Council for Cultural Affairs since 1994, building community by having residents solve shared problems together and strengthen ties; often the backdrop to community art.
 
@@ -4726,7 +4913,7 @@ It is often used alongside "arts education" but the scope differs: the policy sp
 
 ## Term: Indigenous peoples (including tribes/communities) (原住民族（含部落）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/indigenous.html
-- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118
+- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125
 
 A legal term defined by Taiwan's Indigenous Peoples Basic Law; the platform's "Indigenous culture" issue marks related cases.
 
@@ -4738,7 +4925,7 @@ The platform's "Indigenous culture" issue tag follows whether a source discusses
 
 ## Term: Hakka villages / Hakka (kezhuang) (客庄／客家)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/hakka.html
-- Related cases: K85, K22, K33, K51, K61
+- Related cases: K85, K22, K33, K51, K61, K124
 
 The Hakka Basic Act defines a Hakka person as one with Hakka ancestry or origin who identifies as Hakka; "kezhuang" (Hakka village) is common usage the law does not define.
 
@@ -4800,7 +4987,7 @@ This is a platform rule, not a judgement that the reports are unreliable: a pres
 
 ## Term: Community theatre (社區劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-theatre.html
-- Related cases: K41, K51, K61
+- Related cases: K41, K51, K61, K129
 
 Definition: A form of theatre taken part in by residents themselves, developed through collective improvisation and not aimed at professional performance.
 
@@ -4860,7 +5047,7 @@ The platform has several cases with migrant workers as participants, such as Sun
 
 ## Term: Local memory (地方記憶)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/local-memory.html
-- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117
+- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125
 
 Residents' shared recollections of a place: its scenes, stories and ways of life.
 
@@ -4896,7 +5083,7 @@ The platform flags in case notes when a source is an advertorial or advertisemen
 
 ## Term: University Social Responsibility (USR) and Social-Practice Programs (大學社會責任（USR）與社會實踐計畫)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/usr.html
-- Related cases: K01, K31, K29, K52, K58, K60, K61, K62
+- Related cases: K01, K31, K29, K52, K58, K60, K61, K62, K128
 
 Government programs encouraging universities to bring teachers and students into communities to tackle local problems; USR is run by the Ministry of Education (part of the Higher Education Sprout Project), alongside the National Science and Technology Council's Humanities Innovation and Social Practice (HISP).
 
@@ -5011,7 +5198,7 @@ In Taiwan this lineage is usually called People's Theatre. The same article note
 
 ## Term: Participatory Art (參與式藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-art.html
-- Related cases: K116, K112, K113, K104, K105, K106, K108, K110, K41, K94, K95, K98, K92, K93, K89, K90, K91, K86, K87, K88, K84, K80, K81, K83, K79, K01, K10, K11, K12, K13, K14, K17, K18, K20, K51, K34, K57, K19, K27, K60, K63, K65, K78
+- Related cases: K116, K112, K113, K104, K105, K106, K108, K110, K41, K94, K95, K98, K92, K93, K89, K90, K91, K86, K87, K88, K84, K80, K81, K83, K79, K01, K10, K11, K12, K13, K14, K17, K18, K20, K51, K34, K57, K19, K27, K60, K63, K65, K78, K128, K129
 
 Definition: Art in which the audience's or public's intervention and interaction themselves constitute the work, turning viewers from onlookers into the artist's collaborators.
 
@@ -5112,7 +5299,7 @@ This entry follows Lu Pei-yi's research project; the source of Chen Chieh-jen's 
 
 ## Term: Place-based curation / activating idle spaces (地域策展／閒置空間活化)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/place-activation.html
-- Related cases: K78, K70, K71
+- Related cases: K78, K70, K71, K128
 
 Definition: art work that takes a place, or an idle or abandoned space, as its object — from fieldwork and documentation, to individual creation on site, to using curation to re-organise and reactivate the space.
 
@@ -5370,7 +5557,7 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -5404,7 +5591,7 @@ Migrant workers, youth, often-labelled groups; the point is to hand narrative co
 
 ## Teaching method: Community theatre & collective improvisation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/theatre.html
-- Cases using this method: K115, K38, K41, K50, K51, K61, K105, K104
+- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104
 
 Don’t teach acting; use theatre games and collective improvisation so residents turn their own lives into a play.
 
@@ -5421,7 +5608,7 @@ Communities, classes, across generations; room for non-professionals and elders.
 
 ## Teaching method: Sound collection & soundscape
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/sound.html
-- Cases using this method: K07, K34, K40, K44, K04, K26, K13
+- Cases using this method: K122, K07, K34, K40, K44, K04, K26, K13
 
 Use recording to gather the sounds of a place or a group of workers into sound stories or an audio tour.
 
@@ -5438,7 +5625,7 @@ Labour, local memory; suits participants who would rather not be seen.
 
 ## Teaching method: Local & found-material making
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html
-- Cases using this method: K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121
+- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128
 
 Make work from local or discarded materials — fishing nets, driftwood, marine debris, old banners — so the material itself carries the issue.
 
@@ -5455,7 +5642,7 @@ Environment, community; fuses action (a cleanup) with creation.
 
 ## Teaching method: Field walks, maps & perception archives
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/walk.html
-- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110
+- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126
 
 Take participants on a field walk and gather their observations with maps, worksheets or a stamp-and-file system.
 
@@ -5506,7 +5693,7 @@ Local memory, Hakka and ethnic cultures; care-station and senior settings.
 
 ## Teaching method: Working inside historical sites and military remains
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/site.html
-- Cases using this method: K112, K113, K08, K44, K45, K46, K64, K79, K07, K41, K96, K102, K71
+- Cases using this method: K112, K113, K08, K44, K45, K46, K64, K79, K07, K41, K96, K102, K71, K128, K122, K125, K126
 
 Don’t treat the historical site as a backdrop; create or perform straight inside bomb shelters, bunkers, villages and old houses, so the space itself becomes both lesson and material; it is one educational application of site-specific art to memory-laden places.
 
@@ -5523,7 +5710,7 @@ Local history, Cold-War and battlefield memory, heritage activation; turns abstr
 
 ## Teaching method: Cooking and eating together
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/food.html
-- Cases using this method: K115, K12, K13, K34, K49, K56, K93
+- Cases using this method: K01, K115, K12, K13, K34, K49, K56, K93
 
 Don’t rush to make art; use shared meals, recipe-swaps and cooking together as the medium, letting participants build relationships and trust first, and let the work grow once the relationships are there.
 
