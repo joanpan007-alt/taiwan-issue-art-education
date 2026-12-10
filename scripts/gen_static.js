@@ -12,7 +12,7 @@ const LICENSE_URL='https://creativecommons.org/licenses/by-sa/4.0/';
 const trunc=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s;};
 // JSON-LD：把 < 轉義，避免內容中的 </script> 破壞頁面
 function ld(o){return '<script type="application/ld+json">'+JSON.stringify(o).replace(/</g,'\\u003c')+'</script>';}
-const WEBSITE={"@type":"WebSite","name":SITE,"url":ROOT};
+const WEBSITE={"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":ROOT};
 function crumbs(items){return {"@type":"BreadcrumbList","itemListElement":items.map((it,i)=>({"@type":"ListItem","position":i+1,"name":it[0],"item":it[1]}))};}
 // favicon（root-absolute 路徑，任何深度的頁面都正確；檔案放在 docs/ 根層，生成器不會清掉）
 const FAVICONS='<link rel="icon" href="/taiwan-issue-art-education/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/taiwan-issue-art-education/favicon.svg"><link rel="apple-touch-icon" href="/taiwan-issue-art-education/apple-touch-icon.png">';
@@ -67,7 +67,7 @@ ${jsonld?ld(jsonld):''}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="台灣議題本位藝術與教育平台">
 ${FONTS}<style>${CSS}</style></head><body>
 <header class="topband"><div class="in"><a class="site" href="${BASE}/">台灣議題本位藝術與教育平台</a>
-<nav><a href="${BASE}/cases.html">案例資料庫</a><a href="${BASE}/glossary.html">名詞解釋</a><a href="${BASE}/methods.html">教學方法</a><a href="${BASE}/#home">完整互動版</a></nav></div></header>
+<nav><a href="${BASE}/cases.html">案例資料庫</a><a href="${BASE}/glossary.html">名詞解釋</a><a href="${BASE}/methods.html">教學方法</a><a href="${BASE}/#home">完整互動版</a><a href="${BASE}/en/" hreflang="en" lang="en">English</a></nav></div></header>
 <div class="proto"><div class="in">原型版本：案例由 AI 從公開網頁初步整理、經人工審核，簡介為改寫而非原文；資料以線上平台為準。</div></div>
 <div class="wrap">${bodyHtml}
 <footer>線上平台為唯一真實來源；本頁為其靜態版本，供瀏覽與搜尋。</footer>
@@ -156,8 +156,8 @@ function indexLd(name,url,items){
 }
 function casesIndex(){
  const items=cases.map(c=>`<li><a class="t" href="${BASE}/case/${esc(c.id)}.html">${esc(c.name)}</a> <span class="d">${esc(c.city||'')}${c.year?'・'+esc(c.year):''}</span><div class="d">${esc(firstSentence(c.summary))}</div></li>`).join('\n');
- return shell('案例資料庫','台灣議題本位藝術與教育實踐案例一覽：社區藝術、社會參與式藝術、公共藝術與藝術教育案例。',BASE+'/cases.html',
-  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>案例資料庫</h1><p class="sub">共 ${cases.length} 筆案例</p><ul class="list">${items}</ul>`,
+ return shell('案例資料庫','台灣議題藝術實踐案例一覽：收錄各地以社會議題為本的社區藝術、社會參與式藝術、公共藝術與藝術教育案例（Issue-based art in Taiwan）。',BASE+'/cases.html',
+  `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>案例資料庫</h1><p class="sub">共 ${cases.length} 筆案例</p><p>這裡整理台灣各地的議題藝術實踐：從地方記憶、環境、移民到原住民族文化，每個案例都附來源與查證狀態，並連到相關的藝術教育方法與名詞。</p><ul class="list">${items}</ul>`,
   indexLd('案例資料庫',BASE+'/cases.html',cases.map(c=>[c.name,BASE+'/case/'+c.id+'.html'])));
 }
 function glossaryIndex(){
@@ -166,13 +166,13 @@ function glossaryIndex(){
   html+=`<h2>${esc(GRP[g]||g)}</h2><ul class="list">`+inG.map(t=>`<li><a class="t" href="${BASE}/term/${esc(t.id)}.html">${esc(t.zh)}</a>${t.en?` <span class="d">${esc(t.en)}</span>`:''}<div class="d">${esc(t.short||'')}</div></li>`).join('')+'</ul>';}
  const ung=terms.filter(t=>!['A','B','C','D'].includes(t.g));
  if(ung.length)html+='<h2>其他</h2><ul class="list">'+ung.map(t=>`<li><a class="t" href="${BASE}/term/${esc(t.id)}.html">${esc(t.zh)}</a><div class="d">${esc(t.short||'')}</div></li>`).join('')+'</ul>';
- return shell('名詞解釋','議題本位藝術領域詞彙與概念：藝術實踐類型、創作與研究方法、議題與社會背景、資料與計畫用語。',BASE+'/glossary.html',
+ return shell('名詞解釋','台灣議題藝術與藝術實踐的詞彙與概念：藝術實踐類型、創作與研究方法、議題與社會背景、藝術教育相關用語（Glossary of issue-based art）。',BASE+'/glossary.html',
   `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>名詞解釋</h1><p class="sub">共 ${terms.length} 條名詞</p>${html}`,
   indexLd('名詞解釋',BASE+'/glossary.html',terms.map(t=>[t.zh,BASE+'/term/'+t.id+'.html'])));
 }
 function methodsIndex(){
  const items=methods.map(m=>`<li><a class="t" href="${BASE}/method/${esc(m.id)}.html">${esc((m.zh||{}).n||m.id)}</a><div class="d">${esc((m.zh||{}).def||'')}</div></li>`).join('\n');
- return shell('教學方法','從案例萃取、可遷移的藝術帶領方法，供教育者與實踐者參考。',BASE+'/methods.html',
+ return shell('教學方法','從台灣議題藝術案例萃取、可遷移的藝術教育與帶領方法，供教師與藝術實踐者參考（Art education methods from Taiwan）。',BASE+'/methods.html',
   `<div class="crumb"><a href="${BASE}/">首頁</a></div><h1>教學方法</h1><p class="sub">共 ${methods.length} 種方法</p><ul class="list">${items}</ul>`,
   indexLd('教學方法',BASE+'/methods.html',methods.map(m=>[(m.zh||{}).n||m.id,BASE+'/method/'+m.id+'.html'])));
 }
@@ -190,6 +190,32 @@ for(const m of methods){fs.writeFileSync(path.join(docsDir,'method',m.id+'.html'
 fs.writeFileSync(path.join(docsDir,'cases.html'),casesIndex());urls.push(BASE+'/cases.html');
 fs.writeFileSync(path.join(docsDir,'glossary.html'),glossaryIndex());urls.push(BASE+'/glossary.html');
 fs.writeFileSync(path.join(docsDir,'methods.html'),methodsIndex());urls.push(BASE+'/methods.html');
+
+// ---- English landing page /en/ ----
+function enShell(title,desc,canonical,body){
+return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+${FAVICONS}
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(canonical)}">
+<link rel="alternate" hreflang="zh-Hant" href="${BASE}/cases.html"><link rel="alternate" hreflang="en" href="${esc(canonical)}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Issue-based Art and Education in Taiwan">
+${ld({"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":title,"url":canonical,"inLanguage":"en","isPartOf":WEBSITE}]})}
+${FONTS}<style>${CSS}</style></head><body>
+<header class="topband"><div class="in"><a class="site" href="${BASE}/en/">Issue-based Art and Education in Taiwan</a>
+<nav><a href="${BASE}/cases.html" hreflang="zh-Hant" lang="zh-Hant">中文</a><a href="${BASE}/">Interactive site</a></nav></div></header>
+<main class="wrap">${body}
+<footer>Content written by this project is licensed CC BY-SA 4.0; the original reports cited by each case belong to their publishers.</footer></main></body></html>`;}
+function enIndex(){
+ const cs=cases.filter(c=>(ce[c.id]||{}).name).map(c=>`<li><a class="t" href="${BASE}/case/${esc(c.id)}.html">${esc(ce[c.id].name)}</a> <span class="d">${esc([ce[c.id].place,ce[c.id].year].filter(Boolean).join(', '))}</span><div class="d">${esc(firstSentence(ce[c.id].summary||''))}</div></li>`).join('\n');
+ const ts=terms.filter(t=>t.en).map(t=>`<li><a class="t" href="${BASE}/term/${esc(t.id)}.html">${esc(t.en)}</a> <span class="d">${esc(t.zh)}</span></li>`).join('\n');
+ const ms=methods.filter(m=>(m.en||{}).n).map(m=>`<li><a class="t" href="${BASE}/method/${esc(m.id)}.html">${esc(m.en.n)}</a></li>`).join('\n');
+ return enShell('Issue-based Art and Education in Taiwan | Taiwan Issue-based Art Cases','A database of Taiwanese issue-based art practice and art education: community art, socially engaged art, public art and teaching methods, organised by social issue. Each case lists sources and verification status.',BASE+'/en/',
+ `<h1>Issue-based Art and Education in Taiwan</h1><p>A database of Taiwanese issue-based art practice and art education cases, with a glossary and teaching methods. Summaries are rewritten by AI from public reports and reviewed by a person; every case links to its sources. Most case pages are in Traditional Chinese with an English section.</p><h2>Cases</h2><ul class="list">${cs}</ul><h2>Glossary</h2><ul class="list">${ts}</ul><h2>Teaching methods</h2><ul class="list">${ms}</ul>`);
+}
+fs.rmSync(path.join(docsDir,'en'),{recursive:true,force:true});
+fs.mkdirSync(path.join(docsDir,'en'),{recursive:true});
+fs.writeFileSync(path.join(docsDir,'en','index.html'),enIndex());urls.push(BASE+'/en/');
+fs.writeFileSync(path.join(docsDir,'robots.txt'),'User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n');
 // ---- 給 AI 讀的純文字版：llms.txt（索引）、llms-full.txt（中文全文）、llms-full-en.txt（English full text）----
 // 刻意不輸出內部欄位：editNote、story、ibaeContext、ibaeOrigin（公開版不放編輯備註）。
 // 中英文拆成兩檔：合在一起約 100 萬位元組，超過多數 AI 一次能讀的量。
