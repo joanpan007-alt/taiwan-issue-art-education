@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joanpan007-alt.github.io/taiwan-issue-art-education/sitemap.xml
