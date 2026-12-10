@@ -6,7 +6,7 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-09
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-10
 - Contents: 128 cases, 90 terms, 12 teaching methods
 
 ---
@@ -173,13 +173,13 @@ Verified: besides PTS and CNA, the Liberty Times and TheHubNews (both 12 October
 ## K05 Jalan-Jalan: A Special Exhibition on Migrant Human Rights in Kaohsiung and Pingtung
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k05.html
 - Status: Verified
-- Place and year: Kaohsiung Museum of Labor (content covers four migrant living areas in Kaohsiung and Pingtung), 2021–2022
+- Place and year: Kaohsiung Museum of Labor (content covers four migrant living areas in Kaohsiung and Pingtung), 2021–2023
 - Team / organiser: Kaohsiung Museum of Labor; field research in cooperation with 1095 Studio for History and Culture
 
 ### Summary
-Jalan-Jalan: A Special Exhibition on Migrant Mobility and Rights in Kaohsiung and Pingtung took as its subject the living landscapes of migrant workers and new immigrants. It was hosted by the Kaohsiung City Labor Affairs Bureau, organised by the bureau’s labour education centre and the Kaohsiung Museum of Labor, and carried out by the 1095 culture and history studio, running from 26 December 2021 to 31 December 2022.
+Jalan-Jalan: A Special Exhibition on Migrant Mobility and Rights in Kaohsiung and Pingtung took as its subject the living landscapes of migrant workers and new immigrants. It was hosted by the Kaohsiung City Labor Affairs Bureau, organised by the bureau’s labour education centre and the Kaohsiung Museum of Labor, and carried out by the 1095 culture and history studio, opening on 26 December 2021; originally due to close at the end of 2022, it was extended to 28 February 2023.
 
-Before the show, the team researched ten non-governmental organisations serving migrant workers and new immigrants in the area, along with many everyday sites. The galleries were arranged by four living areas: the harbour, the export processing zone, urban Kaohsiung and urban Pingtung. Migrant workers and new immigrants took part in the opening: a band of Southeast Asian migrant workers performed, new immigrants shared their life and work stories, and tours were given in Southeast Asian mother tongues.
+Before the show, the team researched ten non-governmental organisations serving migrant workers and new immigrants in the area, along with many everyday sites. The galleries were arranged by four living areas: the harbour, the export processing zone, urban Kaohsiung and urban Pingtung. Migrant workers and new immigrants took part in the opening: a band of Southeast Asian migrant workers performed, new immigrants shared their life and work stories, and tours were given in Southeast Asian mother tongues. The museum also borrowed personal belongings from fishers; the displays included blue-and-white tarpaulin, a corrugated-sheet bathroom, a fishing-net hammock, the bunk beds of Filipino women migrant workers, and an Indonesian seafarers’ rest area that visitors could enter after taking off their shoes.
 
 The exhibition period included Southeast Asian Culture Days, music and picture-book storytelling. In 2023 the show returned as an online exhibition, including handwritten demands, graffiti messages, songs written by an Indonesian crew member and videos filmed by migrant workers themselves.
 
@@ -187,7 +187,7 @@ The exhibition period included Southeast Asian Culture Days, music and picture-b
 The report says migrant workers and new immigrants were invited to take part: the opening featured a band of Southeast Asian migrant workers, new-immigrant groups shared life stories, and volunteers gave tours in Southeast Asian languages. The exhibition ran from December 26, 2021 to December 31, 2022.
 
 ### Takeaways for teaching
-The exhibition turns migrant workers and new immigrants from “people on display” into “people telling their own stories”. For teachers of multicultural units, the point is to let learners speak in their own language rather than have the mainstream speak for them. Note: the migrants’ role in curatorial decisions is not reported.
+The exhibition turns migrant workers and new immigrants from “people on display” into “people telling their own stories”. For teachers of multicultural units, the point is to let learners speak in their own language rather than have the mainstream speak for them. Note: the museum interview indicates that curatorial cooperation ran mainly through organisations serving migrants; how much migrants themselves could decide is not stated.
 
 ### Techniques
 - Before curating, research the NGOs that serve migrant workers and the places of their everyday life.
@@ -196,9 +196,10 @@ The exhibition turns migrant workers and new immigrants from “people on displa
 - Offer tours in Southeast Asian mother tongues so participants speak about the exhibition in their own language.
 - Include handwritten demands, graffiti, original songs and self-filmed videos, so people’s own expressions become exhibits.
 - Pair the exhibition with culture days, music and picture-book storytelling to make it a living event space.
+- Borrow real everyday belongings from the people concerned and build living scenes visitors can step into, so they grasp living and working conditions physically.
 
 ### Verification note
-Verified: besides NOWnews and the journal article, two Taiwan Church News reports (2021 and 2023) and a Western Pacific News Agency report (2021) were read this time. They support the dates, the role of the 1095 culture and history studio, the field research, the participation of migrant workers and new immigrants at the opening, and the mother-tongue tours.
+Verified: besides NOWnews and the journal article, two Taiwan Church News reports (2021 and 2023) and a Western Pacific News Agency report (2021) were read this time. They support the dates, the role of the 1095 culture and history studio, the field research, the participation of migrant workers and new immigrants at the opening, and the mother-tongue tours. A museum-staff interview on the Chinese Association of Museums website, read on 2026-12-10, shows the run was extended to 28 February 2023.
 
 ### Sources (original titles and links)
 - 高雄市勞工博物館「移路相伴」特展報導（NOWnews 今日新聞，2021.12）: https://www.nownews.com/news/5488214
@@ -206,6 +207,7 @@ Verified: besides NOWnews and the journal article, two Taiwan Church News report
 - 移路相伴 展覽看見移工與移民議題（台灣教會公報新聞網，林婉婷，2021-12-28）：主辦與承辦單位、壹零玖伍文史工作室執行、訪調10個非政府組織、開幕活動: https://tcnn.org.tw/archives/102422
 - 勞博館推「移路相伴特展」 東南亞文化日熱鬧開展（西太平洋通訊社，2021-12-27）：展期、1095文史工作室、四個生活區域、移工樂團與母語導覽: https://wpimnews.com/%E5%8B%9E%E5%8D%9A%E9%A4%A8%E6%8E%A8%E3%80%8C%E7%A7%BB%E8%B7%AF%E7%9B%B8%E4%BC%B4%E7%89%B9%E5%B1%95%E3%80%8D-%E6%9D%B1%E5%8D%97%E4%BA%9E%E6%96%87%E5%8C%96%E6%97%A5%E7%86%B1%E9%AC%A7%E9%96%8B%E5%B1%95/
 - 高雄勞博館「移動人權」特展 線上登場（台灣教會公報新聞網，林婉婷整理，2023-08-02）：線上版與其收錄內容: https://tcnn.org.tw/archives/174174
+- 【博物之島專文】在勞動之島，為勞工的汗水發聲！專訪高雄市勞工博物館李映萱課長（中華民國博物館學會網站，2023-01-18）：展期延長至 2023/2/28、與 10 個非政府組織合作、1095 成員擔任中介、展示內容: https://www.tmaroc.org.tw/2023article23/
 
 ---
 
@@ -220,7 +222,7 @@ Verified: besides NOWnews and the journal article, two Taiwan Church News report
 
 The show reflected on Kaohsiung’s experience as an industrial and petrochemical hub, and took the 2015 sperm whale stranding as the trigger for the marine-debris works. The artist turned his on-foot field exploration into artistic action: after visiting outlying islands, he made four woodcut works showing Guishan Island, Orchid Island, Green Island and Batan Island in the Philippines. Another series redraws the skeletons of whales and dolphins.
 
-It showed 36 works made since 2015 and scheduled two talks with the artist during its run. The sources read do not mention residents, students or workshops taking part in the exhibition.
+It showed 36 works made since 2015 and scheduled two talks with the artist during its run; in November 2023 the museum also published a book of the same title, with texts by the artist, curator Cheng Sheng-hua, Chen Shui-tsai and Gong Jow-jiun. The sources read do not mention residents, students or workshops taking part in the exhibition.
 
 ### What the sources say
 The report says the exhibition reflects on Kaohsiung's experience as an industrial and petrochemical hub, and takes the 2015 sperm whale stranding as the starting point for the marine-debris works. The Business Today report does not mention participation by residents or communities.
@@ -235,13 +237,14 @@ This solo show has no participatory element, but works well as material for “l
 - Look at how the artist turns field visits into work (woodcuts after visiting outlying islands) and let students practise going to the place before making.
 
 ### Verification note
-Verified: besides Business Today and PTS, the exhibition page and opening press release of the Kaohsiung Museum of Fine Arts (official first-hand sources) were read this time. They confirm the dates 2 September to 24 December 2023, curator Cheng Sheng-hua and the 36 works.
+Verified: besides Business Today and PTS, the exhibition page and opening press release of the Kaohsiung Museum of Fine Arts (official first-hand sources) were read this time. They confirm the dates 2 September to 24 December 2023, curator Cheng Sheng-hua and the 36 works. The government publications record of the exhibition book was also read on 2026-12-10.
 
 ### Sources (original titles and links)
 - 林純用創作個展「黑湧」報導（今周刊，2023.08）: https://www.businesstoday.com.tw/article/category/183030/post/202308210033/
 - 守護環境的海洋藝術家｜他用垃圾說故事（公視新聞網，2024.08）: https://news.pts.org.tw/article/710457
 - 黑湧 林純用創作個展（高雄市立美術館官網展覽頁）：展期 2023/9/2–12/24、策展人、木刻版畫等系列: https://www.kmfa.gov.tw/ExhibitionDetailC001100.aspx?Cond=5173466f-c676-4dc9-a09c-904e821438fc
 - 激起台灣海洋美學的浪潮 高美館創作論壇《黑湧—林純用創作個展》盛大開幕（高雄市立美術館新聞稿，2023-09-09）：36 件作品、展期內兩場講座: https://www.kmfa.gov.tw/ActivitiesDetailC005100.aspx?Cond=40163bfa-cce6-4fe6-96c7-39a8ac1aa5bb
+- 《黑湧—林純用創作個展》專書（GPI 政府出版品資訊網；高雄市立美術館 2023 年 11 月出版）：208 頁，收錄藝術家、策展人與藝評文章作者: https://gpi.culture.tw/books/1011201980
 
 ---
 
@@ -254,7 +257,7 @@ Verified: besides Business Today and PTS, the exhibition page and opening press 
 ### Summary
 The Zhongzhou Jin-Yu Festival is an installation-art festival first held in 2021 in Zhongzhou, Qijin, Kaohsiung, by NSYSU's Institute of Arts Management and Entrepreneurship as part of its USR project 'The City is a Co-working Museum'. 'Jin' is the ferry pier and 'yu' is refuse; the homophone 'golden fish' links 'seeing the pier, knowing the fishery, scooping the refuse'.
 
-Graduate students and faculty curated it under the guidance of Xie Rong-feng. The first edition built 9 installations and a hidden spot across local culture, fishing culture and the environment (harbour marine debris); among them, a 'refuse-scooping' facility responding to marine debris combined local craftsman Zhuang Bi-fei's net-weaving.
+Graduate students and faculty curated it under the guidance of Xie Rong-feng. The first edition built 9 installations and a hidden spot across local culture, fishing culture and the environment (harbour marine debris); among them, a 'refuse-scooping' facility responding to marine debris combined local craftsman Zhuang Bi-fei's net-weaving. A visitor’s account also describes an indigo-dyed cloth work pointing to industrial wastewater entering the sea, a work of fish shapes cut from wire mesh referring to the returning fish that sustain residents, and boats and mooring bollards painted with motifs from a local card game.
 
 Community guided tours accompanied the festival, which drew nearly 200 people over four days, many of them visitors from other counties and people returning home. The institute later held a 'Zhongzhou Jin-Yu Festival 2.0' (listed on this site as a separate case).
 
@@ -269,15 +272,18 @@ To get students to know a fishing village through a small art festival, borrow t
 - Set three angles first (local culture, fishing culture, environment), then develop the works.
 - Design an environmental facility responding to marine debris, combining a local craftsman's net-weaving.
 - Use community guided tours to bring visitors into the settlement and the place behind the works.
+- Take motifs from a card game residents play and apply them to posters, boats and bollards, so the visual language grows from local life.
 
 ### Verification note
-Verified: Sina/Focus Media, 01today and NSYSU's official page corroborate the 2021 first edition, 9 installations plus a hidden spot, advisor Xie Rong-feng, the venues, the refuse-scooping facility and nearly 200 visitors over four days. A 1111 News retrospective (2024-07-26), read this time, supports the 2021 debut and Xie's course (it may derive from a university release). The origin of the name differs: this page says 'jin' means ferry pier and 'yu' refuse, while the 1111 piece says it refers to the lingering aftermath of a wave; to be judged manually.
+Verified: Sina/Focus Media, 01today and NSYSU's official page corroborate the 2021 first edition, 9 installations plus a hidden spot, advisor Xie Rong-feng, the venues, the refuse-scooping facility and nearly 200 visitors over four days. A 1111 News retrospective (2024-07-26), read this time, supports the 2021 debut and Xie's course (it may derive from a university release). The origin of the name differs: this page says 'jin' means ferry pier and 'yu' refuse, while the 1111 piece says it refers to the lingering aftermath of a wave; to be judged manually. (On 2026-12-10 a 2021 visitor blog was read that matches this page’s explanation of the name, while an NSYSU institute page gives the “aftermath of a wave” explanation; both are recorded.)
 
 ### Sources (original titles and links)
 - 『中洲津餘祭』藝術創生 中山師生旗津策展（新浪新聞／焦點傳媒，2021-04-09）：首度、9 項裝置＋1 隱藏點、謝榮峯指導、中洲渡輪站/漁港/葉氏宗祠/永洲大戲院: https://news.sina.com.tw/article/20210409/38166800.html
 - 中山大師生策『中洲津餘祭』藝術創生街頭新風貌（01 today，2021-04-09）：首度、9 項裝置、4 天近 200 人: https://www.01.today/20210409/12860
 - 旗津『撈津餘』中山師生設計撈海廢裝置藝術（中山大學 engage 官方）：USR『城市是一座共事館』、撈津餘結合莊碧飛魚網編織: https://engage.nsysu.edu.tw/news/旗津「撈津餘」　中山師生設計撈海廢裝置藝術/
 - 青年返鄉再造 中山大學藝管所「中洲津餘祭」協力地方創生（1111 產經新聞網，2024-07-26，媒體中心綜合報導）：回顧 2021 年在謝榮峯所長課程帶領下於中洲首辦裝置藝術節: https://www.1111.com.tw/news/jobns/156983
+- [高雄 旗津] 中洲津餘祭（個人部落格 ajay.com.tw，2021-04-03，參觀紀錄）：4/2–4/5、名稱諧音與「津」「餘」解釋、學生導覽、〈海蕊試紙〉〈重返〉等作品: https://ajay.com.tw/jhungjhoujinyu/
+- 青年返鄉再造-藝管所「中洲津餘祭」協力地方創生（中山大學藝管所網頁）：2021 首辦；另一種名稱解釋（津波之後的餘韻）: https://artsmanagement.nsysu.edu.tw/p/406-1312-336311,r4706.php?Lang=zh-tw
 
 ---
 
@@ -292,7 +298,7 @@ The Kaohsiung Military Dependents’ Village Trilogy is a long-term work by vide
 
 The three parts are We Meet Here (Lizhi, Fuxing, Chongshi and Zizhu new villages in Zuoying), The Long Day Ends (women of Huangpu New Village, Fengshan) and Where Is Home? (Mingde and Jianye new villages in Zuoying). Using documentary photography and interviews, she placed the same image above and below, the lower one in negative with residents’ first-person accounts embedded; she also led students to make records through interviews and photography.
 
-In 2017 the exhibition Where Is Home? — Kaohsiung Military Dependents’ Village Trilogy was shown at the Kaohsiung Museum of Fine Arts, furnished with potted plants, tables and chairs borrowed from households; many residents and their descendants searched the photographs for their old homes. A set of books on the work was launched in January 2023.
+From 1 July to 17 September 2017 the exhibition Where Is Home? — Kaohsiung Military Dependents’ Village Trilogy, curated by Huang Sun-quan, was shown at the Kaohsiung Museum of Fine Arts, furnished with potted plants, tables and chairs borrowed from households; many residents and their descendants searched the photographs for their old homes. A set of books on the work was launched in January 2023.
 
 ### What the sources say
 The report is an excerpt from The Long Day Wanes, built around the oral account of one elderly woman, Grandma Liu, whom the author interviewed several times and invited back to her village. The trilogy comprises We Meet Here, The Long Day Wanes and Where Is Home.
@@ -308,7 +314,7 @@ This work shows how long companionship, oral accounts and images build up local 
 - Use oral accounts and images together to record life and displacement memories on site during redevelopment and demolition.
 
 ### Verification note
-Verified: besides the Storm book excerpt and the VT Artsalon solo-show page, three China Times articles read this time (two on 2017-08-12, one on 2023-01-09) corroborate the 2009 start, the villages of each part, the photography-and-interview method and the 2017 museum show. The number of years differs (7 in the 2017 articles, 8 in 2023).
+Verified: besides the Storm book excerpt and the VT Artsalon solo-show page, three China Times articles read this time (two on 2017-08-12, one on 2023-01-09) corroborate the 2009 start, the villages of each part, the photography-and-interview method and the 2017 museum show. The number of years differs (7 in the 2017 articles, 8 in 2023). On 2026-12-10 the Kaohsiung Museum of Fine Arts exhibition page and book-launch release (official first-hand sources) were also read, confirming the dates, curator and the contents of the trilogy.
 
 ### Sources (original titles and links)
 - 《高雄眷村三部曲》選摘報導（風傳媒）: https://www.storm.mg/article/4517875
@@ -316,6 +322,8 @@ Verified: besides the Storm book excerpt and the VT Artsalon solo-show page, thr
 - 侯淑姿蹲點8年 孕育高雄眷村三部曲（中國時報，袁庭堯，2023-01-09）：套書發表會、三部曲各部眷村、2017 年於高美館首度完整發表: https://www.chinatimes.com/realtimenews/20230109000464-263201
 - 侯淑姿鏡頭下 左營眷村的最後身影（中國時報，許文貞，2017-08-12）：紀實攝影與訪談、上下並置影像、嵌入眷戶自白: https://www.chinatimes.com/realtimenews/20170812000541-260508
 - 被拆了的老家 眷戶看展落淚（中國時報，許文貞，2017-08-12）：高美館個展展至 9 月 17 日、展場借用眷戶盆栽桌椅: https://www.chinatimes.com/realtimenews/20170812000544-260508
+- 創作論壇｜鄉關何處－高雄眷村三部曲：侯淑姿個展（高雄市立美術館展覽頁）：展期 2017/7/1–9/17、策展人黃孫權、手法與三部曲年份: https://www.kmfa.gov.tw/ExhibitionDetailC001100.aspx?Cond=55a78af9-e1f5-4e1c-b6f3-681155b3a3c2
+- 見證高雄眷村的深刻風景 藝術家侯淑姿《鄉關何處 高雄眷村三部曲》珍藏套書於高美館發表（高雄市立美術館新聞稿，2023-01-08）：三部曲各部件數與眷村、2009–2017: https://www.kmfa.gov.tw/ActivitiesDetailC005100.aspx?Cond=03762a22-94a4-412f-9a7b-b207ffe05858
 
 ---
 
@@ -1516,7 +1524,7 @@ Verified: the two original reports were from the same media group (UDN) and not 
 ### Summary
 “Everyone Makes a Village: Zhongxing Village Shared-Scenery Action” is a public participation programme run by the Changhua County Cultural Affairs Bureau for the public art installation at the Zhongxing Village military dependents’ village cultural park; the exhibition runs from 2 to 31 May 2026, with art actions on 2, 3, 9 and 10 May.
 
-It arranges a series of hands-on actions: sound collection and card-game workshops, timber-frame building, parent-child interactive theatre, VR creation and photography.
+The project website names Wang You-ting as curator. The actions included sound artist Wu Hsiu-ming’s sound workshop, artist Hsu Chia-chen’s card-game workshop (one session, themed on village mothers coming home, was co-taught by Liu Hsiao-hua and Chen Mei-ying) and a timber-frame building workshop with the Muzhiyan team, along with parent-child interactive theatre, VR creation, photography, a planting workshop, and recorder and hand-drum performances.
 
 The aim is to turn a formerly closed dependents’ village site into an open public space and let outsiders and residents rediscover its living memories together. The sources give dates, workshop types, artists and organisers, but not actual participant numbers or results.
 
@@ -1524,7 +1532,7 @@ The aim is to turn a formerly closed dependents’ village site into an open pub
 The source gives dates, workshop types, artists and host, but no attendance figures or outcomes.
 
 ### Takeaways for teaching
-Opening a formerly closed dependents’ village site as a public space through hands-on activities such as sound collection, card games and timber-frame building is a common heritage-regeneration strategy of “opening up through participation”; it splits one site into several low-barrier entrances (sound, games, timber, VR), worth a look for teachers of local culture. Note in particular: the source is a county advertorial that the platform could not read directly, the activities are as planned, and actual participation and results have no independent corroboration, so discount it when using it as a teaching reference.
+Opening a formerly closed military dependents’ village site as a public space through hands-on activities such as sound, cards and timber building is a common heritage-regeneration approach of “opening up through participation”. Note: the material mostly comes from the organiser’s own descriptions and previews published before the events; attendance, how far former residents took part and whether any results remain have no independent corroboration.
 
 ### Techniques
 - Use sound-collection and card-game workshops to let people see the village’s living memories afresh by doing.
@@ -1532,13 +1540,14 @@ Opening a formerly closed dependents’ village site as a public space through h
 - Hold the activities at the formerly closed village site itself and include parent-child interactive theatre.
 
 ### Verification note
-Beyond the county-government advertorial (a CNA message-platform submission the platform originally could not read), two separately bylined reports from different outlets — Storm Media (Wang Hsiu-ho, 2026-05-01) and Yam News / GuanMedia Changhua (Chen Ya-fang, 2026-05-01) — now corroborate the host (Changhua Cultural Affairs Bureau), the artists (Wu Hsiu-ming's sound workshop, Hsu Chia-chen's card-game workshop, the Muzhiyan timber build) and the dates. But both quote the Bureau heavily and use county/Bureau-supplied images, sharing the same source as the original advertorial, so they are not independent corroboration and it stays to-be-verified. Attendance, whether former village residents co-created, and whether outcomes survive are still unsourced. (Daily source expansion, 2026-11-17)
+Pending: the project website (curator and schedule) was read this time, but it is organiser-side material; the earlier bylined reports largely quote the Cultural Affairs Bureau and use county-supplied images, so independent reporting is still missing. The opening date differs: this page says 2 May, the project website says 30 April. (2026-12-10)
 
 ### Sources (original titles and links)
 - 眾人成莊：中興莊共景行動（中央社訊息平台投稿；標示訊息來源：彰化縣政府〔廣告〕；本平台未能直接讀取）: https://www.cna.com.tw/postwrite/chi/432367
 - 走進眷村時光 中興莊故事館開館 公共藝術《同舟》亮相（風傳媒，2026-06-10；為同園區不同作品，未提及本計畫）: https://www.storm.mg/article/11140329
 - 眾人成莊：中興莊共景行動（風傳媒，王秀禾，2026-05-01）：署名報導，佐證主辦彰化縣文化局、吳修銘《中興莊記憶果實－聲音行動工作坊》、許家禎《找回過去－卡牌遊戲工作坊》、木製研《眷村再造－木構共築工作坊》，及親子劇場《穿越時空的小敏》、VR與攝影行動，展期 5/1–5/31、藝術行動 5/2・3・9・10；內容…: https://www.storm.mg/article/11127069
 - 中興莊變身大型共創現場 民眾一起『築庄』（蕃新聞／觀傳媒彰化新聞，記者陳雅芳，2026-05-01）：另一家媒體署名報導，佐證同一計畫之主辦、三場工作坊（聲音、卡牌、木構）與藝術家，配圖由彰化縣文化局提供: https://n.yam.com/Article/20260501764668
+- 彰化縣中興莊文化保存園區「眾人成莊」計畫網站（Google 協作平台；頁面未載主辦單位）：展期 4/30–5/31、策展人王宥婷、各工作坊與演出場次: https://sites.google.com/view/zhongxing-village-publicart/home
 
 ---
 
@@ -2047,14 +2056,14 @@ Verified: upgraded after manual confirmation by the user on 5 December 2026. Bas
 
 ## K60 Watershed Aesthetics Art Initiative: Gongsitian Creek Action (Gongsitian Creek Micro Art Festival)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k60.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Along Gongsitian Creek to its mouth in Tamsui District, New Taipei (Shalun Beach, Zhouzi Bay, the Cheng Family Historic House), Course since 2017; USR 2020–2022; 2023 Micro Art Festival (opened 10/28), 2024 satellite show 'Sea Turtles Home 1980' (10/13)
 - Team / organiser: College of Fine Arts, Taipei National University of the Arts (TNUA); in cooperation with the Cheng Family Historic House on Gongsitian Creek; artist Wang Yu-song (sea-turtle participatory work)
 
 ### Summary
 “Gongsitian Creek Action” is a long-term teaching project by Taipei National University of the Arts on the nearby Tamsui River basin, with related courses since 2017. It aims to take art classes beyond campus and use art to care for the ecology and history along Gongsitian Creek in Tamsui down to its mouth.
 
-Students entered the community through surveys, interviews, workshops, talks, making and exhibitions, working with the local Cheng Family Historic House team and the Society of Wilderness. The 2023 Micro Art Festival opened on 28 October with exhibition zones along the creek, a market and talks; artist Wang Yu-sung’s “Parent-Child Sea Turtle Return Day” had families take sand rubbings on Shalun Beach using large and small turtle moulds.
+Students entered the community through surveys, interviews, workshops, talks, making and exhibitions, working with the local Cheng Family Historic House team and the Society of Wilderness. The 2023 Micro Art Festival opened on 28 October, run with a team led by TNUA teacher Tu Wei-cheng: 15 artists made works on the history and culture of the creek basin, with exhibition zones along the creek, a market, talks and guided walks, and residents could join artists’ workshops; artist Wang Yu-sung’s “Parent-Child Sea Turtle Return Day” had families take sand rubbings on Shalun Beach using large and small turtle moulds.
 
 The activity echoes a local memory: sea turtles still appeared on Shalun Beach in the 1980s and later left because of war, built structures and breakwater blocks. In 2024 it continued with the satellite show “Sea Turtle Return 1980” (13 October, Zhouzi Bay).
 
@@ -2069,14 +2078,17 @@ A single hands-on action (printing turtle tracks) tells a lost ecological memory
 - Use turtle moulds for sand rubbings so children recreate turtles coming ashore with their bodies.
 - Have students enter the community through surveys, interviews and workshops before making and exhibiting.
 - Partner with a local team and an environmental group, with exhibition zones, a market and talks along the creek.
+- Place works along the creekside path so residents come across them while walking.
 
 ### Verification note
-Pending: the TNUA USR Hub project page (first-hand university source) was read this time, adding the courses since 2017, partners and methods, but it is from the organiser. The only independent report is still one UDN article (Accupass is a registration page); details such as the 2023 opening date still await a second independent source.
+Verified: a UDN report and a feature by the Taiwan Isles cultural association, two independent sources, corroborate the Gongsitian Creek Micro Art Festival run by TNUA with the Cheng Family Historic House; the 28 October opening and the 15 artists also appear on CommonWealth’s river platform. The 2024 satellite show still rests on the Accupass event page only. (2026-12-10)
 
 ### Sources (original titles and links)
 - 淡水「公司田溪微型藝術祭」 用藝術認識海岸生態（聯合報）: https://udn.com/news/story/7323/7539640
 - 公司田溪微型藝術祭／海龜海歸1980 衛星展（ACCUPASS 活動頁，2024）：活動報名頁，非獨立報導: https://www.accupass.com/event/2409251650307151662130
 - 流域美學藝術啟動計劃－公司田溪行動（北藝大 USR Hub 計畫頁，發布 2022-12-31）：2017 年起的教學計畫、與程氏古厝團隊及荒野協會合作: https://usrhub.tnua.edu.tw/%e6%b5%81%e5%9f%9f%e7%be%8e%e5%ad%b8%e8%97%9d%e8%a1%93%e5%95%9f%e5%8b%95%e8%a8%88%e5%8a%83-%e5%85%ac%e5%8f%b8%e7%94%b0%e6%ba%aa%e8%a1%8c%e5%8b%95/
+- 淡海新市鎮裡的百年古厝創生者——姚莉亭與公司田溪程氏古厝（台灣島嶼文化共生協會，陳幸伶撰文）：2023 與北藝大涂維政老師帶領的團隊合作藝術祭、15 位藝術家、居民參與工作坊: https://www.hopeintw.org.tw/story-content/52e7b06F8cAA
+- 流域美學｜2023公司田溪微型藝術祭（天下雜誌《流域共好》平台）：10/28 開幕、15 位藝術家、涂維政帶領學生（內容可能由計畫團隊提供）: https://csr.cw.com.tw/river/action/28
 
 ---
 
@@ -2198,7 +2210,7 @@ An arts-education example of “learn the history first, then create on site”;
 - Ask: how do students understand and translate others’ traumatic history?
 
 ### Verification note
-Pending: two pages on the TNUA exhibition from the 2020 festival website were read this time, supporting curator Wang Pao-hsuan and the methods of the five works; the site names no producer and may belong to the organisers, so it cannot be confirmed as independent. A third-party report naming the exhibition is still missing.
+Pending: this time a Liberty Times report (naming the TNUA course and five works, but worded much like the museum’s press release) and an ARTouch review (independently discussing one of the works, White Discipline, without mentioning TNUA) were read. An independent third-party account naming the TNUA exhibition is still missing. (2026-12-10)
 
 ### Sources (original titles and links)
 - 2020綠島人權藝術季正式開幕 以當代藝術創作 從邊緣發聲（國家人權博物館新聞稿，2020-05-15）：載與北藝大合作、『記憶政治與藝術介入』課程、學生產出5件『記憶邊陲』作品: https://www.nhrm.gov.tw/w/nhrm/News_21090618182491031
@@ -2206,6 +2218,8 @@ Pending: two pages on the TNUA exhibition from the 2020 festival website were re
 - 新新聞》綠島人權藝術季不說教，用藝術實現正義（風傳媒，李佳穎，2020-07-18）：藝術季整體報導，未點名北藝大特展: https://www.storm.mg/article/2854933
 - 北藝大特展 TNUA（2020綠島人權藝術季網站；頁面未載製作單位）：策展人王寶萱、五件作品與創作者名單: https://gihraf.wixsite.com/gihraf/tnua
 - 關於北藝大特展 Remembrance & Marginalization（同一藝術季網站）：各件作品的手法: https://gihraf.wixsite.com/gihraf/memory-marginalization
+- 綠島人權藝術季 21件作品展出（自由時報，陳賢義，2020-05-17）：北藝大「記憶政治與藝術介入」課程、5 件「記憶邊陲」作品（行文與館方新聞稿相近）: https://news.ltn.com.tw/news/life/paper/1373182
+- 2020綠島人權藝術季：背離或被迫遠離於主論述之外的鮮明印記（典藏 ARTouch，陳飛豪，2020-06-15）：評介《白色訓導—複耗的公轉》，未提北藝大: https://artouch.com/exhibition/content-12744.html
 
 ---
 
