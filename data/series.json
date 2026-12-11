@@ -197,7 +197,9 @@
    "k129",
    "k124",
    "k125",
-   "k126"
+   "k126",
+   "k131",
+   "k132"
   ]
  },
  {
@@ -243,7 +245,8 @@
    "k17",
    "k74",
    "k78",
-   "k119"
+   "k119",
+   "k130"
   ]
  },
  {
@@ -293,7 +296,10 @@
    "k120",
    "k121",
    "k122",
-   "k123"
+   "k123",
+   "k133",
+   "k134",
+   "k135"
   ]
  },
  {
@@ -629,6 +635,25 @@
   "note_en": "Each edition case must meet the inclusion standard; this series entry is not a source. Currently includes the 2026 edition (k113, marked to be verified). The 2024 (independent CNA + UDN reports of the birdwatching controversy) and 2025 editions are not yet separate cases, pending the user's decision.",
   "cases": [
    "k113"
+  ]
+ },
+ {
+  "id": "green-island-festival",
+  "type": "fixed",
+  "parent": "festival",
+  "zh": "綠島人權藝術季",
+  "en": "Green Island Human Rights Art Festival",
+  "org_zh": "文化部國家人權博物館主辦",
+  "org_en": "Organised by the National Human Rights Museum (Ministry of Culture)",
+  "area_zh": "台東縣綠島鄉（白色恐怖綠島紀念園區）",
+  "area_en": "Ludao (Green Island), Taitung (the White Terror Green Island Memorial Park)",
+  "desc_zh": "收錄「綠島人權藝術季」（Green Island Biennial）的屆次案例。國家人權博物館自 2019 年起在白色恐怖綠島紀念園區——戒嚴時期關押政治犯之地——辦理藝術季，邀藝術家深入歷史現場、以多元媒材現地創作，把白色恐怖的傷痕轉化為抵禦遺忘的力量。各屆案例各自獨立收錄、共同掛在此系列下。",
+  "desc_en": "Cases for the editions of the 'Green Island Human Rights Art Festival' (Green Island Biennial). Since 2019 the National Human Rights Museum has held it at the White Terror Green Island Memorial Park - a place where political prisoners were held under martial law - inviting artists to create on-site and turn White Terror wounds into a force against forgetting. Each edition is a case in its own right under this series.",
+  "note_zh": "每屆案例須各自符合收錄標準、各自具備至少兩個讀過的獨立來源；母條目本身不作為來源。目前收錄 2020 北藝大特展「記憶‧邊緣」(k64)、2025 第五屆「一四九海浬的時間」(k132)。2023「傾聽裂隙的迴聲」等屆待補。",
+  "note_en": "Each edition case must meet the inclusion standard and have at least two independently read sources; this series entry itself is not a source. Currently includes the 2020 TNUA special exhibition 'Memory on the Margins' (k64) and the 2025 5th edition '149 Nautical Miles of Time' (k132).",
+  "cases": [
+   "k64",
+   "k132"
   ]
  }
 ]

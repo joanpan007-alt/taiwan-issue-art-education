@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-10
-- Contents: 128 cases, 90 terms, 12 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-11
+- Contents: 134 cases, 92 terms, 12 teaching methods
 
 ---
 
-# Cases (128)
+# Cases (134)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -4445,7 +4445,167 @@ Verified: a Taiwan Hot News report and the Nantou County tourism site (citing th
 
 ---
 
-# Glossary (90)
+## K130 Ming-bai-ge: Walking and Singing White Terror Memories
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k130.html
+- Status: Verified
+- Place and year: Taipei (preview at C-LAB, the former Air Force Command HQ); national tour (Meinong, Jinguashi, Tongluo, Fengyuan, etc.), Since 2019
+- Team / organiser: Against Again Troupe (Zaiju); director Huang Si-nong; commissioned in 2019 by the Transitional Justice Commission
+
+### Summary
+A sound-theatre (sung-storytelling) work by the Against Again Troupe on the White Terror. Commissioned in 2019 by the Transitional Justice Commission, the team spent about eight months combing political-victim files at the National Archives and turned the records and last letters into songs. In 2021-2022 they crowdfunded a national tour into the very towns where White Terror cases happened - Meinong, Jinguashi, Tongluo, Fengyuan - performing with two musicians and two actors in community centres, temple squares and old houses, free of charge, with locals sharing memories afterwards.
+
+### What the sources say
+Director Huang Si-nong says the victims' last letters are deeply 'human' - not revolutionary ideals but final words to loved ones; no one had performed these for the townsfolk, so they would.
+
+### Takeaways for teaching
+The most borrowable move is 'turn archives into songs and bring the theatre to where it happened': the team first read political-victim files, then toured the sung work into the towns where the White Terror occurred and performed for locals. For courses on transitional justice and local history, it shows how to give heavy archives a singable, discussable form and to return the performance to the community where the case took place. Note: this is a troupe-led creation; locals are mostly audiences and memory-sharers, not case-by-case co-creators.
+
+### Techniques
+- Spend about eight months combing political-victim files and last letters at the National Archives, then turn the records into songs.
+- Use nianko (sung storytelling), kua-a and talking blues to turn White Terror history into songs people can sing along to.
+- Take the theatre to the towns where White Terror cases happened, performing on-site in community centres, temple squares, old houses and disused halls.
+
+### Sources (original titles and links)
+- 悼亡與續命──當藝術走向地方，打開白色恐怖的歷史對話現場（報導者，2022）: https://www.twreporter.org/a/228-2022-white-terror-conversation-through-art
+- 第 18 屆台新藝術獎年度大獎《明白歌》（PAR 表演藝術評論台／國家表演藝術中心）: https://par.npac-ntch.org/article/tag/26712
+- 台新藝術獎年度大獎《明白歌》6 月重啟台灣巡演、群眾募資（Newtalk，2021-05-04）: https://newtalk.tw/news/view/2021-05-04/570072
+- 搜出白色恐怖資料寫歌 劇團唱臺灣烏暗時代（公視新聞網）: https://news.pts.org.tw/article/506878
+
+---
+
+## K131 Gongsheng (Symbiosis) 228 Music Festival
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k131.html
+- Status: Verified
+- Place and year: Liberty Square / Ketagalan Boulevard, Taipei, Since 2013
+- Team / organiser: Taiwan Gongsheng Youth Association (youth-initiated after the lifting of martial law; past conveners/chairs incl. Tsai Yu-an, Lan Shih-po)
+
+### Summary
+Held every 28 February at Liberty Square / Ketagalan Boulevard in Taipei since 2013, run by the Taiwan Gongsheng Youth Association, it is the largest civil-society commemoration of the 228 Incident. Started by young people born after martial law, it uses music to invite the public, exhibitions to tell the history, a human-rights market to discuss freedom and justice, and a 'human library' where victims' families and scholars share family stories. Added features over the years include a 'Resisting Bodies' replica-object exhibition of the state violence seven regions suffered, and a family picture-book craft area.
+
+### What the sources say
+The youth organizers stress that 228 Memorial Day comes from a painful past, not a 'happy holiday', and that they do not run the festival 'just for the sake of it'.
+
+### Takeaways for teaching
+The most borrowable move is 'reopen a taboo history through forms young people know - a music festival, a market, a human library': Gongsheng turns 228 from parades and grief into a participatory scene young people will enter, letting victims' families and youth speak face to face. For history and transitional-justice teaching, it shows how to make a past that feels 'nothing to do with me' into 'this generation's business'.
+
+### Techniques
+- Use a music festival to draw young people into 228 commemoration, lowering the threshold for discussing a taboo history.
+- Use a 'human library' inviting victims' families and scholars to tell their family stories in person.
+- Use an exhibition of replica objects to show the state violence each region suffered in the 228 Incident, making objects an entry point into history.
+- Set up a human-rights market and a family picture-book craft area, so all ages can take part hands-on.
+
+### Sources (original titles and links)
+- 第 10 屆共生音樂節「時至今日」二二八 75 週年（鏡週刊，2022-02-28）: https://www.mirrormedia.mg/story/20220228edi026
+- 2026 共生音樂節「遺緒與它的產地」28 日自由廣場登場（Newtalk，2026-02-26）: https://newtalk.tw/news/view/2026-02-26/1021620
+- 共生十年：台灣最大民間二二八紀念活動（The News Lens 關鍵評論網）: https://www.thenewslens.com/article/168137
+- 共生音樂節專題（公視 PNN）: https://pnn.pts.org.tw/project/inpage/987/48/119
+
+---
+
+## K132 2025 Green Island Human Rights Art Festival: '149 Nautical Miles of Time - Against Forgetting'
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k132.html
+- Status: Verified
+- Place and year: White Terror Green Island Memorial Park, Ludao (Green Island), Taitung, 2025 (17 May - 21 Sep)
+- Team / organiser: Organised by the National Human Rights Museum (Ministry of Culture); 23 artist groups, incl. White Terror survivor Chen Wu-chen, victim's descendant Huang Hsu-hung and artist Wang Te-yu
+
+### Summary
+The Green Island Human Rights Art Festival has run since 2019 at the White Terror Green Island Memorial Park - where political prisoners were held under martial law. The 2025 5th edition, '149 Nautical Miles of Time - Against Forgetting', recalls the 1951 voyage of the first political prisoners from Keelung across 149 nautical miles to Green Island. 23 artist groups created on-site: survivor Chen Wu-chen's 'Virtual Great Evil' and 'Verdict' series, descendant Huang Hsu-hung's sculpture 'Instant, Eternity', and Wang Te-yu's large inflatable 'N22.40'. It also held curator tours, workshops, campus talks and a touring book fair with independent bookshops. (The platform also holds the 2020 TNUA special exhibition K64; both belong to this festival series.)
+
+### What the sources say
+Curated around 'against forgetting', inviting artists into the White Terror's historical site so the island's trauma becomes a force against forgetting, with survivors and their descendants among the artists.
+
+### Takeaways for teaching
+The most borrowable move is 'create on the historical site, with survivors and their descendants as artists': the festival not only shows contemporary work but makes a White Terror survivor (Chen Wu-chen) and a descendant (Huang Hsu-hung) the creating subjects, extended by tours, workshops and campus talks. For human-rights and transitional-justice education, it shows how the historical site itself becomes teaching material. Note: it is a museum-run, curator-commissioned festival; resident participation varies by edition.
+
+### Techniques
+- Create on-site at a White Terror site of injustice (the Green Island memorial park), making the historical site part of the work.
+- Invite White Terror survivors and their descendants to be artists, responding to personal and family memory through their work.
+- Extend human-rights education through curator-led tours, creative workshops, campus talks and a touring book fair with independent bookshops.
+
+### Sources (original titles and links)
+- 2025 綠島人權藝術季「一四九海浬的時間：對抗遺忘」（The News Lens）: https://www.thenewslens.com/article/260781
+- 2025 綠島人權藝術季開展（天下微笑台灣）: https://smiletaiwan.cw.com.tw/article/8200
+- 2023 綠島人權藝術季「傾聽裂隙的迴聲」（The News Lens，張懿文）: https://www.thenewslens.com/article/190138
+
+---
+
+## K133 White Noise
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k133.html
+- Status: Pending verification
+- Place and year: Yahr-Song Fang, NTU Arts Center, Taipei, 2019 (August)
+- Team / organiser: Taotie Theatre (founded 2017); director Lin Chi-shan; devised by the actors
+
+### Summary
+A 2019 devised work by Taotie Theatre on the White Terror, staged at NTU's Yahr-Song Fang. Director Lin Chi-shan (who founded the troupe in 2017, aged 22) works in audio tech; she took the term 'white noise' - all frequency bands at equal energy - as a metaphor for how dissidents' voices, suppressed by state power, slowly became a white noise no one could hear, dissolving into daily life and history. Dropping a heroic script, the actors devised collectively to recover those dissolved voices.
+
+### What the sources say
+Director Lin Chi-shan says 'white noise' is first an audio term; in the White Terror era, dissidents' voices, suppressed by state power, slowly became a white noise no one could hear.
+
+### Takeaways for teaching
+The borrowable move is 'use one sound concept (white noise) as a metaphor for how dissent is silenced', turning abstract repression into something audible and felt. Note: this is a troupe's devised work, not community participation, and the case currently rests on a single reader-submitted piece (to be verified).
+
+### Techniques
+- Use the audio term 'white noise' as a metaphor for how dissidents' voices were silenced under state suppression.
+- Drop a heroic script and let actors devise collectively, recovering the dissonant voices history dissolved.
+- Use the body (e.g. the binding before an execution) to convey the anger suppressed beneath the silence.
+
+### Sources (original titles and links)
+- 當觀眾也『經歷』白色恐怖──劇場如何開啟社會對話？【不願提起的白色年代】之二（報導者，讀者投稿）：饕餮劇集《白噪音》2019/8 台大雅頌坊、導演林頎姍 2017 成立劇團、演員集體創作、白噪音音響術語隱喻: https://www.twreporter.org/a/white-terror-transitional-justice-theater
+
+---
+
+## K134 'Sites of Injustice' art exhibition (National Human Rights Museum)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k134.html
+- Status: Pending verification
+- Place and year: National Human Rights Museum (Jing-Mei White Terror Memorial Park, New Taipei; sites of injustice are nationwide), 2017-2018
+- Team / organiser: National Human Rights Museum (Ministry of Culture; then-director Chen Chun-hung); artists and the public invited to create on the 'sites of injustice' theme (e.g. Shih Yi-jung's 'Chocolate of Injustice', Wang He-luo's board game 'New Life')
+
+### Summary
+After the 2017 Act on Promoting Transitional Justice, the National Human Rights Museum listed 45 White Terror 'sites of injustice' and invited artists and the public to create and exhibit on the theme, re-presenting the historical sites of systematic state harm. Works included Shih Yi-jung's 'Chocolate of Injustice' (100%-cocoa pieces shaped and placed on a map so viewers locate the sites as they eat, tasting the bitterness) and Wang He-luo's board game 'New Life' (entering the wounds through play and role-play).
+
+### What the sources say
+Director Chen Chun-hung said making this past a piece of public memory for Taiwan's future is vital work.
+
+### Takeaways for teaching
+The borrowable move is 'approach a heavy history through edible, playable, interactive forms' - a chocolate map and a board game let visitors learn the sites of injustice with the body and through play. Note: currently one source; the exhibition's exact title, venue and dates are to be confirmed.
+
+### Techniques
+- Take the nationwide 'sites of injustice' as the theme, inviting artists and the public to create and re-present the historical sites.
+- Use an edible chocolate map so visitors locate the sites of injustice as they eat, tasting the bitterness.
+- Use a board game and role-play so the public enters the White Terror's wounds interactively.
+
+### Sources (original titles and links)
+- 『不義遺址』史蹟點 人權博物館認列45處（公視新聞網）：2017 促轉條例後認列台北東本願寺、苗栗民主英烈公園、高雄鳳山招待所等 45 處不義遺址、邀民眾以藝術形式再現、施懿容《不義巧克力》巧克力地圖、王河洛《新生》桌遊、館長陳俊宏: https://news.pts.org.tw/article/463335
+
+---
+
+## K135 The White Storyteller (Tongdang Theatre)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k135.html
+- Status: Pending verification
+- Place and year: Taipei (touring), 2017
+- Team / organiser: Tongdang Theatre (director Chiu An-chen); 2017, written by Chan Chieh, directed by Tai Chun-fang, performed by Chiu An-chen
+
+### Summary
+A 2017 work by Tongdang Theatre, written by Chan Chieh and directed by Tai Chun-fang, performed by Chiu An-chen, combining glove puppetry and joss-paper craft to treat the distortion and rupture of human bonds under the White Terror; nominated for a Taishin Arts Award. Framed as a wake, a man newly bereaved of his father slips into a magical weave of dream and reality as memories surface through cut-paper light and classic puppet plays. Rather than denouncing the regime directly, it asks after the distortion of feeling and the possibility of (self-)reconciliation.
+
+### What the sources say
+Transitional Justice Commission member Peng Jen-yu wrote that the work avoids directly denouncing the authoritarian system and instead treats the distortion of human bonds under the White Terror, which more sharply reveals the core of its terror.
+
+### Takeaways for teaching
+The borrowable move is 'portray the White Terror through the distortion of family and feeling rather than direct denunciation' - entering through puppetry and a father-son bond brings the trauma closer. Note: this is a troupe's own work, not community participation.
+
+### Techniques
+- Combine glove puppetry and joss-paper craft to portray family and feeling under the White Terror.
+- Use a magical frame weaving a wake, dream and reality so fragments of historical memory surface one by one.
+- Avoid directly denouncing the regime, foregrounding the core of the terror through the distortion of human bonds.
+
+### Sources (original titles and links)
+- 《白色說書人》：避開對威權體制的直接控訴、處理白色恐怖下情感關係的扭曲（The News Lens 關鍵評論網，彭仁郁）：守靈夜、紙紮、布袋戲、一人多角獨白: https://www.thenewslens.com/article/125913
+- 同黨劇團《灰男孩》報導（PAR 表演藝術評論台／國家表演藝術中心）：述 2017《白色說書人》結合布袋戲並獲台新藝術獎提名、編劇詹傑、導演戴君芳: https://par.npac-ntch.org/tw/article/tag/11912
+
+---
+
+# Glossary (92)
 
 ## Term: Issue-based art (議題本位藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html
@@ -5122,19 +5282,50 @@ For this platform, NCAF matters as the sampling frame of Lu Pei-yi's study 'Turn
 
 ---
 
-## Term: White Terror / transitional justice (白色恐怖／轉型正義)
+## Term: Transitional justice (轉型正義)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/transitional-justice.html
-- Related cases: K79, K64
+- Related cases: K126, K79, K64
 
-The authoritarian period runs from 15 Aug 1945 to 6 Nov 1992; transitional justice is the post-democratization work of redressing the state’s past large-scale human-rights violations. White Terror is the common name for the political persecution of that era.
+The authoritarian period runs from 15 Aug 1945 to 6 Nov 1992; transitional justice is the post-democratization work of redressing the state’s past large-scale human-rights violations. See the White Terror and 228 Incident entries for the persecution itself.
 
 Per the Executive Yuan Transitional Justice Board’s Q&A (citing Article 3(1) of the Act on Promoting Transitional Justice), the authoritarian period runs from 15 Aug 1945 to 6 Nov 1992 — the day before martial law was lifted in Kinmen, Matsu and the Dongsha and Nansha areas. Transitional justice, per the Executive Yuan’s human-rights site (citing the UN), is a state’s acknowledgement and redress, as it ends authoritarian rule and moves toward democracy and peace, of past large-scale human-rights injustices; recent UN reports set out five pillars: truth, justice, reparation, guarantees of non-recurrence, and memorialization.
 
 Under the Act the government divides the work among agencies: opening political archives (National Development Council), dealing with authoritarian symbols (Ministry of the Interior), preserving sites of injustice (Ministry of Culture), redressing judicial and administrative wrongs (Ministry of Justice), healing the trauma of victims and their families (Ministry of Health and Welfare), transitional-justice education (Ministry of Education), and investigating and handling ill-gotten party assets (Ill-gotten Party Assets Settlement Committee). A site of injustice, per Article 5(2), is a place where the rulers committed large-scale human-rights violations during the authoritarian period.
 
-White Terror is the common name for the political persecution of that authoritarian era — the arrest, trial, imprisonment and execution of political prisoners and dissidents; it is the platform’s shorthand, not a legal term. Green Island is one of the best-known sites of injustice, home to the White Terror Green Island Memorial Park (run by the National Human Rights Museum under the Ministry of Culture). Among the platform’s cases, Memory on the Margins — the TNUA special exhibition at the 2020 Green Island Human Rights Art Festival (K64) is a collaboration between TNUA and the National Human Rights Museum, in which students first learn the White Terror and transitional-justice context through a memory-politics-and-artistic-intervention course, then create on-site at the Green Island memorial park.
+For the White Terror itself, see its own entry; in brief it was the political persecution of that authoritarian era — the arrest, trial, imprisonment and execution of political prisoners and dissidents; it is the platform’s shorthand, not a legal term. Green Island is one of the best-known sites of injustice, home to the White Terror Green Island Memorial Park (run by the National Human Rights Museum under the Ministry of Culture). Among the platform’s cases, Memory on the Margins — the TNUA special exhibition at the 2020 Green Island Human Rights Art Festival (K64) is a collaboration between TNUA and the National Human Rights Museum, in which students first learn the White Terror and transitional-justice context through a memory-politics-and-artistic-intervention course, then create on-site at the Green Island memorial park.
 
 A caveat: the dates of the authoritarian period and the agency responsibilities here are drawn from two Executive Yuan official pages; the full article-by-article text of the Act on Promoting Transitional Justice was not separately read this time, so please refer to the current text in the national Laws & Regulations Database.
+
+---
+
+## Term: White Terror (白色恐怖)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/white-terror.html
+- Related cases: K64
+
+White Terror is the common name for the political persecution of the authoritarian period (15 Aug 1945 - 6 Nov 1992) - the arrest, military trial, imprisonment and execution of political prisoners and dissidents accused of sedition or spying; it is the platform's shorthand, not a legal term.
+
+White Terror refers to the large-scale arrest, military trial, imprisonment and execution of political prisoners and dissidents, accused of sedition or of being communist spies, by the state during the authoritarian period; it spans the same period (15 Aug 1945 - 6 Nov 1992) as the authoritarian period in the 'transitional justice' entry. It is the platform's shorthand, not a formal legal term.
+
+The National Human Rights Museum (under the Ministry of Culture, est. 2018) runs the Jing-Mei White Terror Memorial Park (Xindian, New Taipei - once the most concentrated site of interrogation, trial, detention and execution) and the Green Island White Terror Memorial Park; both are 'sites of injustice' under the Act on Promoting Transitional Justice. The museum also invites artists, schools and communities to create, exhibit and lead walking tours around sites of injustice and victims' belongings, turning this difficult history into contemporary human-rights education.
+
+Among the platform's cases, Memory on the Margins - the TNUA special exhibition at the 2020 Green Island Human Rights Art Festival (K64) - is a collaboration between TNUA and the National Human Rights Museum, in which students first learn the White Terror context through a memory-politics-and-artistic-intervention course, then create on-site at the Green Island memorial park. White Terror and the 228 Incident are both core objects of Taiwan's transitional-justice work; for the institutions and the division of labour among agencies, see the 'transitional justice' entry.
+
+A caveat: this entry is the platform's summary of the general account given by the National Human Rights Museum and Executive Yuan official pages; for the legal basis of individual sentences, victim numbers and historical detail, please refer to court judgments, political archives and specialist research.
+
+---
+
+## Term: The 228 Incident (二二八事件)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/228-incident.html
+
+A 1947 clash between the public and the authorities, and the ensuing crackdown, set off by a cigarette-seizure dispute and spreading rapidly across Taiwan; a major historical trauma of post-war Taiwan and a key starting point for the later White Terror and transitional justice.
+
+Per the Memorial Foundation of 228, on 27 February 1947 Monopoly Bureau agents seizing contraband cigarettes in Taipei injured a vendor and bystanders; the next day, 28 February, protesters taking to the streets were fired on, and the clashes spread rapidly across Taiwan, with confrontations between the public and the authorities in many places. The Nationalist government then sent troops from mainland China to suppress the unrest and carried out a 'village sweep', leaving large numbers of ordinary people, local gentry and intellectual elites killed, arrested or disappeared. Casualty figures vary widely, and official and civil investigations have yet to reach a settled conclusion.
+
+The 228 Incident is seen as one of post-war Taiwan's gravest historical traumas and was long a political taboo; redress efforts grew among civil society around the lifting of martial law in 1987. In 1995 the government enacted the Act on the Handling and Compensation of the 228 Incident (renamed in 2007), and the Executive Yuan established the Memorial Foundation of 228 to handle compensation and truth investigation; 28 February was designated a national Peace Memorial Day, and successive presidents have apologized to victims and families on behalf of the state. Related political archives are held and progressively declassified and digitized by the National Archives Administration (NDC), Academia Historica and others.
+
+The 228 Incident and the White Terror that followed are both core objects of Taiwan's transitional-justice work. The platform lists it alongside 'White Terror' and 'transitional justice' as issue-and-social-context terms, mapped to the platform issue category 'Identity & historical memory'; art, exhibitions and theatre on this subject are things the platform keeps seeking out and collecting.
+
+A caveat: this entry is the platform's summary of the general account given by the Memorial Foundation of 228 and other official sources; casualty figures, the sequence of events in different places and the attribution of responsibility are still debated by scholars, so for detailed facts and figures please refer to the foundation, the National Archives Administration, Academia Historica and specialist research.
 
 ---
 

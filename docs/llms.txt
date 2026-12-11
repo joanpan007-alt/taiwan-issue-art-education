@@ -6,11 +6,11 @@
 - 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
 - 語言：繁體中文為主；英文版另見 llms-full-en.txt。
 - 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
-- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-10
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-11
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：128 筆案例、90 條名詞、12 種教學方法，約 631 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：134 筆案例、92 條名詞、12 種教學方法，約 655 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -150,6 +150,12 @@
 - [太平頭汴坑「太平藍」染織與社區（含 2025 頭汴坑染織工藝生活節）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k127.html)：台中・九二一地震後起（品牌創立年份有 2012、2013 兩說）；2024 染物祭、2025 與 2026 染織工藝生活節
 - [彰化南郭宿舍群巷弄藝術介入（2019 巷弄藝術計畫；2021《南郭現場》）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k128.html)：彰化・2019；2021（作品展至 2022-02-20）
 - [囊底路生活戲劇節（南投中興新村）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k129.html)：南投・2022 起（第三屆 2024-10-25 至 10-26）
+- [明白歌—走唱白色記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k130.html)：台北・2019 起（2019 促轉會委託、空總試演；2021、2022 群眾募資巡演）
+- [二二八共生音樂節](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k131.html)：台北・2013 起（每年二二八）
+- [2025 綠島人權藝術季「一四九海浬的時間：對抗遺忘」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k132.html)：台東・2025（5/17–9/21）
+- [白噪音](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k133.html)：台北・2019（8 月）
+- [國家人權博物館「不義遺址」藝術創作展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k134.html)：新北・2017–2018
+- [白色說書人（同黨劇團）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k135.html)：台北・2017
 
 ## 名詞解釋
 
@@ -207,7 +213,9 @@
 - [廣編稿](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/advertorial.html)：由廣告主出資或提供內容、刊登在媒體上的文章，應與一般新聞區分。
 - [大學社會責任（USR）與社會實踐計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/usr.html)：政府鼓勵大學把師生帶進社區、解決地方問題的計畫；USR 為教育部（高教深耕的一環），另有國科會系統的『人文創新與社會實…
 - [國家文化藝術基金會（國藝會）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/ncaf.html)：定義：1996 年成立的財團法人，依《文化藝術獎助及促進條例》設置，以營造展演環境、獎勵文化藝術事業、提升藝文水準為宗…
-- [白色恐怖／轉型正義](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/transitional-justice.html)：「威權統治時期」指 1945/8/15 至 1992/11/6；轉型正義是民主化後，對過去國家大規模侵害人權所做的平復…
+- [轉型正義](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/transitional-justice.html)：轉型正義是民主化後，國家對過去威權統治時期（1945/8/15–1992/11/6）大規模侵害人權的不正義所做的承認與…
+- [白色恐怖](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/white-terror.html)：『白色恐怖』是威權統治時期（1945/8/15–1992/11/6）國家對被指為叛亂、匪諜的政治犯與異議者進行逮捕、軍…
+- [二二八事件](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/228-incident.html)：1947 年因查緝私菸衝突引爆、迅速蔓延全臺的官民衝突與鎮壓事件；是戰後臺灣重大歷史創傷，也是日後白色恐怖與轉型正義的…
 - [戰地政務](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/battlefield-admin.html)：冷戰時期在金門、馬祖實施的軍事管制體制，由軍方統管行政，1992 年解除。
 - [閩東語（馬祖話）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/eastern-min.html)：通行於馬祖的在地語言，屬閩東語，已列入十二年國教本土語文課程。
 - [限地製作（場域特定藝術）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/site-specific.html)：為某個特定地點量身創作、與該地點不可分離的藝術；移到別處意義就會改變。
