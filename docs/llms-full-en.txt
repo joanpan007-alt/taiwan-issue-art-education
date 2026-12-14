@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-11
-- Contents: 134 cases, 92 terms, 12 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-14
+- Contents: 144 cases, 93 terms, 13 teaching methods
 
 ---
 
-# Cases (134)
+# Cases (144)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -4605,7 +4605,378 @@ The borrowable move is 'portray the White Terror through the distortion of famil
 
 ---
 
-# Glossary (92)
+## K136 Yang Shun-fa: Taiwan Submerged (Taiwan Shui-mo) series
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k136.html
+- Status: Verified
+- Place and year: Taiwan's west coast (the works held by the Kaohsiung Museum of Fine Arts were taken at Baishuihu and the Aogu fish ponds in Dongshi, Chiayi, and the Chenglong farmland wetland in Kouhu, Yunlin; a citizen-news report gives Beimen in Tainan as the starting point), From 2015 (the works in the Kaohsiung museum's collection are dated 2016 and 2017)
+- Team / organiser: Yang Shun-fa (from Shanhua, Tainan; lives in Kaohsiung; a blue-collar worker at China Steel)
+
+### Summary
+“Taiwan Submerged” is a series by the photographer Yang Shun-fa on land subsidence and sea-level rise along Taiwan's west coast. He works at China Steel and makes his pictures in his time off, surveying the coastline over many years and photographing houses, utility poles and roads standing in seawater.
+
+According to a citizen-news report, it began when he passed along the Tainan coast and saw a courtyard house sitting in water; asking about it, he realised this was subsidence. He points to over-extraction of groundwater as the main cause, and likens subsidence to a chronic illness - a few centimetres a year, past saving by the time anyone notices. He deliberately works in a gentle, beautiful register, saying such a style helps viewers open up and notice the issue; read in Taiwanese, the series title sounds close to “is Taiwan beautiful?”, which is the question he wants to put to his audience.
+
+The Kaohsiung Museum of Fine Arts holds several works from the series, including Taiwan Submerged - Baishuihu, Dongshi, Chiayi (2016, 90×126cm), Taiwan Submerged - Aogu Fish Ponds, Dongshi, Chiayi (2016, 90×153cm) and Taiwan Submerged - Chenglong Farmland (Wetland), Kouhu, Yunlin (2017, 90×108cm), as well as Taiwan Submerged - Defending the Land (2017), which combines photography and installation. According to the artist's page for the National Taiwan Museum of Fine Arts' Taiwan Biennial, the series belongs to his larger “Island Project” and won a 2018 Kaohsiung Award.
+
+### What the sources say
+In the citizen-news report Yang explains that he works at an iron-smelting plant and photographs after hours, and that he was then carrying out the “Island Project”, a survey of Taiwan's coastline; he adds that the beautiful style helps viewers open up and notice the subsidence issue.
+
+### Takeaways for teaching
+The most borrowable thing is the strategy of “beauty as a sugar coating”: Yang deliberately avoids shocking disaster imagery and instead renders houses standing in the sea in the gentle tones of an ink-painting album leaf, so viewers are held by the picture first and find the issue after. For environmental-education courses it suits a discussion of the tension between aesthetics and issues - does photographing a disaster beautifully widen attention, or dilute its seriousness? Both sides are worth arguing out with students. A caution: this is the photographer's own work, and coastal residents are subjects, not co-creators.
+
+### Techniques
+- Survey the coastline over the long term, timing shoots by the tides and wading into the intertidal zone to frame the view.
+- Deliberately wrap a disaster scene in gentle, beautiful tones so viewers are drawn in first and realise the issue after.
+- Name the series as a Taiwanese-language pun so the title itself puts a question to the viewer.
+
+### Verification note
+Verified (upgraded from awaiting verification on 13 December 2026 at the user's instruction, after a review of source counts). Four sources: the Kaohsiung Museum of Fine Arts collection essay (official, by Chen Li-min) and the National Taiwan Museum of Fine Arts Taiwan Biennial artist page (official) corroborate the series, the holdings and the 2018 Kaohsiung Award, with PeoPo citizen news and TVBS reporting on the motivation and method - two independent sources are in fact already met. Caveats: the 2015 start year rests mainly on Wikipedia (tertiary, not counted), while the museum's works are dated 2016 and 2017; “first prize in photography” appears only in Wikipedia and is not counted.
+
+### Sources (original titles and links)
+- 074 這是陸地?還是一片湖泊呢? 楊順發《台灣水沒》系列（高雄市立美術館典藏導賞專文，陳立民撰，原刊《藝術認證》雙月刊 88 期，2019-10）：列高美館典藏四件作品的名稱、年份與尺寸: https://www.kmfa.gov.tw/ArtActivityInfo/ArtActivityInfoArticlesDetail.aspx?Cond=ca26daad-2a8d-4ba1-a84b-2f3dba850b69
+- 楊順發（國立臺灣美術館「台灣美術雙年展」藝術家頁）：代表作品列表、海島計畫、《台灣水沒》系列曾獲 2018 年高雄獎: https://taiwanbiennial.ntmofa.gov.tw/index.php?page=artist29
+- 西部嚴重地層下陷 楊順發用相機記錄（PeoPo 公民新聞，淡江大學電視台）：拍攝起點台南北門、超抽地下水為主因、依潮汐涉水拍攝、唯美風格的用意與台語雙關: https://www.peopo.org/news/506727
+- 楊順發拍海岸殘景 台灣水沒國土流失（TVBS《藝文潮》，經 LINE TODAY 刊登）：對台灣海岸線進行田野調查而發展出本系列、現地拍攝情形: https://today.line.me/tw/v2/article/mWW1XBp
+
+---
+
+## K137 Yang Shun-fa: Hongmaogang series (Home and Rootless; Colourful Hongmaogang)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k137.html
+- Status: Verified
+- Place and year: Hongmaogang, Kaohsiung (around the Kaohsiung port district and the Xiaogang industrial zone; the settlement no longer exists after relocation was completed in 2007), 2004-2008 (Home and Rootless: b&w 2004-2008, colour 2006-2008; Colourful Hongmaogang 2007); about 30 years of attention to Hongmaogang
+- Team / organiser: Yang Shun-fa (moved to Xiaogang, Kaohsiung after joining China Steel in 1985)
+
+### Summary
+Hongmaogang lay around the Kaohsiung port district and the Xiaogang industrial zone. According to the artist's own site, after the second harbour entrance opened in 1967 Hongmaogang was cut off from the Zhongzhou area of Qijin; as Xiaogang industrialised and the port expanded, Hongmaogang was zoned into industrial or port plans, building was banned and the village waited to be moved. The plan was delayed and disputed for years; relocation only began in May 2006 and was completed in 2007, and in December that year construction started on the Kaohsiung intercontinental container terminal.
+
+Yang joined China Steel in 1985 and moved to Xiaogang, and Hongmaogang became a central subject for him. Cloud Gate Theater's note says his work on the Hongmaogang relocation spans about 30 years and witnesses the fishing village's passage from existence to disappearance; the National Center of Photography and Images states that after Home and Rootless, made on Hongmaogang from 2004, his work gradually settled into a direction of social concern.
+
+According to the artist's site, the black-and-white Home and Rootless (2004-2008) was made after the government had finished budgeting for the relocation and villagers knew it was coming: besides staging scenes and events on site, he deliberately damaged the negatives in post-production to make dreamlike, ungraspable images of local people's state of mind as their home was about to vanish; the colour version (2006-2008) records the spaces and objects left behind from the moment relocation formally began.
+
+He told ARTouch that these works, made around 2005, both preserve the memory of a Hongmaogang that has disappeared from the map and set out to show residents' feelings and state of mind in the last stage of the move; he also collected large numbers of objects left behind by departing residents, including many old photographs, and framed those photographs as part of the sets he built for the shoots. Home and Rootless has been shown in Paris in a four-person exhibition of contemporary Taiwanese photography alongside work by Hung Cheng-jen, Yao Jui-chung and Chen Po-i (year not confirmed).
+
+### What the sources say
+Yang told ARTouch that besides preserving the memory of a Hongmaogang already gone from the map, the works were mainly meant to show the tangled feelings and strained state of mind of residents facing the last stage of relocation.
+
+### Takeaways for teaching
+The most borrowable thing is “staged photography plus objects from the site”: Yang does not only record the demolition but collects the old photographs and objects residents left behind, frames them and turns them into the set for his shots, letting what was left behind speak for itself; the black-and-white version goes further, deliberately damaging the negatives so the image's decay stands for the loss of memory. For courses on local memory and urban development it shows how to handle a place that no longer exists - what a maker can still do once the field itself is gone. A caution: this is the photographer's own work; residents are those photographed and those whose objects were gathered, and the sources do not say how much say they had over the content, so community art and socially engaged art are not tagged.
+
+### Techniques
+- Collect old photographs and objects left behind after residents moved out, framing them as part of the set for the shoot.
+- Stage scenes and events on the demolition site to portray residents' state of mind as their home is about to disappear.
+- Deliberately damage the negatives in post-production so the image's decay stands for the loss of memory.
+- Photograph the same settlement for decades, recording its whole passage from existence to disappearance.
+
+### Verification note
+Verified (upgraded from awaiting verification on 13 December 2026 at the user's instruction, after a review of source counts). Six sources: the NTMoFA Taiwan Biennial artist page (official), the National Center of Photography and Images (official), ARTouch and Cloud Gate Theater - four independent sources - corroborate that Hongmaogang's relocation is a long-term subject for Yang, that Home and Rootless (2006) and Colourful Hongmaogang (2007) are representative works, that his direction of social concern was set from 2004, and that he collected residents' left-behind objects as sets; two independent sources are in fact already met. The artist's site and the Tainan festival page are first-party or organiser accounts and are marked as such. Caveats: two ways of counting the series years are given side by side; the starting point of “about 30 years” is unstated; the Paris show's year is unconfirmed; the title has two spellings.
+
+### Sources (original titles and links)
+- 楊順發（國立臺灣美術館「台灣美術雙年展」藝術家頁）：代表作品《家園游移狀態》(2006)、《彩庄紅毛港》(2007): https://taiwanbiennial.ntmofa.gov.tw/index.php?page=artist29
+- 楊順發｜臺灣土狗 Taiwan To Go—向李俊賢致敬、海洋劇場（文化部國家攝影文化中心）：2004 年起以紅毛港為主題的《家園游移狀態》之後，逐漸確立其社會關懷意識的創作方向: https://ncpiexhibition.ntmofa.gov.tw/tw/Exhibition/SubtopicDetail/21080916585565158?expoId=21080916310650160
+- 台灣當代攝影四人展（典藏ARTouch）：楊順發自述保存紅毛港記憶與呈現居民遷村前的精神狀態、收集居民遺留物件與老照片裝框作為佈景；與洪政任、姚瑞中、陳伯義同展: https://artouch.com/art-views/content-5291.html
+- 楊順發《台灣土狗》（雲門劇場）：以「紅毛港遷村」為主題的創作時間長達 30 年、見證漁村從存在到消失；早期《再造王國》與中期高雄計劃脈絡: https://www.cloudgate.org.tw/cgt/theater-event/239
+- Hongmaogang-Home and Rootless 家園遊移狀態 黑白版／彩色版（藝術家官網，自述）：黑白版 2004–2008、彩色版 2006–2008、紅毛港禁建與 2006/5 遷村作業開始、2007 完成、同年 12 月洲際貨櫃中心動工: https://www.yangshunfa.com/hongmaogang-home-and-rootless-bw
+- 臺南國際攝影節 楊順發藝術家頁：《家園遊移狀態》《紅毛港紀念碑》記錄漁村的存在與消失，也記錄聚落居民的回憶: https://tiff.tnc.gov.tw/site/artist_view/22.html
+
+---
+
+## K138 Shen Chao-liang: Sites of Injustice - Ankang Reception House / Xindian Military Prison
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k138.html
+- Status: Verified
+- Place and year: Ankang Reception House and Xindian Military Prison (Xindian District, New Taipei); shown in 2021 at the art village of the National Taiwan University of Arts (Banqiao, New Taipei), 2020 (work completed); shown in 2021 at the Greater Taipei Contemporary Art Biennale
+- Team / organiser: Shen Chao-liang (b. 1968, photographer); commissioned in 2020 by the Transitional Justice Commission
+
+### Summary
+“Sites of Injustice” is the photographer Shen Chao-liang's photographic writing on the spaces where thinkers and political prisoners were held and interrogated under martial law and the White Terror. According to the Liberty Times, he completed the series Sites of Injustice: Xindian Military Prison / Ankang Reception House in 2020; another Liberty Times report states that this came out of a 2020 commission from the Transitional Justice Commission, under which he entered the two sites in person to photograph.
+
+As defined in Taiwan Panorama, a “site of injustice” is a historical site where the state, during martial law, harmed human rights through improper means and systemic machinery - including places where such policies were ordered and drafted, the premises of military, police and secret-service agencies, the scenes where political prisoners were arrested or political cases occurred, and the later places of interrogation, torture, trial, detention, execution, shooting and burial. The Ankang Reception House (1974-1987) was preceded by the Dalongdong holding room near Bao'an Temple in Taipei (before 1958) and the Sanzhangli guesthouse near Wuxing Street in today's Xinyi District (1958-1972).
+
+In 2021 the work was invited into the Greater Taipei Contemporary Art Biennale, themed “Polyphonic Myth”, and shown at the art village of the National Taiwan University of Arts. Shen chose to set the work into this space - a renovated abandoned house with a post-industrial feel - on site; reporting gives 35 works shown, looking back at the historical sites where the state harmed human rights through improper means and systemic machinery. He says he hopes the platform will spread the work inward or outward, so that people who do not normally follow White Terror or human-rights issues also have a chance to learn more.
+
+His photographs deliberately lower their visual intensity: according to VERSE, he does not want viewers of interrogation sites or event images to stop at visual spectacle, and so lets the pictures stay quiet, using emptiness in the space to stir the viewer's reflection. The results were later gathered into a photobook (its title appears in two spellings; see the edit note).
+
+### What the sources say
+Shen told the Liberty Times that he hoped the exhibition would spread the work inward or outward, so that people who do not normally follow White Terror or human-rights issues would also have a chance to learn more.
+
+### Takeaways for teaching
+The most borrowable thing is the method of subtraction: faced with places of torture and detention, Shen does not amplify visual spectacle but lowers the intensity, lets the space speak for itself and uses emptiness to hand interpretation back to the viewer. For human-rights and transitional-justice education it shows how to present sites of injustice without consuming the experience of those who suffered - a point worth placing beside approaches that rebuild torture scenes directly or use actors. A second borrowable move is the exhibition strategy: choosing a space converted from an abandoned house and setting the work into it, so images and space speak to each other rather than going into a white cube. A caution: this is an individual commission from the state, with no co-creation by residents or victims' families.
+
+### Techniques
+- Photograph the space itself inside a site of injustice, with no reconstruction and no actors - only scenes, objects, walls and light.
+- Deliberately lower the visual intensity and leave space empty, handing interpretation back to the viewer instead of making a spectacle.
+- Install the work into a venue converted from an abandoned house, so the images and the space speak to each other.
+
+### Verification note
+Verified (upgraded from awaiting verification on 13 December 2026 at the user's instruction, after a review of source counts). Five sources, of which four are independent reporting - the Liberty Times (Tu Ying-ju, 3 Nov 2021), the Liberty Times (Tung Po-ting), VERSE and Radio Taiwan International - corroborating that Sites of Injustice was completed by Shen in 2020 under a commission from the Transitional Justice Commission, that the two sites are the Ankang Reception House and Xindian Military Prison, and that it was shown in 2021 at the Greater Taipei Contemporary Art Biennale; two independent sources are in fact already met. The Taiwan Panorama piece is written and photographed by Shen himself (first party), used only for the definition and the site's history, and is not counted as independent corroboration. Caveats: the series title and the photobook title each appear in two spellings (see the edit note); the photobook's publication year is unconfirmed; the figure of 35 works appears only in the Liberty Times, which does not state what it counts.
+
+### Sources (original titles and links)
+- 大台北當代藝術雙年展 沈昭良不義遺址攝影與空間對話（自由時報，記者涿盈如，2021-11-03）：2020 年完成《不義遺址 新店軍人監獄／安康接待室》、2021 大台北當代藝術雙年展「複調神話」、台藝大藝術聚落、展出 35 件作品、沈昭良談擴散與讓非特定關注者了解: https://art.ltn.com.tw/article/paper/1482308
+- 霉味、鐵窗、監控鏡頭都還在！沈昭良潛入「台版禁閉空間」（自由時報，記者董柏廷）：2020 年受促轉會委託實地進入兩處不義遺址、攝影集《闇夜幽光：威權歷史遺址——安康接待室／新店軍人監獄》、不靠重建與演員: https://art.ltn.com.tw/article/breakingnews/5013371
+- 從築地魚市場到台灣綜藝團：攝影家沈昭良的台灣「漂流」（VERSE）：《不義遺址》（2020）拍攝戒嚴時期國家傷害人權的歷史現場、刻意讓照片沉靜、以空間留白勾起遐思: https://www.verse.com.tw/article/photography-chao-liang-shen
+- 沈昭良《威權歷史遺址》攝影集發行 探鑿人權遺址的空間書寫（中央廣播電臺 Rti）：攝影集《暗夜幽光 威權歷史遺址－安康接待室／新店軍人監獄》發行，以靜態攝影、編輯、出版設計與動態影像呈現關押刑訊空間: https://www.rti.org.tw/news/view/id/2236177
+- 不義遺址 安康接待室（台灣光華雜誌，文圖沈昭良，2020-11）：「不義遺址」定義、安康接待室 1974–1987 及其前身大龍峒留質室、三張犁招待所: https://www.taiwan-panorama.com/Articles/Details?Guid=A3775060-CBB7-4F87-8D0D-F1AC56CDA6D1&CatId=12
+
+---
+
+## K139 Chong Kok Yew: Tree Elegy (Shu Shang)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k139.html
+- Status: Verified
+- Place and year: Streets and parks in Taipei (Yucheng Park, the Ruiguang Road MRT works in Neihu and others; Meilun Park and the 'Lee Teng-hui tree' appear in a single source only); published on the Huoyingshe website and the artist's own social accounts, 2026 (the artist's own statement gives August-October 2026, a little over two months; the b.l!nk interview says shooting began in mid-July)
+- Team / organiser: Chong Kok Yew (b. 1988 in Kuala Lumpur, Malaysia; lives in Taipei; an image worker)
+
+### Summary
+“Tree Elegy” is a photographic series by the image worker Chong Kok Yew on the trees removed in Taipei during 2026. He photographs the stumps and pits left after felling against a plain white backdrop, in the manner of a portrait, as tombstones for those trees, deliberately undated. The sites include Yucheng Park and the MRT works along Ruiguang Road in Neihu.
+
+According to the artist's own statement, the shooting ran for a little over two months, and besides his own observation he cross-checked with people on social media who follow tree issues; members of the public sent him addresses and photographs of felled trees, and residents approached him on site, among them an elder who said he worked at the botanical garden. He set out several recurring patterns: felled trees often stood beside a transformer box or at a major crossroads or corner; after removal the pit was filled with concrete rather than replanted; the trees removed were not only on public land but also on private land, in housing complexes and on building sites; and at one site a tree already listed by the Taipei City Government as protected had its trunk cut back severely for urban-renewal works.
+
+The city gave brown root disease as its reason for removal and he doubts that in some cases, but he says he is not an arborist and cannot judge from photographs alone why each tree was taken away, so he chose to preserve what he saw by making art. He says the work has political origins but he does not want it reduced to political conflict, and so wrote accompanying text steering discussion towards urban ecology and governance. For now the work appears only on the Huoyingshe website and his own social accounts; there is no exhibition and no photobook.
+
+### What the sources say
+In his own social accounts the artist writes that the shooting ran a little over two months and that, besides his own observation, he cross-checked with friends on social media who follow tree issues, gradually drawing out patterns worth discussing; he stresses that he is not an arborist and cannot judge from photographs alone why each tree was removed, and is only preserving what he saw by making art, so that these trees do not quietly vanish along with their filled-in pits. He adds that sharing the photographs and the conversations with neighbours is not meant to create confrontation but is a record and a mourning.
+
+### Takeaways for teaching
+The most borrowable thing is a crowd-collaborated field: he does not survey alone but lets people who care about trees send him locations and photographs, then checks each site himself - in effect using social media to widen one person's view into a city-wide network. For courses on environmental and civic issues this shows how an individual maker can open up a field without institutional resources. A second point well worth discussing with students is the limit he sets himself: he says plainly that he is not an arborist and does not adjudicate why each tree was removed, only preserves what he saw on site. Issue-based work goes wrong most easily by stepping past what the maker can verify, and this sense of proportion is a positive model. A caution: the public supplied leads and locations, not co-creation, and the shooting and editing remain the artist's, so socially engaged art is not tagged; the case also rests on a single independent source, which should be stated when teaching from it.
+
+### Techniques
+- Photograph the stumps and pits of felled trees against a plain white backdrop, portrait-style, as tombstones, deliberately undated.
+- Let the public supply addresses and photographs of felled trees through social media, then check each site in person.
+- Publish the photographs together with conversations held on site with local elders, bringing residents' words into the work.
+- Set a limit: do not adjudicate why each tree was removed, only preserve what was seen, and write accompanying text steering discussion towards urban ecology and governance.
+
+### Verification note
+Verified (upgraded on 13 December 2026 at the user's instruction, on the platform's second ground for verified status - human confirmation - rather than on independent corroboration): there is still only one independent source, the b.l!nk interview; the artist's own Threads statement and Instagram post are first-party accounts (marked 1) and under this platform's rule are not counted as independent corroboration, being used only for the self-description and the account of method. Should a second independent source be obtained - other media reporting, a record of exhibition or publication, or public material such as the city's tree-removal notices or council questions that could corroborate the removals - it will be added and the basis changed to independent corroboration. Caveats: two accounts of the starting month are given side by side (the artist's August, the interview's mid-July); Meilun Park and the 'Lee Teng-hui tree' rest on a single source with the district unconfirmed; the severe cutting back of a protected tree appears so far only in the artist's own statement and has not been independently verified.
+
+### Sources (original titles and links)
+- 為臺北市的樹，留下一座墓碑——張國耀《樹殤》（b.l!nk 觀點聚焦，撰文徐韞涵、責任編輯郭振宇，2026-11-26 刊出、2026-12-13 更新）：Q&A 專訪，述 2026 年臺北市移除行道樹與公園樹、白背景肖像式拍攝樹頭與樹穴、白背景作為墓碑且不標日期、市府以褐根病為由而他存疑、內湖瑞光路與玉成公園、民眾…: https://blink.tw/perspectives/taipei-trees/
+- 《樹殤》創作自述（藝術家張國耀本人 Threads 帳號；內文由使用者提供，本平台未能直接讀取頁面）：2026.8–10、歷時兩個多月、與社群網友交叉比對、五個觀察面向（變電箱與路口轉角、樹穴被水泥填平而未重植、公私有地權責、受保護樹木因都更遭大幅截斷主幹、城市裡消失的樹）、自述不是樹木專家: https://www.threads.com/share/GKErDBi-j
+- 《樹殤》玉成公園 2026（藝術家張國耀本人 Instagram 貼文；內文由使用者提供，本平台未能直接讀取頁面）：玉成公園現場與街坊長輩的對話紀錄、長輩提及植物園工作背景、藝術家說明分享照片與對話是紀錄與悼念而非製造對立: https://www.instagram.com/p/Dclo-4GoBaM/
+
+---
+
+## K140 Chung Sheng-hsiung and Hsu Chen-tang: South Wind - The Story of Taixi Village
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k140.html
+- Status: Verified
+- Place and year: Taixi Village, Dacheng Township, Changhua County, on the north bank of the Zhuoshui River mouth, facing the Sixth Naphtha Cracker plant at Mailiao across the water; shown at the National Museum of Natural Science, Taipei Public Library Main Branch and Yunlin County Government, among others, Photobook published 2013; touring exhibitions 2014-2016
+- Team / organiser: Chung Sheng-hsiung (b. 1979, then a reporter at PTS's News & Information Network, PNN) and Hsu Chen-tang (a resident of Taixi Village, Dacheng Township, Changhua County, and a photographer)
+
+### Summary
+South Wind is a documentary photography project made jointly by the photographer Chung Sheng-hsiung and Hsu Chen-tang, a resident of Taixi Village. Taixi sits in Dacheng Township, Changhua County, on the north bank of the Zhuoshui River mouth; since 1998 it has faced the chimneys of the Sixth Naphtha Cracker petrochemical complex across the water. When the south wind rises each summer the village fills with a smell, and so many residents have died of cancer that it has been called a 'cancer village'. The two men recorded the place in images and text.
+
+Chung had been covering the Kuokuang petrochemical case and photographing a feature on sea farming in the Dacheng wetlands when someone told him that if he wanted real opinions he should head for the coast, where there was a cancer village. Hsu was born and raised in Taixi and photographed his own village from inside it. Beyond air pollution and health risk, the work records skipped-generation households, the steady concreting of riverbanks and field paths, and labour at the river mouth; the exhibition was divided into sections including 'The Wind Over My Hometown', 'People and Land', 'Labour at the Water's Edge', 'Portraits in the South Wind', 'Taixi People' and 'The Zhuoshui River Mouth Wetlands'.
+
+In July 2013 the two published the photobook South Wind, and at the end of that year PNN's South Wind photo feature won an Excellent Journalism Award. The work then travelled to the National Museum of Natural Science (26 December 2014 to 14 June 2015, showing documentary photographs spanning nearly thirty years), Yunlin County Government, and the Taipei Public Library Main Branch (15 November 2015 to 11 January 2016, organised by the Taipei City Department of Environmental Protection); thirty villagers travelled up to Taipei for the opening there.
+
+### What the sources say
+Chung has said he had long wanted to start a project photographing every face harmed by air pollution and bring it to Taipei to exhibit, especially near Formosa Plastics' headquarters; he describes industrial pollution as something with depth and volume. Hsu has said that the documentary point of view is about finding problems within society, and that as a Taixi villager what his lens catches is his own cry. The museum's exhibition site describes the work as a form of knowing action by artists intervening in reality.
+
+### Takeaways for teaching
+Good for discussing how long duration itself becomes a method, and the difference between standing inside and outside a village. A caution for teaching: the villagers are mainly recorded rather than co-creating, so this is not a straightforward example of participatory art.
+
+### Techniques
+- Two photographers work the same village over the long term, accumulating images spanning nearly thirty years, then edit them into a photobook and an exhibition.
+- An insider and an outsider photograph the same village, and the two viewpoints are placed side by side.
+- Pair portraits of villagers' faces with reportage text, turning abstract pollution risk into particular people and their stories.
+- Build the exhibition space out of the village's own elements - irrigation channels, brick walls, pitched roofs, the sea wall - so visitors read it as a sequence of stories.
+- Deliberately show the work in cities away from the affected place, so that the place paying the cost becomes visible.
+
+### Verification note
+Verified: the National Museum of Natural Science's official exhibition page and dedicated exhibition site, the Environmental Information Center, China Times, PeoPo citizen journalism and Cyberisland corroborate the makers, dates, exhibition sections and issue, and agree. Open points: 101 and 102 works recorded side by side; the photobook was published by Acropolis (per Cyberisland and PeoPo); the Excellent Journalism Award appears in only one source.
+
+### Sources (original titles and links)
+- 南風攝影展：台西村的故事（國立自然科學博物館展覽資訊）: https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000060/
+- 南風攝影展 特展網站・故事緣起與策展團隊（國立自然科學博物館）: http://southwind.nmns.edu.tw/Exhibits/103/southwind/aboutus.html
+- 台西村已不能呼吸！《南風》攝影展揭六輕毒害（環境資訊中心）: https://e-info.org.tw/node/111506
+- 我見我思－當南風吹過台西村（中國時報，2013-07-16）: https://www.chinatimes.com/realtimenews/20130716000500-260502
+- 紀錄工業發展下的犧牲 《南風》與台西村的故事（PeoPo 公民新聞）: https://www.peopo.org/news/297127
+- 鐘聖雄〈南風裡的肖像〉（數位島嶼）: https://cyberisland.teldap.tw/graphyer/album/tAjz
+
+---
+
+## K141 Ho Ching-tai: Shadowed Life
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k141.html
+- Status: Verified
+- Place and year: Streets of Taipei and places where homeless people gathered; shown in 1990 at the Xiamen Photo Gallery (one source writes the name with a different first character), and later at the National Taiwan Museum of Fine Arts, the National Center of Photography and Images in Taipei, and Chuanmen Art Space in Kaohsiung, 1990
+- Team / organiser: Ho Ching-tai (b. 1956 in Busan, South Korea; graduate in philosophy from National Chengchi University; former staff photographer at CommonWealth, China Times Weekly, Min Sheng Daily and the Independence Evening Post group)
+
+### Summary
+Shadowed Life is Ho Ching-tai's first series on a social issue, photographing homeless people and urban poverty in Taipei in the late 1980s. He began as a financial news photographer; the job took him to murder scenes, disaster sites and other corners he would not otherwise have touched, and with the prompting of Ren Jian magazine's reportage and of portrait photography from abroad, he started building a body of work about people at the social margins in his off-duty hours.
+
+The method was to build the relationship first and press the shutter later. Ho would take his chance to offer a cigarette, buy a drink and start a conversation, gradually building contacts among homeless people, and only then made these portraits. In the photobook every picture is titled with the sitter's own name - they have names, rather than being folded into a single category. He chose black and white over colour, holding that the subject did not suit colour.
+
+In 1990 the work was shown at the Xiamen Photo Gallery and published as a photobook of the same name; it became the first of what came to be called his trilogy, with The File of White Terror and Industrial Injury. In Taiwanese Photographers: Ho Ching-tai, published by the National Taiwan Museum of Fine Arts in 2021, the trilogy is described as work built on portraits of great tension that project a deep social consciousness.
+
+### What the sources say
+In interview Ho has said that at the time nobody seemed to see the bottom of society, or perhaps was avoiding it deliberately, but since he had seen it he felt it should be set down faithfully. He has also said he is more interested in people than in scenery, because people carry more story.
+
+### Takeaways for teaching
+Good for discussing building the relationship before pressing the shutter, and how naming changes looking. A caution for teaching: the sitters are recorded rather than co-creating, and photographing people in hardship means settling questions of consent and dignity first.
+
+### Techniques
+- Enter the same people's world again and again over a long period - offering a cigarette, buying a drink, talking - building contacts and trust before any photographing begins.
+- Title every picture with the sitter's own name, so each person has a name rather than being folded into a category.
+- Choose black and white over colour on purpose, so the subject is not prettified.
+
+### Verification note
+Verified: the Taiwan Contemporary Art Archive, an interview at 1imageart, an interview in Smile Taiwan, the National Center of Photography and Images book page and the Government Publications Information Network corroborate the date, venue, publication and subject. Open points: birth year 1956 or 1958; the gallery name is written two ways; the archive lists the National Taiwan Museum of Fine Arts, the National Center of Photography and Images in Taipei and Chuanmen Art Space together under 1990, and whether all were that year could not be confirmed.
+
+### Sources (original titles and links)
+- 何經泰（臺灣當代藝術資料庫・藝術家頁，展覽經歷與作品選集）: https://tcaaarchive.org/Artist/Detail/1274
+- 回到攝影原始工藝｜何經泰（一影像）: https://www.1imageart.com/chingtaiho
+- 攝影家何經泰的人生快門，從觀照社會角落與都市邊緣，到落腳八斗子海邊的好好基地（微笑台灣，2024 冬季號）: https://smiletaiwan.cw.com.tw/article/8355
+- 《臺灣攝影家》系列叢書第五輯 何經泰（國家攝影文化中心）: https://ncpi.ntmofa.gov.tw/News_Publish_Content_ncpi.aspx?n=7874&s=204620
+- 臺灣攝影家：何經泰（國立臺灣美術館出版，2021-12，GPI 政府出版品資訊網）: https://gpi.culture.tw/books/1011001476
+- 何經泰 CHING-TAI HO 個人網站: https://www.hohotai.com.tw/
+
+---
+
+## K142 Ho Ching-tai: The File of White Terror
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k142.html
+- Status: Verified
+- Place and year: Taipei; shown in 1991 at the Jazz Photo Gallery in Taipei, and in 1992 in Hong Kong, 1991 (shown in Hong Kong in 1992)
+- Team / organiser: Ho Ching-tai (b. 1956 in Busan, South Korea; graduate in philosophy from National Chengchi University; former staff photographer at CommonWealth, China Times Weekly, Min Sheng Daily and the Independence Evening Post group)
+
+### Summary
+The File of White Terror is the second part of Ho Ching-tai's trilogy, photographing the political victims of the White Terror. Carrying on from Shadowed Life's attention to life at the social margins, this series turns the lens towards another experience society had long avoided - people persecuted for political reasons, and memories that were not allowed to be seen.
+
+The work is built on portraits. Alongside the images, Ho wrote down each victim's life story, so that a photograph is not only a face but carries a life that can be read. The National Center of Photography and Images describes the work as using portraits of great tension to speak of neglected memories of political persecution.
+
+In 1991 the work was shown at the Jazz Gallery in Taipei and published as a photobook of the same name, and the following year, 1992, it was shown in Hong Kong. With Shadowed Life and Industrial Injury it forms the trilogy, and it is one of the earlier Taiwanese works of documentary portraiture to deal with transitional justice.
+
+### What the sources say
+No full artist's statement on this series appears in the sources. What can be confirmed: in The File of White Terror he recorded each victim's life story in writing as well as in images; he has also said he is more interested in people than in scenery, because people carry more story.
+
+### Takeaways for teaching
+Suits a unit on transitional justice, for discussing how image plus text lets an experience of persecution be read rather than only looked at. A caution for teaching: the wishes and privacy of victims and their families come first; the portraits are not raw material.
+
+### Techniques
+- Seek out and photograph political victims themselves over a long period, turning invisible memories of persecution into particular, visible faces.
+- Alongside the images, write down each person's life story, so a photograph carries a readable life with it.
+
+### Verification note
+Verified: the Taiwan Contemporary Art Archive, 1imageart, Smile Taiwan and the National Center of Photography and Images book page corroborate the 1991 Taipei showing, the photobook of the same name and the subject, and agree. Open points: birth year 1956 or 1958; the gallery name is written two ways; the 1992 Hong Kong showing appears only in the archive's exhibition list, with no venue or title given.
+
+### Sources (original titles and links)
+- 何經泰（臺灣當代藝術資料庫・藝術家頁，展覽經歷與作品選集）: https://tcaaarchive.org/Artist/Detail/1274
+- 回到攝影原始工藝｜何經泰（一影像）: https://www.1imageart.com/chingtaiho
+- 攝影家何經泰的人生快門，從觀照社會角落與都市邊緣，到落腳八斗子海邊的好好基地（微笑台灣，2024 冬季號）: https://smiletaiwan.cw.com.tw/article/8355
+- 《臺灣攝影家》系列叢書第五輯 何經泰（國家攝影文化中心）: https://ncpi.ntmofa.gov.tw/News_Publish_Content_ncpi.aspx?n=7874&s=204620
+- 臺灣攝影家：何經泰（國立臺灣美術館出版，2021-12，GPI 政府出版品資訊網）: https://gpi.culture.tw/books/1011001476
+- 何經泰 CHING-TAI HO 個人網站: https://www.hohotai.com.tw/
+
+---
+
+## K143 Ho Ching-tai: Industrial Injury
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k143.html
+- Status: Verified
+- Place and year: Taipei; shown in 1995 at Eslite Bookstore and the Taipei Photo Gallery, and included in the Brussels international arts festival; the 2003 sequel Industrial Injury II - Family Shadow was shown at the Taipei NGO House, 1995 (sequel Industrial Injury II - Family Shadow, 2003)
+- Team / organiser: Ho Ching-tai (b. 1956 in Busan, South Korea; graduate in philosophy from National Chengchi University; former staff photographer at CommonWealth, China Times Weekly, Min Sheng Daily and the Independence Evening Post group)
+
+### Summary
+Industrial Injury is the third part of Ho Ching-tai's trilogy, recording workers injured in industrial accidents and the real state of their families. In 1990s Taiwan such injuries were long treated as individual accidents; this series put the injured body and the affected household into a gallery and into print, so that industrial injury became something that could be discussed in public.
+
+In 1995 the work was shown at Eslite Bookstore and the Taipei Photo Gallery, and was included in the Brussels international arts festival. In 2003 he showed Industrial Injury II - Family Shadow at the Taipei NGO House and published the photobook The Colour of Kapok, extending the view from the injured person to their family. That same year he received the 7th Taipei Culture Award.
+
+Besides making the work, Ho has been involved in legislative campaigning, advisory work and organising on labour rights. One report states that the series led government, society and both sides of industry to take the seriousness of industrial injury seriously. In 2018 he moved to the coast at Shen'ao in Ruifang, New Taipei, and now runs HOHObase.
+
+### What the sources say
+Ho has said he is more interested in people than in scenery, because people carry more story; most of his archive is black and white, because subjects like Shadowed Life do not suit colour, and colour looks wrong once it fades.
+
+### Takeaways for teaching
+Good for discussing the relation between making work and advocating policy: the same person is photographing and pushing for legislation. In teaching, compare the first and second parts - the lens moves from the injured person to the family, and the question changes with it.
+
+### Techniques
+- Follow injured workers and the organisations around them over a long period, letting individual cases accumulate into a series.
+- Photograph not only the injured person but their family, showing how the harm extends through a household.
+- In the sequel, shift from the injured person to the family under the title 'family shadow', so the same issue is asked from a different angle.
+- Run the work alongside advocacy: legislative campaigning, advisory work and organising on labour rights.
+
+### Verification note
+Verified: the Taiwan Contemporary Art Archive, 1imageart, Smile Taiwan, the National Center of Photography and Images book page and a cmmedia page republishing New Taipei cultural content corroborate the 1995 showing, the Brussels festival, the 2003 sequel and the 7th Taipei Culture Award, and agree. Open points: birth year 1956 or 1958; the Chinese title is written two ways; no fuller record of the year or form of the Brussels participation was found.
+
+### Sources (original titles and links)
+- 何經泰（臺灣當代藝術資料庫・藝術家頁，展覽經歷與作品選集）: https://tcaaarchive.org/Artist/Detail/1274
+- 回到攝影原始工藝｜何經泰（一影像）: https://www.1imageart.com/chingtaiho
+- 攝影家何經泰的人生快門，從觀照社會角落與都市邊緣，到落腳八斗子海邊的好好基地（微笑台灣，2024 冬季號）: https://smiletaiwan.cw.com.tw/article/8355
+- 《臺灣攝影家》系列叢書第五輯 何經泰（國家攝影文化中心）: https://ncpi.ntmofa.gov.tw/News_Publish_Content_ncpi.aspx?n=7874&s=204620
+- 臺灣攝影家：何經泰（國立臺灣美術館出版，2021-12，GPI 政府出版品資訊網）: https://gpi.culture.tw/books/1011001476
+- 何經泰 CHING-TAI HO 個人網站: https://www.hohotai.com.tw/
+- 深澳和八斗子交界的濱海公路 有間攝影前輩開的好好基地（cmmedia，轉載新北市文化授權內容）: https://www.cmmedia.com.tw/home/articles/34136
+- 專業修圖螢幕傳遞每個屏氣凝神的剎那・攝影師何經泰訪談（BenQ 台灣，商業網站上的受訪內容，僅作補充）: https://www.benq.com/zh-tw/knowledge-center/review/monitoe-sw271-review-from-jingtai.html
+
+---
+
+## K144 Kuan Hsiao-jung: Bachimen - The Hope and Struggle of Two Percent
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k144.html
+- Status: Verified
+- Place and year: The Amis settlement at Bachimen on Heping Island, Keelung; 60 works shown 19 February to 16 March 2014 in the first gallery of the Taoyuan Cultural Affairs Bureau's Taoyuan venue, On site from 1984; published late 1985; book 2013; exhibition 2014
+- Team / organiser: Kuan Hsiao-jung (b. 7 September 1949 on Hainan Island; graduated in applied arts from the National Academy of Arts in 1972; a worker in documentary photography and writing; professor at the Graduate Institute of Studies in Documentary and Film Archiving, Tainan National University of the Arts, 1998-2012)
+
+### Summary
+Bachimen is a long-term series in which the documentary photographer and writer Kuan Hsiao-jung recorded the Amis settlement at Bachimen in Keelung. From the 1950s many Amis people came north for work as the economy grew, and those employed as fishing crew settled around Bachimen on Heping Island; but Bachimen stood on state land, the settlement was treated as unauthorised building, and it faced repeated demolition. In 1984 Kuan left China Times Magazine and went into the settlement, recording its labour and its land situation in the form of a 'report'.
+
+He moved in with his camera always at hand, lived and drank with the Amis fishing crew until they became friends, and took part in as well as recorded their daily life, their work and their land protests. The report first appeared in the China Times' Human World supplement and ran as five instalments with the first issue of Ren Jian magazine, in late 1985, under the title 'The Hope and Struggle of Two Percent - A Report on Amis Life at Bachimen'; the title comes from the fact that from the post-war years to the early 1980s Taiwan's indigenous peoples made up about two percent of the island's population. After publication he also held an exhibition at the American Cultural Center.
+
+In 1996 and again in 2011 he returned to Bachimen to continue, hoping to see the change and the struggle of urban indigenous people in the faces time had marked. In July 2013 Homeward Publishing issued Bachimen: The Hope and Struggle of Two Percent Revisited, with 185 photographs spanning nearly thirty years, together with the out-of-print Bachimen Notebook and essays from both returns; the book also includes the then-and-now responses of people in the pictures who saw themselves at recent exhibitions. In February 2014, 60 works were shown at the Taoyuan Cultural Affairs Bureau's Taoyuan venue.
+
+### What the sources say
+A line Kuan wrote in the book runs: people struggle tirelessly in order to live, not in order to be photographed or written about. In interview he has said that he kept the camera on him, lived and drank with the Amis and became their friend, which is why the lens could catch them as they really were.
+
+### Takeaways for teaching
+Good for discussing how long residence and returning to the same place make time itself part of the content, and how far a maker takes part in a protest. A caution for teaching: this is the maker's report, not the community speaking for itself, and the two should not be run together.
+
+### Techniques
+- Move into the settlement with the camera always at hand, live alongside the residents, and become a friend before photographing becomes a question.
+- Publish as a serialised 'report' in a newspaper supplement and a magazine, images and text together rather than single pictures.
+- Return to the same place twice, a decade and then two decades later, making the interval itself part of the work.
+- At exhibition and publication, let the people in the pictures see themselves as they were, and include their then-and-now responses in the book.
+
+### Verification note
+Verified: the eMuseum exhibition record for Taoyuan, a Mata Taiwan event report, the Wikipedia entry and the publisher's information corroborate the year and channels of publication, the original title, the background of the settlement, the 1996 return and the 2013 book, and agree. Open points: the book's publication details (24 July 2013, 185 photographs, ISBN 9789868831476) come from one publisher blurb reproduced by several bookshops and count as a single source; the 2011 return appears only in that blurb; the claim that publication in Ren Jian prompted the Keelung city government to begin rebuilding Bachimen appears in one interview only; the venue of the showing dated 18 July to 8 September with 26 works is unconfirmed.
+
+### Sources (original titles and links)
+- 關曉榮八尺門原住民生活紀實攝影展（2014-02-19 至 03-16，桃園文化局桃園館第一展覽室；展覽資料庫 eMuseum）: https://www.emuseum.com.tw/exhibitions/G300_AE_000653
+- 關曉榮（維基百科）: https://zh.wikipedia.org/zh-hant/%E9%97%9C%E6%9B%89%E6%A6%AE
+- 【Mata 活動報】關曉榮八尺門攝影特展──再現台灣 2% 的希望與奮鬥（Mata Taiwan）: https://www.matataiwan.com/2014/02/23/the-struggle-to-living-of-the-two-percent/
+- 八尺門：再現2%的希望與奮鬥（南方家園出版，2013-07-24，出版社簡介，經多家書店轉載）: https://www.pubu.com.tw/ebook/48522
+- 握住相機與筆的，是炙熱的心──報導攝影者關曉榮 X 林怡廷（訪談，PChome 新聞轉載）: http://news.pchome.com.tw/magazine/print/li/riccibase/8235/134133120026082208005.htm
+
+---
+
+## K145 Kuan Hsiao-jung: The Lanyu Report
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k145.html
+- Status: Pending verification
+- Place and year: Lanyu Township, Taitung County (settlements of the Tao, also known as the Yami), Photography and writing 1987-1988; Dignity and Humiliation - Border Margins - Lanyu 1987 published 1991
+- Team / organiser: Kuan Hsiao-jung (b. 7 September 1949 on Hainan Island; graduated in applied arts from the National Academy of Arts in 1972; a worker in documentary photography and writing; professor at the Graduate Institute of Studies in Documentary and Film Archiving, Tainan National University of the Arts, 1998-2012)
+
+### Summary
+The Lanyu Report is Kuan Hsiao-jung's second long-term series, following Bachimen. After finishing 'The Hope and Struggle of Two Percent' he left his job in 1987 and went to Lanyu, beginning the writing and photography of a social survey of the Tao, and ending in 1988. Lanyu's main inhabitants are the Tao, the only island people among Taiwan's indigenous peoples, whose main industries are fishing and farming.
+
+The results appeared as 'The Lanyu Report' in instalments in Ren Jian magazine and drew considerable attention in photographic circles. In 1989 he left his post to edit and enlarge the Lanyu prints, and in 1991 published Dignity and Humiliation - Border Margins - Lanyu 1987. The work is regarded as one of the milestones of Taiwanese documentary photography, and it also left another layer of record and reading for Lanyu's anti-nuclear question, the storage of nuclear waste.
+
+Kuan later extended the Lanyu and indigenous material into the documentary films Why Don't We Sing and Border Margins: Humans on an Island, 1997. He has worked at length on social survey reports about the history and present of Taiwan's indigenous peoples, and taught at the Graduate Institute of Studies in Documentary and Film Archiving at Tainan National University of the Arts from 1998 to 2012.
+
+### What the sources say
+No full artist's statement on this series appears in the sources. What can be confirmed: he states that after leaving his job in 1987 he went to Lanyu and began the writing and photography of 'The Lanyu Report', finished in 1988, and edited and enlarged the prints in 1989; he also states that he has worked at length on social survey reports about the history and present of Taiwan's indigenous peoples.
+
+### Takeaways for teaching
+Suits a unit where indigenous rights meet environmental justice, for discussing how a question like nuclear waste storage gets recorded over the long term. A caution for teaching: this is an outsider's survey report, and the anti-nuclear chronology compiled by Lanyu's own young people is another voice; the two should be read together.
+
+### Techniques
+- Leave the job and live on Lanyu for over a year, doing writing and photography together as a social survey report.
+- Serialise the material in a magazine, letting single instalments accumulate into one long survey.
+- After fieldwork ends, spend further time editing and printing the photographs, so the book comes out years later.
+
+### Verification note
+Awaiting verification: the core facts of this series - going to Lanyu in 1987-1988 for a social survey of the Tao, serialising 'The Lanyu Report' in Ren Jian magazine, and editing and enlarging the prints in 1989 - come mainly from an author biography supplied by the publisher, reproduced verbatim on Douban, Pubu, Kobo, Mata Taiwan and a forum repost, which this platform treats as a single source. Only the eMuseum exhibition record (which states that Dignity and Humiliation - Border Margins - Lanyu 1987 was published in 1991 and mentions the anti-nuclear question) and the Lanyu section of the Wikipedia entry can currently be treated as independent. To be reviewed for upgrade once one further independent and readable source is added, such as material from the National Center of Photography and Images or Tainan National University of the Arts, a publisher's book page, an exhibition or collection record, or an academic paper. Open points: three volumes or one title; the years and producers of the two films are unconfirmed.
+
+### Sources (original titles and links)
+- 關曉榮八尺門原住民生活紀實攝影展（2014-02-19 至 03-16，桃園文化局桃園館第一展覽室；展覽資料庫 eMuseum）: https://www.emuseum.com.tw/exhibitions/G300_AE_000653
+- 關曉榮（維基百科）: https://zh.wikipedia.org/zh-hant/%E9%97%9C%E6%9B%89%E6%A6%AE
+- 【Mata 活動報】關曉榮八尺門攝影特展──再現台灣 2% 的希望與奮鬥（Mata Taiwan）: https://www.matataiwan.com/2014/02/23/the-struggle-to-living-of-the-two-percent/
+
+---
+
+# Glossary (93)
 
 ## Term: Issue-based art (議題本位藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html
@@ -5013,6 +5384,23 @@ Among the platform's cases, the workshop list of the Guangci social housing proj
 
 ---
 
+## Term: Cultural prescribing (arts on prescription) (文化處方箋（藝術處方箋、博物館處方箋）)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/cultural-prescribing.html
+
+One branch of social prescribing: health services refer people in need to art museums, museums and other cultural institutions and activities, using cultural participation to support physical and mental health.
+
+In 2023 the Dementia Center of Taipei City Hospital and the Taipei City Department of Cultural Affairs jointly launched cultural prescribing. Their page says it aims to promote social interaction and participation through art and culture, to cultivate artistic and cultural literacy, and to improve quality of life, and describes it as a social intervention based on social prescribing practice, in which the health care system refers people in need to suitable local arts and cultural institutions. The activities covered include visual art, music, theatre, historic sites, artefacts, and nature and the humanities, with a map and a walking booklet.
+
+It is not the same thing as social prescribing; it is one branch within it. The systematic review by Jensen and colleagues (2024) in Frontiers in Public Health states that Arts on Prescription falls within the broader framework of social prescribing. The difference lies in what people are referred to: social prescribing can refer them to community resources of many kinds, including arts, gardening, exercise, volunteering and shared-meal sites, while cultural prescribing refers specifically to arts and cultural institutions.
+
+Several names run in parallel in Taiwan, depending on the partner institution: cultural prescription (Taipei City Department of Cultural Affairs), museum prescription (National Taiwan Museum, working with Taipei City Hospital since 2019), artefact prescription (National Palace Museum) and arts prescription (the Greater Taichung programme initiated by Asia University). The platform lists them side by side rather than settling on one.
+
+It also differs from art therapy. Jensen and colleagues stress that the model differs from creative arts therapies and from art classes: it values process, play and community rather than skill development, and is led by arts-for-health practitioners rather than trained therapists.
+
+Limitation: the platform has not obtained a unified official definition of cultural prescribing from the Ministry of Culture or the Ministry of Health and Welfare; the Taiwanese definition above comes from the Taipei City Hospital Dementia Center page. Also, per the sources cited in the social prescribing entry, doctors in Taiwan are not authorised to write social prescriptions under National Health Insurance.
+
+---
+
 ## Term: Romantic Route 3 (浪漫台三線)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/romantic-route3.html
 - Related cases: K22
@@ -5361,7 +5749,7 @@ Art made for one particular place and inseparable from it; move it elsewhere and
 
 ArtLex defines site-specific art as "a type of artistic intervention specifically conceived for a precise location and that interacts with it", its meaning tied to that place. The site can be urban, rural, or inside a museum or gallery, and the term covers land art (e.g. Smithson's Spiral Jetty), installations made for a gallery (e.g. Turrell, Flavin) and public commissions (e.g. Serra's Tilted Arc). So site-specific work does not require a historical or military setting.
 
-Among the platform's cases, the Veterans' Home art museum (K37), Matsu International Art Island (K46), Making the Village Together (K44) and Second Village Opens (K45) all treat a particular site as an inseparable part of the work. The teaching method 'Working inside historical sites and military remains' is one educational application of site-specificity to memory-laden places, not a separate art form. This entry follows ArtLex.
+Among the platform's cases, the Veterans' Home art museum (K37), Matsu International Art Island (K46), Making the Village Together (K44) and Second Village Opens (K45) all treat a particular site as an inseparable part of the work. The teaching method 'Creating and performing on site, leaving the work in place' is one educational application of site-specificity to memory-laden places, not a separate art form. This entry follows ArtLex.
 
 ---
 
@@ -5512,7 +5900,7 @@ This is a working concept the platform uses to gather a set of related practices
 
 Note that the cases placed under this concept sit at different points on a spectrum: some survey and archive idle spaces (e.g. k70, a sampling survey of Taiwan’s ‘mosquito halls’ — unused public facilities); some are an artist’s individual creation in ruins (e.g. k71, The Ruin Image Crystal Project); and only some are place-based curation and activation in the strict sense (e.g. k78, Xingbinshan reactivating old buildings and the port town of Zhengbin through CIR and curation). When citing, keep these apart: documentation, individual creation and co-creative activation are different degrees of intervention and should not all be called ‘activation’.
 
-It also differs from the method card ‘working inside historical sites and military remains (site)’: that is about making one work in a single place, whereas this is about using curation to organise and reactivate a whole space or locality.
+It also differs from the method card ‘creating and performing on site, leaving the work in place (site)’: that is about making one work in a single place, whereas this is about using curation to organise and reactivate a whole space or locality.
 
 ---
 
@@ -5758,7 +6146,7 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ---
 
-# Teaching methods (12)
+# Teaching methods (13)
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
@@ -5896,20 +6284,21 @@ Local memory, Hakka and ethnic cultures; care-station and senior settings.
 
 ---
 
-## Teaching method: Working inside historical sites and military remains
+## Teaching method: Creating and performing on site, leaving the work in place
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/site.html
-- Cases using this method: K112, K113, K08, K44, K45, K46, K64, K79, K07, K41, K96, K102, K71, K128, K122, K125, K126
+- Cases using this method: K112, K113, K44, K45, K46, K64, K07, K41, K96, K71, K128, K126, K130, K132, K134, K138
 
-Don’t treat the historical site as a backdrop; create or perform straight inside bomb shelters, bunkers, villages and old houses, so the space itself becomes both lesson and material; it is one educational application of site-specific art to memory-laden places.
+Don't treat the place as a backdrop. Make or perform the work right there, and leave it there - it might be a bomb shelter, a bunker, a military village, an old house or a ruin, but equally a coastline, an intertidal flat or the lanes of a fishing settlement. The test is not what kind of place it is, but whether the work still holds up once moved: if it does not, it belongs here. It is one educational application of site-specificity; if what you take away is portable images or documents, that is long-term fieldwork and gathering on site instead.
 
 ### How to run it
-1. Pick a charged site that still bears its traces (bunker, bomb shelter, village, ruin)
-2. First have participants know the space through body and senses: walk, listen, touch, record
-3. Pose questions from the site’s use and history, rather than giving wall-label answers
-4. Let the work or performance happen in place, not moved to a gallery; bring in local materials where it fits
+1. Pick a charged place that still bears its traces: historical and military remains, old houses and ruins, but also coasts, wetlands and lanes that are still changing
+2. Let participants get to know the space through body and senses first - walk, listen, touch, record - before anyone starts making
+3. Pose questions out of the place's use, its history, or the change happening in it, rather than giving wall-label answers
+4. Let the work or the performance happen in place rather than moving it to a gallery; where it helps, work with what the site already gives you (tides, light, walls, circulation)
+5. What is kept afterwards is the record, not the work itself - photograph, film, write it down - so that something which cannot be moved can still be discussed later
 
 ### Fits
-Local history, Cold-War and battlefield memory, heritage activation; turns abstract history into something the body can experience on site.
+Local history, Cold-War and frontline memory, authoritarian legacies and sites of injustice, heritage reuse - and equally environmental issues on coasts and wetlands; it turns abstract history or environmental change into something a body can experience on site. Settle access permits and safety first, especially for military remains, ruins and intertidal zones.
 
 ---
 
@@ -5951,7 +6340,7 @@ Indigenous and Hakka cultures, reviving traditional crafts; lets local knowledge
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/placecuration.html
 - Cases using this method: K78, K70, K71
 
-Not a show in a white cube, but taking ‘a place / an idle space’ as the unit and using curation to string together survey, commissioning or co-creation, and display, so the space itself is seen anew and used. Unlike the method card ‘working inside historical sites and military remains (site)’, which is about making one work on site, this is about using curation to organise and keep reactivating a whole space or locality.
+Not a show in a white cube, but taking ‘a place / an idle space’ as the unit and using curation to string together survey, commissioning or co-creation, and display, so the space itself is seen anew and used. Unlike the method card ‘creating and performing on site, leaving the work in place (site)’, which is about making one work on site, this is about using curation to organise and keep reactivating a whole space or locality.
 
 ### How to run it
 1. Pick an idle or story-rich space / a locality, and start with fieldwork: map its history, present state and users
@@ -5961,4 +6350,22 @@ Not a show in a white cube, but taking ‘a place / an idle space’ as the unit
 
 ### Fits
 Idle old houses and ‘mosquito halls’, port towns and old streets, heritage activation; for when you want a place to be ‘re-organised’, not just hosted for one show. Note: this is a curatorial and organisational mode, not a single-lesson technique; and residents’ role in decisions varies by project — survey/archive (e.g. k70), individual ruin-based creation (e.g. k71) and co-creative activation (e.g. k78) are different degrees, so keep them apart when citing.
+
+---
+
+## Teaching method: Long-term fieldwork and gathering on site
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/survey.html
+- Cases using this method: K136, K138, K139, K08, K79, K140, K141, K142, K143, K144, K145
+
+The maker returns again and again to the same place, over months or decades, gathering the state of the site and its changes into images or documents that can be taken away. Unlike walking tours, the camera and the notebook are in the maker's hands, not the participants'; unlike creating and performing on site and leaving the work in place, the result does not stay in place but goes back to a gallery or into print. It is one application of fieldwork to issue-based art.
+
+### How to run it
+1. First set the extent of the field and one route you will keep going back to (a stretch of coast, a settlement, one class of object across a city)
+2. Build sources of leads: your own observation, tip-offs from local people, collaboration through social media, official notices or archives
+3. Schedule around the site's own conditions and treat the constraints as part of the method (tides, weather, access control, permits, safety gear, escorts)
+4. Return to the same spot repeatedly and record what changes - photographing one place many times matters more than photographing many places once
+5. Edit the material into something that can travel (an exhibition, a photobook, an online publication or a database), stating plainly which parts were seen on site and which are inference
+
+### Fits
+Environmental and landscape change, erased and relocated villages, sites of injustice, urban objects (street trees, signs, shops that have gone); it suits makers who want to turn long duration into a method, and students from senior-high level up. Settle safety and permits first, and warn against stepping past what you can verify.
 
