@@ -99,9 +99,16 @@ p{margin:.6em 0}ul,ol{padding-left:1.3em}li{margin:.35em 0}
 .rel a,.cases a{display:inline-block;margin:0 10px 6px 0}
 .list{list-style:none;padding:0}.list li{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
 .list .t{font-weight:700;font-size:17px;text-decoration:none}.list .d{color:var(--muted);font-size:14px;margin-top:2px}
-.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:9px 18px;border-radius:9px;text-decoration:none;margin-top:12px;font-weight:500}
+.cite{background:var(--accent-soft);border-radius:10px;padding:2px 16px 8px;margin-top:26px}.cite h2{border-top:none;padding-top:14px;margin-top:0}.cite p{word-break:break-all;font-size:14px}.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:9px 18px;border-radius:9px;text-decoration:none;margin-top:12px;font-weight:500}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}`;
 
+const OG_IMG=BASE+'/og-image.png';
+const ogExtra=(title,desc,url,loc,alt)=>`<meta property="og:url" content="${esc(url)}"><meta property="og:locale" content="${loc}"><meta property="og:image" content="${OG_IMG}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(alt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${OG_IMG}">`;
+const MONTH_EN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function cite(zhTitle,enTitle,url,date){const m=String(date||'').match(/^(\d{4})-(\d{2})-(\d{2})$/);if(!m)return '';const y=+m[1],mo=+m[2],dd=+m[3];
+ const zh=SITE+'（'+y+'年'+mo+'月'+dd+'日更新）。'+zhTitle+'。'+url;
+ const en='Taiwan Issue-based Art and Education Platform. ('+y+', '+MONTH_EN[mo-1]+' '+dd+'). '+(enTitle||zhTitle)+'. '+url;
+ return '<section class="cite"><h2>建議引用方式</h2><p>'+esc(zh)+'</p><p lang="en">'+esc(en)+'</p><p class="sub">日期為本頁在平台上的最近更新日；請依所用格式自行加註檢索日期。內容授權見頁尾。</p></section>';}
 function shell(title,desc,canonical,bodyHtml,jsonld){
 return `<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 ${FAVICONS}
@@ -109,7 +116,7 @@ ${FAVICONS}
 ${jsonld?ld(jsonld):''}
 <title>${esc(title)}｜台灣議題本位藝術與教育平台</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(canonical)}">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="台灣議題本位藝術與教育平台">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="台灣議題本位藝術與教育平台">${ogExtra(title,desc,canonical,'zh_TW','台灣議題本位藝術與教育平台')}
 ${FONTS}<style>${CSS}</style></head><body>
 <header class="topband"><div class="in"><a class="site" href="${BASE}/">台灣議題本位藝術與教育平台</a>
 <nav><a href="${BASE}/cases.html">案例資料庫</a><a href="${BASE}/issues.html">議題</a><a href="${BASE}/glossary.html">名詞解釋</a><a href="${BASE}/methods.html">教學方法</a><a href="${BASE}/#home">完整互動版</a><a href="${BASE}/en/" hreflang="en" lang="en">English</a></nav></div></header>
@@ -168,6 +175,7 @@ ${relI?`<h2>相關議題</h2><div class="rel">${relI}</div>`:''}
 ${relT?`<h2>相關名詞</h2><div class="rel">${relT}</div>`:''}
 ${relM?`<h2>相關教學方法</h2><div class="rel">${relM}</div>`:''}
 ${enBlock}
+${cite(c.name,e.name,BASE+'/case/'+c.id+'.html',LM['case:'+c.id])}
 <a class="btn" href="${BASE}/#case-${esc(c.id)}">在完整互動版開啟 →</a>`;
  return shell(c.name, firstSentence(c.summary)||c.name, BASE+'/case/'+c.id+'.html', body, jsonld);
 }
@@ -192,6 +200,7 @@ ${relIt?`<h2>相關議題</h2><div class="rel">${relIt}</div>`:''}
 ${relMt?`<h2>相關教學方法</h2><div class="rel">${relMt}</div>`:''}
 ${cs?`<h2>相關案例（${(t.cases||[]).length}）</h2><div class="cases">${cs}</div>`:''}
 ${en.short||enLong?`<div class="en" lang="en"><h2>Definition (English)</h2>${en.short?`<p class="sub">${esc(en.short)}</p>`:''}${enLong}</div>`:''}
+${cite(t.zh,t.en,BASE+'/term/'+t.id+'.html',LM['term:'+t.id])}
 <a class="btn" href="${BASE}/#term-${esc(t.id)}">在完整互動版開啟 →</a>`;
  const jsonld={"@context":"https://schema.org","@graph":[
   {"@type":"DefinedTerm","name":t.zh,"alternateName":t.en||undefined,"description":t.short||t.zh,"url":BASE+'/term/'+t.id+'.html',"dateModified":LM['term:'+t.id],"inLanguage":"zh-Hant","license":LICENSE_URL,
@@ -217,6 +226,7 @@ ${relIm?`<h2>相關議題</h2><div class="rel">${relIm}</div>`:''}
 ${relTm?`<h2>相關名詞</h2><div class="rel">${relTm}</div>`:''}
 ${cs?`<h2>使用此方法的案例（${(m.cases||[]).length}）</h2><div class="cases">${cs}</div>`:''}
 ${en.n?`<div class="en" lang="en"><h2>Method (English)</h2><p><strong>${esc(en.n)}</strong></p>${en.def?`<p>${esc(en.def)}</p>`:''}${enHow?`<ol>${enHow}</ol>`:''}${en.fit?`<p>${esc(en.fit)}</p>`:''}</div>`:''}
+${cite(zh.n||m.id,en.n,BASE+'/method/'+m.id+'.html',LM['method:'+m.id])}
 <a class="btn" href="${BASE}/#methods">在完整互動版開啟 →</a>`;
  const jsonld={"@context":"https://schema.org","@graph":[
   {"@type":"HowTo","name":zh.n||m.id,"alternateName":en.n||undefined,"description":zh.def||zh.n||m.id,"url":BASE+'/method/'+m.id+'.html',"dateModified":LM['method:'+m.id],"inLanguage":"zh-Hant","license":LICENSE_URL,
@@ -257,7 +267,7 @@ function issuePage(x){
  const body='\n<div class="crumb"><a href="'+BASE+'/issues.html">議題</a></div>\n<h1>'+esc(x.zh)+'：台灣議題藝術實踐案例'+(x.en?' <span class="sub" style="font:400 18px/1 var(--sans);color:var(--muted)">'+esc(x.en)+'</span>':'')+'</h1>\n<p class="sub">平台更新日：'+LM['issue:'+x.slug]+'</p>\n'+intro
   +'<h2>相關案例（'+n+'）</h2><ul class="list">'+list+'</ul>'
   +(tl?'<h2>相關名詞</h2><div class="rel">'+tl+'</div>':'')+(ml?'<h2>相關教學方法</h2><div class="rel">'+ml+'</div>':'')+en
-  +'<a class="btn" href="'+BASE+'/#directory">在完整互動版瀏覽案例 →</a>';
+  +cite(x.zh+'：台灣議題藝術實踐案例',x.en?x.en+': issue-based art cases in Taiwan':'',url,LM['issue:'+x.slug])+'<a class="btn" href="'+BASE+'/#directory">在完整互動版瀏覽案例 →</a>';
  const jsonld={"@context":"https://schema.org","@graph":[
   {"@type":"CollectionPage","name":x.zh+'：台灣議題藝術實踐案例',"alternateName":x.en?(x.en+': issue-based art cases in Taiwan'):undefined,"url":url,"dateModified":LM['issue:'+x.slug],"inLanguage":"zh-Hant","license":LICENSE_URL,"isPartOf":WEBSITE,"about":{"@type":"DefinedTerm","name":x.zh,"alternateName":x.en||undefined},
    "mainEntity":{"@type":"ItemList","numberOfItems":n,"itemListElement":x.ids.map((id,i)=>({"@type":"ListItem","position":i+1,"name":caseById[id].name,"url":BASE+'/case/'+id+'.html'}))}},
@@ -311,7 +321,7 @@ ${FAVICONS}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(canonical)}">
 <link rel="alternate" hreflang="zh-Hant" href="${BASE}/cases.html"><link rel="alternate" hreflang="en" href="${esc(canonical)}">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Issue-based Art and Education in Taiwan">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Issue-based Art and Education in Taiwan">${ogExtra(title,desc,canonical,'en','Issue-based Art and Education in Taiwan')}
 ${ld({"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":title,"url":canonical,"inLanguage":"en","isPartOf":WEBSITE}]})}
 ${FONTS}<style>${CSS}</style></head><body>
 <header class="topband"><div class="in"><a class="site" href="${BASE}/en/">Issue-based Art and Education in Taiwan</a>
@@ -452,7 +462,7 @@ fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding=
  const head='<!--seo-head-start-->'
   +'<title>'+esc(T_ZH)+'</title><meta name="description" content="'+esc(D_ZH)+'"><link rel="canonical" href="'+BASE+'/">'
   +'<link rel="alternate" hreflang="zh-Hant" href="'+BASE+'/"><link rel="alternate" hreflang="en" href="'+BASE+'/en/"><link rel="alternate" hreflang="x-default" href="'+BASE+'/">'
-  +'<meta property="og:title" content="'+esc(T_ZH)+'"><meta property="og:description" content="'+esc(D_ZH)+'"><meta property="og:type" content="website"><meta property="og:site_name" content="'+esc(SITE)+'"><meta property="og:url" content="'+BASE+'/">'
+  +'<meta property="og:title" content="'+esc(T_ZH)+'"><meta property="og:description" content="'+esc(D_ZH)+'"><meta property="og:type" content="website"><meta property="og:site_name" content="'+esc(SITE)+'"><meta property="og:url" content="'+BASE+'/">'+ogExtra(T_ZH,D_ZH,BASE+'/','zh_TW',SITE).replace(/<meta property="og:url"[^>]*>/,'')
   +ld(ldHome)+'<!--seo-head-end-->';
  h=h.replace('</head>',()=>head+'</head>');
  // JS 會在每次渲染把 document.title 改回短站名；改成與 <head> 一致的較完整標題，讓執行 JS 的爬蟲也看到
