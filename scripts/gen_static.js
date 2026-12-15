@@ -44,6 +44,9 @@ a{color:var(--accent-text)}
 h1{font:800 30px/1.35 var(--serif);margin:.1em 0}
 .sub{color:var(--muted);margin:.2em 0 18px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font:500 13px/1.6 var(--mono);color:var(--muted);margin:0 0 16px}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 20px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--accent-soft)}
+.facts dt{font:500 13px/1.7 var(--mono);color:var(--muted)}.facts dd{margin:0;line-height:1.7}
+@media(max-width:560px){.facts{grid-template-columns:1fr;gap:0}.facts dd{margin-bottom:8px}}
 .chip{display:inline-block;background:var(--accent-soft);color:var(--accent-text);border-radius:999px;padding:2px 11px;font-size:13px;margin:0 2px 4px 0}
 .badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;font-weight:700}
 .v{background:var(--ok-soft);color:var(--ok)}.p{background:var(--warn-soft);color:var(--warn)}
@@ -75,7 +78,11 @@ ${FONTS}<style>${CSS}</style></head><body>
 }
 function casePage(c){
  const e=ce[c.id]||{};
- const metaChips=[...arr(c.issue),...arr(c.form),...arr(c.practice),...arr(c.audience)].map(x=>`<span class="chip">${esc(x)}</span>`).join(' ');
+ const J=a=>arr(a).join('、');
+ const yearIso=/^\d{4}$/.test(String(c.year||''))?String(c.year):(/^\d{4}[–-]\d{4}$/.test(String(c.year||''))?String(c.year).replace(/[–-]/,'/'):null);
+ const facts=[['編號',c.id.toUpperCase()],['創作者／團體',c.creator],['地點',[c.city,c.place].filter(Boolean).join('・')],['年份',c.year],['社會議題',J(c.issue)],['藝術形式',J(c.form)],['實踐方式',J(c.practice)],['對象',J(c.audience)||'來源未提及'],['查證狀態',c.status]]
+  .filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
+ const pv=(n,v)=>v?{"@type":"PropertyValue","name":n,"value":v}:null;
  const st=c.status==='已查證'?`<span class="badge v">已查證</span>`:`<span class="badge p">待查證</span>`;
  const tech=(c.techniques||[]).map(t=>`<li>${esc(t.t)}</li>`).join('\n');
  const src=(c.sources||[]).map(s=>`<li><a href="${esc(s[1])}" rel="nofollow">${esc(s[0])}</a>${s[2]?'（官方）':''}</li>`).join('\n');
@@ -85,16 +92,22 @@ function casePage(c){
  const jsonld={"@context":"https://schema.org","@graph":[
   {"@type":"CreativeWork","name":c.name,"alternateName":e.name||undefined,"description":firstSentence(c.summary)||c.name,"url":BASE+'/case/'+c.id+'.html',"inLanguage":"zh-Hant","isAccessibleForFree":true,"license":LICENSE_URL,
    "keywords":[...arr(c.issue),...arr(c.form),...arr(c.practice),...arr(c.audience)].join(', ')||undefined,
-   "spatialCoverage":[c.city,c.place].filter(Boolean).join('・')||undefined,
+   "identifier":c.id.toUpperCase(),
+   "spatialCoverage":(c.city||c.place)?{"@type":"Place","name":c.place||c.city,"address":{"@type":"PostalAddress","addressRegion":c.city||undefined,"addressCountry":"TW"}}:undefined,
+   "temporalCoverage":yearIso||undefined,
+   "about":arr(c.issue).map(x=>({"@type":"DefinedTerm","name":x})),
+   "genre":arr(c.form).length?arr(c.form):undefined,
+   "audience":arr(c.audience).map(x=>({"@type":"Audience","audienceType":x})),
+   "creativeWorkStatus":c.status||undefined,
+   "additionalProperty":[pv('創作者／團體',c.creator),pv('年份（原文）',c.year),pv('實踐方式',J(c.practice)),pv('查證狀態',c.status)].filter(Boolean),
    "isPartOf":WEBSITE,
    "citation":(c.sources||[]).map(s=>({"@type":"CreativeWork","name":trunc(s[0],120),"url":s[1]}))},
   crumbs([['首頁',BASE+'/'],['案例資料庫',BASE+'/cases.html'],[c.name,BASE+'/case/'+c.id+'.html']])]};
  const body=`
 <div class="crumb"><a href="${BASE}/cases.html">案例資料庫</a> ／ ${esc(c.id.toUpperCase())}</div>
 <h1>${esc(c.name)}</h1>
-<p class="sub">${esc(c.creator||'')}　${st}</p>
-<div class="meta"><span>${esc(c.city||'')}${c.place?'・'+esc(c.place):''}</span><span>${esc(c.year||'')}</span></div>
-<div>${metaChips}</div>
+<p class="sub">${st}</p>
+<dl class="facts">${facts}</dl>
 <h2>計畫簡介</h2>${paras(c.summary)}
 ${c.selfDesc?`<h2>來源怎麼說</h2>${paras(c.selfDesc)}`:''}
 ${c.pedagogicalInsight?`<h2>教育借鏡</h2>${paras(c.pedagogicalInsight)}`:''}
