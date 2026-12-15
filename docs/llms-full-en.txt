@@ -389,12 +389,13 @@ Opening with a painting makes it easier for elders to tell their own stories, wh
 - Work with one village at a time, linking elder participation with intergenerational dialogue.
 
 ### Verification note
-Verified: besides Taiwan News and 1% STYLE, the museum’s own press release (first-hand) was read this time, confirming the Zhongqin pilot, the 34 residents, the two collection works, the venue and the run to 22 March 2020. The release gives the opening date as 21 December without a year; this page keeps 2019 based on the posting date and other reports.
+Verified: besides Taiwan News and 1% STYLE, the museum’s own press release (first-hand) was read this time, confirming the Zhongqin pilot, the 34 residents, the two collection works, the venue and the run to 22 March 2020. The release gives the opening date as 21 December without a year; this page keeps 2019 based on the posting date and other reports. On 2026-12-14 a Smile Taiwan (CommonWealth) piece on the Datong edition (2020-09-09) was also read; it says the Street Museum was first launched in Zhongqin Village, Zhongzheng District, at the end of 2019, supporting 2019 for the Zhongqin edition.
 
 ### Sources (original titles and links)
 - 北美館「街事美術館」計畫報導（台灣英文新聞）: https://www.taiwannews.com.tw/zh/news/3848483
 - 街事美術館士林場報導回顧忠勤里先行版（1% STYLE／LINE TODAY，2025-12-19）：佐證北美館街事美術館曾走入中正區忠勤里、以典藏畫作（廖繼春《新公園》、吳承硯《北門》）為起點帶長者回想在地記憶；該文把忠勤里版記為 2019 年: https://today.line.me/tw/v3/article/8n1NryM
 - 北美館「街事美術館」，打造區區「皆是」美術館（臺北市立美術館新聞稿，刊登 2019-12-25 起）：忠勤里先行版、34 位里民、典藏畫作、二二八紀念館展期: https://www.tfam.museum/News/News_page.aspx?id=1345&ddlLang=zh-tw
+- 漫步「街事美術館」，一起戀念大同區（微笑台灣／天下雜誌，2020-09-09）：稱街事美術館「自 2019 年底首次於中正區忠勤里推出」，支持忠勤里先行版為 2019 年: https://smiletaiwan.cw.com.tw/article/3732
 
 ---
 
@@ -415,7 +416,7 @@ Local shops, residents and artists created together, with the artists acting as 
 The report says local merchants, residents and artists took part in creating the work, with the artists acting as "counselors."
 
 ### Takeaways for teaching
-Turning old photos into a board game is a relaxed way to talk about local memory; the artist steps back as a “counsellor” so residents speak for themselves. Both workshop formats can be borrowed for class.
+Turning old photos into a board game is a relaxed way to talk about local memory; the artist steps back as a “counsellor” so residents speak for themselves. Both workshop formats can be borrowed for class. Note: the sources do not detail how much of the work the shop owners and residents actually decided.
 
 ### Techniques
 - The artist steps back to be a “counsellor”, letting residents and shop owners tell their own stories.
@@ -489,7 +490,7 @@ The results exhibition ran from 29 January to 10 February 2025, showing 18 insta
 The report lists a private-kitchen project for women's center clients, herbal healing and a community garden, a community flag made together by residents, and works drawn from the dreams of more than ten residents told in interviews.
 
 ### Takeaways for teaching
-The project uses everyday, ongoing activities such as private kitchens, book and recipe swaps and social prescriptions as the medium, so residents form relationships before there are artworks. For teachers working with communities, it shows an art project can begin with everyday things like eating together and swapping recipes, without talking about making art at first.
+The project uses everyday, ongoing activities such as private kitchens, book and recipe swaps and social prescriptions as the medium, so residents form relationships before there are artworks. For teachers working with communities, it shows an art project can begin with everyday things like eating together and swapping recipes, without talking about making art at first. Note: the sources do not describe residents’ role in deciding the works item by item, and reports differ on when the results exhibition began (opening on 10 January versus running from 29 January).
 
 ### Techniques
 - Use everyday, ongoing activities such as private kitchens and book and recipe swaps so residents build relationships before artworks.
@@ -2784,29 +2785,32 @@ Confirmed: Global Views City, CommonWealth's Smile Taiwan, Yam News and The News
 ## K81 Sanying Community Co-creation Project (New Taipei City Art Museum)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k81.html
 - Status: Pending verification
-- Place and year: The Sanying area of New Taipei (Sanxia as the core field; results shown in the museum's Art Street block), 2024
-- Team / organiser: New Taipei City Government, Dept. of Cultural Affairs / New Taipei City Art Museum
+- Place and year: The Sanying area of New Taipei (Sanxia as the core field; results shown in the museum's Art Street block), From late 2022; visitor count 11 Nov 2023 – 9 Jan 2024 (report dated June 2024)
+- Team / organiser: New Taipei City Government, Dept. of Cultural Affairs / New Taipei City Art Museum; participating artists Yeh Yu-han and Lai Yi-chang
 
 ### Summary
-One of the community co-creation projects run around the opening of the New Taipei City Art Museum (opened April 2025). Taking Sanxia as its core field, the project carried out on-the-ground fieldwork and visits in the Sanying community, connecting local resources and building partnerships.
+One of the community co-creation projects of the New Taipei City Art Museum (opened April 2025), run by the New Taipei City Government’s Department of Cultural Affairs. It continues the 2020–2021 “Sanying Community Art Co-creation Residency” and began in late 2022. Taking Sanxia as its core field, the project first carried out on-the-ground fieldwork and visits in the Sanying community, connecting local resources and building partnerships.
 
-Using the rich natural environment around the museum as its theme, it invited artists to lead community residents in a series of co-creation workshops through 'observing, stepping into and embracing nature'.
+Using the rich natural environment around the museum as its theme, it invited two artists to lead community residents in co-creation workshops through “observing, stepping into and embracing nature”, linking local groups such as the Sanying Community University, Chengfu Elementary School, the Sanxia Qingshui Zushi Temple and the Li Mei-shu Memorial Hall, and learning and co-creating on the move. Yeh Yu-han led the stop-motion workshop “Why Are You Here?!” and Lai Yi-chang led the co-creation workshop “Mountain-River-Mountain Project: Yuanshan and Yingge Rock”; together they held 9 sessions (4 workshops and 5 creative-accompaniment sessions), with cumulative participation of 51 and 69 person-times respectively.
 
-The workshop results were shown, with public programmes, in the museum's Art Street space.
+The results were shown in the museum’s ground-floor Art Street: a core exhibition, a local co-creation exhibition and two static displays of works made by artists with the public, plus public programmes and a voting interaction gathering visitors’ ideas on the museum’s development. The report counts 14,296 visits from 11 November 2023 to 9 January 2024.
 
 ### What the sources say
 Per the Cultural Affairs Bureau's report, before the co-creation workshops and curation the project did pre-curatorial research, fieldwork and community visits as a basis; the museum positions itself as a 'museum for all' built on 'participation and co-creation'. (From the official report and the museum's own positioning.)
 
 ### Takeaways for teaching
-This case shows how a museum can go 'into the community first, into the building second': fieldwork and visits to build relationships, then artists leading residents to approach nature through body and observation, then bringing the co-creation back into the museum. The transferable line is 'fieldwork → relationships → co-creation → display'. A caution: it rests mainly on the official report, with little independent coverage, and residents' decision-making power over themes and curation is barely documented, so it is marked 'to be verified'.
+This case shows how a museum can go “into the community first, into the building second”: fieldwork and visits to build relationships, then linking local groups such as a community university, a school, a temple and a memorial hall, with two artists leading residents to learn and make on the move, and finally bringing the co-creation back into the museum. The transferable line is “fieldwork → relationships → co-creation → display”. A caution: it rests mainly on the Cultural Affairs Bureau’s official report with little independent coverage; the report does not say whether residents took part in choosing themes, and the sessions led by the two artists drew cumulative participation of only 51 and 69 person-times, so it is marked “to be verified”.
 
 ### Techniques
 - Do fieldwork and community visits to build partnerships first, before starting co-creation, rather than jumping straight to workshops.
 - Use 'observe, step in, embrace nature' as the method, letting residents approach the local environment through body and senses before making work.
 - Bring the community co-creation results back into the museum space, connecting community and institution.
+- Invite a local guide and walk the sites such as Yuanshan and Yingge Rock, then return to the museum to make work (learning and co-creating on the move).
+- Run stop-motion and co-creation workshops, and add separate “creative accompaniment” sessions to help participants finish their works.
+- Add a voting interaction in the show to gather visitors’ ideas on the museum’s future.
 
 ### Verification note
-To be verified: the project is directly documented in the New Taipei City Cultural Affairs Bureau's official report (June 2024); CommonWealth reports the museum's 'participation and co-creation' positioning but not this project specifically, so independent corroboration is not yet enough. Marked 'to be verified' pending a second independent source reporting on this project directly.
+To be verified: the project is directly documented in the New Taipei City Cultural Affairs Bureau’s official report (June 2024), whose details (the two artists, sessions and participation, partner groups, visitor statistics) were re-read on 2026-12-14; CommonWealth reports the museum’s “participation and co-creation” positioning but not this project specifically, so independent corroboration is not yet enough. It stays “to be verified” pending a second independent source reporting on this project directly.
 
 ### Sources (original titles and links)
 - 新北市美術館三鶯社區共創計畫 成果報告（新北市政府文化局，113 年 6 月）: https://www.culture.ntpc.gov.tw/files/file_pool/1/0o235327181649197989/%e6%96%b0%e5%8c%97%e5%b8%82%e7%be%8e%e8%a1%93%e9%a4%a8%e4%b8%89%e9%b6%af%e7%a4%be%e5%8d%80%e5%85%b1%e5%89%b5%e8%a8%88%e7%95%ab%e6%88%90%e6%9e%9c%e5%a0%b1%e5%91%8a.pdf
@@ -4556,26 +4560,36 @@ The borrowable move is 'use one sound concept (white noise) as a metaphor for ho
 
 ## K134 'Sites of Injustice' art exhibition (National Human Rights Museum)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k134.html
-- Status: Pending verification
-- Place and year: National Human Rights Museum (Jing-Mei White Terror Memorial Park, New Taipei; sites of injustice are nationwide), 2017-2018
+- Status: Verified
+- Place and year: National Human Rights Museum (Jing-Mei White Terror Memorial Park, New Taipei; sites of injustice are nationwide), 2020 (17 January – end of April)
 - Team / organiser: National Human Rights Museum (Ministry of Culture; then-director Chen Chun-hung); artists and the public invited to create on the 'sites of injustice' theme (e.g. Shih Yi-jung's 'Chocolate of Injustice', Wang He-luo's board game 'New Life')
 
 ### Summary
-After the 2017 Act on Promoting Transitional Justice, the National Human Rights Museum listed 45 White Terror 'sites of injustice' and invited artists and the public to create and exhibit on the theme, re-presenting the historical sites of systematic state harm. Works included Shih Yi-jung's 'Chocolate of Injustice' (100%-cocoa pieces shaped and placed on a map so viewers locate the sites as they eat, tasting the bitterness) and Wang He-luo's board game 'New Life' (entering the wounds through play and role-play).
+After the 2017 Act on Promoting Transitional Justice, the National Human Rights Museum listed 45 White Terror-era “sites of injustice” (such as the Taipei Higashi Honganji site, the Miaoli Democratic Martyrs Park and the Kaohsiung Fengshan Guest House). From 17 January to the end of April 2020 it staged “Please Walk With Me: A Model Exhibition on Promoting the Spatial History of Sites of Injustice”, using art to re-present the places where the state systematically harmed human rights and to turn this difficult history into public memory.
+
+The show was made up of 12 selected groups of young creators from advertising and marketing, film and media, public education and the visual arts, each taking sites of injustice as their theme. Shih Yi-jung and Liu Ssu-hui’s “Chocolate of Injustice” shaves pieces of 100%-cocoa chocolate into different shapes and sticks them on a map, so visitors locate the sites as they eat and taste the bitterness of political victims’ dark years. Wang He-luo and Ying Yuan-yi’s “New Life” is a board game in which players roll dice and play victims, seeing the historical wounds through play and interaction; the name comes from what the government called political prisoners in the 1950s, the characters are built on the life stories of eight victims, and the verdict texts come from real cases.
+
+At the opening, judges chose three teams from the twelve (“Chocolate of Injustice”, “Missing Person Notice” and “New Life”) to win trips to Seoul, Jeju and Hanoi to visit sites of injustice there. Museum director Chen Chun-hung said transitional justice is not only about restoring the truth and assigning blame but also a movement of cultural reflection; the museum also said it plans to develop “New Life” into a teaching aid for frontline teachers.
 
 ### What the sources say
 Director Chen Chun-hung said making this past a piece of public memory for Taiwan's future is vital work.
 
 ### Takeaways for teaching
-The borrowable move is 'approach a heavy history through edible, playable, interactive forms' - a chocolate map and a board game let visitors learn the sites of injustice with the body and through play. Note: currently one source; the exhibition's exact title, venue and dates are to be confirmed.
+The borrowable move is “approach a heavy history through edible, playable, interactive forms”: a chocolate map and a board game let visitors learn the sites of injustice with the body and through play, rather than only reading wall labels. Note: the works come from selected young creators, not from community co-creation, and the sources do not state the exhibition’s exact venue.
 
 ### Techniques
-- Take the nationwide 'sites of injustice' as the theme, inviting artists and the public to create and re-present the historical sites.
+- Select young creators from different fields to each take the nationwide sites of injustice as their theme and re-present the historical places.
 - Use an edible chocolate map so visitors locate the sites of injustice as they eat, tasting the bitterness.
 - Use a board game and role-play so the public enters the White Terror's wounds interactively.
+- Build the board game’s characters on the life stories of eight victims and use real verdict texts, so players roll dice and feel having no control over life and death.
+
+### Verification note
+Verified: three different outlets — PTS News (2020-01-17), SET News (2020-01-18, on the opening press conference) and the Central News Agency (2020-09-13, a feature on the board game “New Life”) — corroborate the organiser (the National Human Rights Museum), director Chen Chun-hung, and the two works “Chocolate of Injustice” (Shih Yi-jung, Liu Ssu-hui) and “New Life” (Wang He-luo, Ying Yuan-yi), and fix the exhibition at 17 January to the end of April 2020 (the previously recorded 2017–2018 was the year the Act passed and has been corrected). Caveats: SET News credits its photos to CNA, so whether its text draws on a museum press release cannot be confirmed; none of the three gives the venue’s address, and the museum’s own page was not read this time, so the venue field still shows the Jing-Mei park provisionally.
 
 ### Sources (original titles and links)
 - 『不義遺址』史蹟點 人權博物館認列45處（公視新聞網）：2017 促轉條例後認列台北東本願寺、苗栗民主英烈公園、高雄鳳山招待所等 45 處不義遺址、邀民眾以藝術形式再現、施懿容《不義巧克力》巧克力地圖、王河洛《新生》桌遊、館長陳俊宏: https://news.pts.org.tw/article/463335
+- 不義遺址空間歷史示範展開幕報導（三立新聞網，2020-01-18）：展名「請你跟我走一趟→不義遺址空間歷史推廣企劃示範展」、2020 年 1/17 起至 4 月底、12 組年輕世代創作者、3 組獲獎、館長陳俊宏；圖片來自中央社，文字是否取自館方新聞稿無法確認: https://www.setn.com/news/674720
+- 桌遊《新生》報導（中央社，鄭景雯，2020-09-13）：王河洛、應元宜 2019 年參加國家人權博物館「不義遺址空間歷史推廣徵件企畫」，以桌遊為成果、命名取自 1950 年代政治犯稱呼、判決書取自真實案例、館方擬開發為教具: https://www.cna.com.tw/culture/article/20200913w003
 
 ---
 
@@ -4586,7 +4600,11 @@ The borrowable move is 'approach a heavy history through edible, playable, inter
 - Team / organiser: Tongdang Theatre (director Chiu An-chen); 2017, written by Chan Chieh, directed by Tai Chun-fang, performed by Chiu An-chen
 
 ### Summary
-A 2017 work by Tongdang Theatre, written by Chan Chieh and directed by Tai Chun-fang, performed by Chiu An-chen, combining glove puppetry and joss-paper craft to treat the distortion and rupture of human bonds under the White Terror; nominated for a Taishin Arts Award. Framed as a wake, a man newly bereaved of his father slips into a magical weave of dream and reality as memories surface through cut-paper light and classic puppet plays. Rather than denouncing the regime directly, it asks after the distortion of feeling and the possibility of (self-)reconciliation.
+“The White Storyteller” is a work by Tongdang Theatre, written by Chan Chieh and directed by Tai Chun-fang, with troupe head Chiu An-chen performing. It premiered in October 2017 at the Experimental Theatre of the National Theater, combining glove puppetry and joss-paper craft to treat the distortion, tangle and rupture of human bonds under the White Terror, and was nominated for a Taishin Arts Award (the troupe’s publicity says it was a finalist for the 16th Taishin Arts Award in the performing arts category).
+
+The story is framed as a wake: a middle-aged man who has just lost his father makes joss-paper replicas of things his father never owned in life and, in the weariness of waiting for the spirit to return on the seventh day, slips into a magical weave of dream and reality, past and present. Memories of time with his father surface one by one through ornate cut-paper light and shadow and classic glove-puppet plays. In the black-box theatre, set design by Lin Shih-lun and cut-paper works by British artist Tim Budden turn a small space into varied narrative spaces; publicity material adds that a farewell letter arriving more than thirty years late cracks open the mystery of the protagonist’s origins.
+
+The play avoids directly denouncing the authoritarian system and instead asks about the distortion of feeling under the White Terror and the possibility of (at least self-)reconciliation, which, as Transitional Justice Commission member Peng Jen-yu wrote, more sharply reveals the core of its terror. It has since been revived: Chiu An-chen performed it from the 2017 premiere to the 2024 touring version, there was a staged reading at National Yang Ming Chiao Tung University in October 2025, and in June 2026 actor Mo Tzu-yi took over, playing seven roles, at the Blue Box of the Taipei Performing Arts Center. Tongdang has continued with White Terror and human-rights themes, such as “Gray Boy” (2023, based on the life of victim Feng Feng).
 
 ### What the sources say
 Transitional Justice Commission member Peng Jen-yu wrote that the work avoids directly denouncing the authoritarian system and instead treats the distortion of human bonds under the White Terror, which more sharply reveals the core of its terror.
@@ -4598,10 +4616,18 @@ The borrowable move is 'portray the White Terror through the distortion of famil
 - Combine glove puppetry and joss-paper craft to portray family and feeling under the White Terror.
 - Use a magical frame weaving a wake, dream and reality so fragments of historical memory surface one by one.
 - Avoid directly denouncing the regime, foregrounding the core of the terror through the distortion of human bonds.
+- Use cut-paper works and set design to open up varied narrative spaces within a small black box.
+- Leave room for the actor and the puppeteers to improvise together in every show, and build the puppet stage from everyday objects.
+
+### Verification note
+Still unverified (re-checked 2026-12-14): the core facts (2017 premiere, writer Chan Chieh, director Tai Chun-fang, Chiu An-chen performing, glove puppetry and joss-paper craft, a Taishin Arts Award nomination) are corroborated by The News Lens (a review by Peng Jen-yu) and PAR Performing Arts Review. This time the venue pages of the Taipei Performing Arts Center and the NYCU Arts Center, and an essay by the playwright, were also read, but these are first-party material from presenters or the creators and do not count as independent corroboration. The Peng review carries a note that it is published with the authorisation of the Taichung National Theater, and PAR belongs to the National Performing Arts Center, so the two may come from one institutional system and their independence remains doubtful; it therefore stays unverified. A third-party review from outside that system, or the Taishin Arts Award foundation’s own finalist or nominee page (only the 16th award’s winners page was read), would allow an upgrade.
 
 ### Sources (original titles and links)
 - 《白色說書人》：避開對威權體制的直接控訴、處理白色恐怖下情感關係的扭曲（The News Lens 關鍵評論網，彭仁郁）：守靈夜、紙紮、布袋戲、一人多角獨白: https://www.thenewslens.com/article/125913
 - 同黨劇團《灰男孩》報導（PAR 表演藝術評論台／國家表演藝術中心）：述 2017《白色說書人》結合布袋戲並獲台新藝術獎提名、編劇詹傑、導演戴君芳: https://par.npac-ntch.org/tw/article/tag/11912
+- 2026 北藝嚴選：同黨劇團《白色說書人》（臺北表演藝術中心節目頁，OPENTIX）：2017 年國家戲劇院實驗劇場首演、編劇詹傑、導演戴君芳、邱安忱 2017–2024 皆主演、2026 年版莫子儀一人分飾七角、入圍第 16 屆台新藝術獎年度表演藝術獎（演出主辦方宣傳資料，不計獨立佐證）: https://www.opentix.life/event/2001477038493990913
+- 同黨劇團《白色說書人》讀劇（陽明交通大學藝文中心活動頁，2025-10-08）：編劇詹傑、2017 年 10 月於台北實驗劇場首演（英文簡介）（主辦單位頁面，不計獨立佐證）: https://arts.nycu.edu.tw/the-party-theatre-group/
+- 《白色說書人與微塵望鄉》專題（關鍵評論網，時報出版提供）：編劇自述 2017 年在台北國家實驗劇場首演、舞台設計林仕倫、英國藝術家 Tim Budden 剪紙、演員與偶師每場保有靈活互動；頁面並寫入圍第 16 屆台新藝術獎年度表演藝術獎（創作者與出版社第一方資料，不計獨立佐證）: https://www.thenewslens.com/article/154621
 
 ---
 
@@ -4944,14 +4970,14 @@ Verified: the eMuseum exhibition record for Taoyuan, a Mata Taiwan event report,
 
 ## K145 Kuan Hsiao-jung: The Lanyu Report
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k145.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Lanyu Township, Taitung County (settlements of the Tao, also known as the Yami), Photography and writing 1987-1988; Dignity and Humiliation - Border Margins - Lanyu 1987 published 1991
 - Team / organiser: Kuan Hsiao-jung (b. 7 September 1949 on Hainan Island; graduated in applied arts from the National Academy of Arts in 1972; a worker in documentary photography and writing; professor at the Graduate Institute of Studies in Documentary and Film Archiving, Tainan National University of the Arts, 1998-2012)
 
 ### Summary
 The Lanyu Report is Kuan Hsiao-jung's second long-term series, following Bachimen. After finishing 'The Hope and Struggle of Two Percent' he left his job in 1987 and went to Lanyu, beginning the writing and photography of a social survey of the Tao, and ending in 1988. Lanyu's main inhabitants are the Tao, the only island people among Taiwan's indigenous peoples, whose main industries are fishing and farming.
 
-The results appeared as 'The Lanyu Report' in instalments in Ren Jian magazine and drew considerable attention in photographic circles. In 1989 he left his post to edit and enlarge the Lanyu prints, and in 1991 published Dignity and Humiliation - Border Margins - Lanyu 1987. The work is regarded as one of the milestones of Taiwanese documentary photography, and it also left another layer of record and reading for Lanyu's anti-nuclear question, the storage of nuclear waste.
+The results appeared as 'The Lanyu Report' in instalments in Ren Jian magazine and drew considerable attention in photographic circles. In 1989 he left his post to edit and enlarge the Lanyu prints, and in 1991 published Dignity and Humiliation - Border Margins - Lanyu 1987. The work is regarded as one of the milestones of Taiwanese documentary photography, and it also left another layer of record and reading for Lanyu's anti-nuclear question, the storage of nuclear waste. Scholars also use these photographs to discuss the ethics of documentary photography: Chen Chia-chi’s master’s thesis asks how a non-indigenous photographer intervenes among and represents the Tao, and Kuo Li-hsin’s paper notes that Kuan was at once an intervening participant in Lanyu’s anti-nuclear movement and a detached recorder.
 
 Kuan later extended the Lanyu and indigenous material into the documentary films Why Don't We Sing and Border Margins: Humans on an Island, 1997. He has worked at length on social survey reports about the history and present of Taiwan's indigenous peoples, and taught at the Graduate Institute of Studies in Documentary and Film Archiving at Tainan National University of the Arts from 1998 to 2012.
 
@@ -4959,20 +4985,24 @@ Kuan later extended the Lanyu and indigenous material into the documentary films
 No full artist's statement on this series appears in the sources. What can be confirmed: he states that after leaving his job in 1987 he went to Lanyu and began the writing and photography of 'The Lanyu Report', finished in 1988, and edited and enlarged the prints in 1989; he also states that he has worked at length on social survey reports about the history and present of Taiwan's indigenous peoples.
 
 ### Takeaways for teaching
-Suits a unit where indigenous rights meet environmental justice, for discussing how a question like nuclear waste storage gets recorded over the long term. A caution for teaching: this is an outsider's survey report, and the anti-nuclear chronology compiled by Lanyu's own young people is another voice; the two should be read together.
+Suits a unit where indigenous rights meet environmental justice, for discussing how a question like nuclear waste storage gets recorded over the long term. A caution for teaching: this is an outsider’s survey report, and scholars have discussed the difficulty of a non-indigenous photographer speaking for others; the anti-nuclear chronology compiled by Lanyu’s own young people is another voice, and the two should be read together.
 
 ### Techniques
 - Leave the job and live on Lanyu for over a year, doing writing and photography together as a social survey report.
 - Serialise the material in a magazine, letting single instalments accumulate into one long survey.
 - After fieldwork ends, spend further time editing and printing the photographs, so the book comes out years later.
+- Turn the lens on the tourists’ cameras so the photographer reflects on his own position, and show Tao traditional labour in order to refuse a beautified image of indigenous people.
 
 ### Verification note
-Awaiting verification: the core facts of this series - going to Lanyu in 1987-1988 for a social survey of the Tao, serialising 'The Lanyu Report' in Ren Jian magazine, and editing and enlarging the prints in 1989 - come mainly from an author biography supplied by the publisher, reproduced verbatim on Douban, Pubu, Kobo, Mata Taiwan and a forum repost, which this platform treats as a single source. Only the eMuseum exhibition record (which states that Dignity and Humiliation - Border Margins - Lanyu 1987 was published in 1991 and mentions the anti-nuclear question) and the Lanyu section of the Wikipedia entry can currently be treated as independent. To be reviewed for upgrade once one further independent and readable source is added, such as material from the National Center of Photography and Images or Tainan National University of the Arts, a publisher's book page, an exhibition or collection record, or an academic paper. Open points: three volumes or one title; the years and producers of the two films are unconfirmed.
+Verified: the core facts of this series previously rested mainly on an author biography supplied by the publisher (reproduced on many sites and treated as one source), the eMuseum record and Wikipedia. This time two independent academic sources were also read (abstract pages and bibliography only, not the full texts): Chen Chia-chi’s master’s thesis (Institute of Art Studies, National Cheng Kung University, 2002), which takes Kuan’s late-1980s photographs on Lanyu as its subject, and Kuo Li-hsin’s “The Sentimentalizing and Politicizing of Humanist Photography” (Router: A Journal of Cultural Studies, no. 6, 2008), which reads Dignity and Humiliation - Border Margins - Lanyu against Wang Hsin’s Lanyu, Goodbye and calls Kuan both an intervening participant in the anti-nuclear movement and a detached recorder. They agree with the existing sources on the core facts, so the case is upgraded. Still open: (1) publication years and number of volumes — the thesis bibliography lists three Times Publishing volumes (Boat-building 1991, Rebuilding the Main House etc. 1992, Lanyu 1987 in 1994), which differs from this page’s wording that the Lanyu 1987 volume was published in 1991; the page text is left unchanged pending the user’s judgement; (2) the years and producers of the two documentaries remain unconfirmed.
 
 ### Sources (original titles and links)
 - 關曉榮八尺門原住民生活紀實攝影展（2014-02-19 至 03-16，桃園文化局桃園館第一展覽室；展覽資料庫 eMuseum）: https://www.emuseum.com.tw/exhibitions/G300_AE_000653
 - 關曉榮（維基百科）: https://zh.wikipedia.org/zh-hant/%E9%97%9C%E6%9B%89%E6%A6%AE
 - 【Mata 活動報】關曉榮八尺門攝影特展──再現台灣 2% 的希望與奮鬥（Mata Taiwan）: https://www.matataiwan.com/2014/02/23/the-struggle-to-living-of-the-two-percent/
+- 陳佳琦〈再現他者與反思自我的焦慮——關曉榮的蘭嶼攝影〉（碩士論文，成功大學藝術研究所，2002）：讀到摘要與書目；以關曉榮八〇年代末在蘭嶼的攝影為研究對象，書目列時報出版《尊嚴與屈辱‧國境邊陲——蘭嶼》造舟（1991）、主屋重建等（1992）、1987（1994）及 1987–1988 年《人間》雜誌蘭嶼報導: https://thesis.lib.ncku.edu.tw/thesis/detail/3abea4f759e65d939a6bb0277f1b57ed
+- 郭力昕〈人道主義攝影的感性化與政治化：閱讀1980年代關於蘭嶼的兩部紀實攝影經典〉（《文化研究》第 6 期，2008，陽明交大機構典藏）：讀到摘要頁；稱關曉榮《尊嚴與屈辱：國境邊陲．蘭嶼》同時是蘭嶼反核運動介入者與抽離紀錄者: https://ir.lib.nycu.edu.tw/handle/11536/157506
+- A Marginalized Territory In Lanyu (1987)（Invisible Photographer Asia，作品展示與作者簡介頁）：稱關曉榮 1987 年整年待在蘭嶼；簡介式文字、疑由攝影師提供，屬第一方補充，不計獨立佐證: https://invisiblephotographer.asia/?p=31388
 
 ---
 
@@ -6235,7 +6265,7 @@ Environment, community; fuses action (a cleanup) with creation.
 
 ## Teaching method: Field walks, maps & perception archives
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/walk.html
-- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126
+- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126, K81
 
 Take participants on a field walk and gather their observations with maps, worksheets or a stamp-and-file system.
 
@@ -6252,7 +6282,7 @@ Getting to know a place, urban change; good for families and students.
 
 ## Teaching method: Found documents & artefacts as provocation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/document.html
-- Cases using this method: K10, K37, K39, K59, K64, K110, K11
+- Cases using this method: K10, K37, K39, K59, K64, K110, K11, K134
 
 Start from a real historical document, collection or artefact, letting the big question grow from a concrete object rather than a teacher-set topic.
 

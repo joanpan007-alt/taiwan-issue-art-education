@@ -10,7 +10,7 @@
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：144 筆案例、93 條名詞、13 種教學方法，約 708 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：144 筆案例、93 條名詞、13 種教學方法，約 717 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -101,7 +101,7 @@
 - [星濱山共創工作室](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k78.html)：基隆・2017 成立
 - [安魂工作隊：規訓的星系──戰後外省「離散」及「鎮壓」史調查創作計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k79.html)：台北・2019
 - [2025 基隆潮藝術（第 10 屆）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k80.html)：基隆・2025（9/26–10/26）
-- [新北市美術館 三鶯社區共創計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k81.html)：新北・2024（113 年）
+- [新北市美術館 三鶯社區共創計畫](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k81.html)：新北・2022 年底起；成果展觀展統計 2023/11/11–2024/1/9（成果報告 2024 年 6 月）
 - [2025 台北地景公共藝術計畫「浮島光景」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k82.html)：台北・2025（10/17–11/9）
 - [2024 福爾摩沙北海岸藝術季「濱線測繪」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k83.html)：新北・2024（前導 5 月起；9/28 開幕–10/20，部分延至 11/20）
 - [2026 福爾摩沙北海岸藝術季「潮歌—光火共舞」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k84.html)：新北・2026（7/18–9/27）
@@ -154,7 +154,7 @@
 - [二二八共生音樂節](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k131.html)：台北・2013 起（每年二二八）
 - [2025 綠島人權藝術季「一四九海浬的時間：對抗遺忘」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k132.html)：台東・2025（5/17–9/21）
 - [白噪音](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k133.html)：台北・2019（8 月）
-- [國家人權博物館「不義遺址」藝術創作展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k134.html)：新北・2017–2018
+- [國家人權博物館「不義遺址」藝術創作展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k134.html)：新北・2020（1/17–4 月底）
 - [白色說書人（同黨劇團）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k135.html)：台北・2017
 - [楊順發《台灣水沒》系列](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k136.html)：嘉義,雲林,台南・2015 起（高美館典藏作品為 2016、2017 年作）
 - [楊順發 紅毛港系列（《家園遊移狀態》《彩庄紅毛港》等）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k137.html)：高雄・2004–2008（《家園遊移狀態》黑白版 2004–2008、彩色版 2006–2008；《彩庄紅毛港》2007）；對紅毛港的關注長達約 30 年
