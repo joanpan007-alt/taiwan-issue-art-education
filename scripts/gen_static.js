@@ -315,4 +315,47 @@ fs.writeFileSync(path.join(docsDir,'llms.txt'),
  +`\n\n## 教學方法\n\n`+methods.map(m=>`- [${(m.zh||{}).n||m.id}](${BASE}/method/${m.id}.html)`).join('\n')+'\n');
 const now=TODAY;
 fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>`  <url><loc>${u}</loc><lastmod>${now}</lastmod></url>`).join('\n')+'\n</urlset>\n');
+
+// ---- 首頁（SPA）的 SEO 強化：對 docs/index.html 做「可重複執行」的注入 ----
+// 每日同步會先用線上平台覆蓋 docs/index.html，再執行本腳本，所以這裡必須是冪等的（用標記區塊，重跑先清掉舊區塊）。
+// 只加 <head> 資料與 #app 內的靜態後備內容；JS 載入後 route() 會以 innerHTML 取代 #app，互動版外觀不變。
+(function injectHome(){
+ const f=path.join(docsDir,'index.html'); if(!fs.existsSync(f))return;
+ let h=fs.readFileSync(f,'utf8');
+ const T_ZH='台灣議題本位藝術與教育平台｜台灣議題藝術實踐案例資料庫';
+ const T_EN='Taiwan Issue-Based Art and Education Platform | Taiwan Issue-based Art Cases';
+ const D_ZH='台灣議題藝術實踐案例資料庫：收錄台灣各地以社會議題為本的社區藝術、社會參與式藝術、公共藝術與藝術教育案例，並整理名詞與藝術教育教學方法。每案附來源與查證狀態。';
+ const strip=(a,b)=>{const i=h.indexOf(a),j=h.indexOf(b);if(i>-1&&j>i)h=h.slice(0,i)+h.slice(j+b.length);};
+ strip('<!--seo-head-start-->','<!--seo-head-end-->');
+ strip('<!--seo-main-start-->','<!--seo-main-end-->');
+ if(!/<\/head>/.test(h)||!/<main id="app" tabindex="-1">\s*<\/main>/.test(h)){console.log('inject home: structure not found, skipped');return;}
+ h=h.replace(/<title>[^<]*<\/title>/g,'').replace(/<meta name="description" content="[^"]*">/g,'');
+ const ldHome={"@context":"https://schema.org","@graph":[
+  {"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":BASE+'/',"inLanguage":["zh-Hant","en"]},
+  {"@type":"Dataset","name":SITE+'（案例、名詞與教學方法資料集）',"description":D_ZH+'平台自行撰寫的內容採 CC BY-SA 4.0；各案例引用的原始報導著作權屬原媒體，不在此授權內。',"url":BASE+'/',"inLanguage":["zh-Hant","en"],"isAccessibleForFree":true,"license":LICENSE_URL,"dateModified":TODAY,
+   "keywords":["台灣議題藝術","藝術實踐","藝術教育","社區藝術","社會參與式藝術","Issue-based art","Taiwan art education"],
+   "distribution":[{"@type":"DataDownload","encodingFormat":"application/json","name":"案例資料 cases.json","contentUrl":"https://raw.githubusercontent.com/joanpan007-alt/taiwan-issue-art-education/main/data/cases.json"},{"@type":"DataDownload","encodingFormat":"text/plain","name":"全文（中文）","contentUrl":BASE+'/llms-full.txt'},{"@type":"DataDownload","encodingFormat":"text/plain","name":"Full text (English)","contentUrl":BASE+'/llms-full-en.txt'}]}]};
+ const head='<!--seo-head-start-->'
+  +'<title>'+esc(T_ZH)+'</title><meta name="description" content="'+esc(D_ZH)+'"><link rel="canonical" href="'+BASE+'/">'
+  +'<link rel="alternate" hreflang="zh-Hant" href="'+BASE+'/"><link rel="alternate" hreflang="en" href="'+BASE+'/en/"><link rel="alternate" hreflang="x-default" href="'+BASE+'/">'
+  +'<meta property="og:title" content="'+esc(T_ZH)+'"><meta property="og:description" content="'+esc(D_ZH)+'"><meta property="og:type" content="website"><meta property="og:site_name" content="'+esc(SITE)+'"><meta property="og:url" content="'+BASE+'/">'
+  +ld(ldHome)+'<!--seo-head-end-->';
+ h=h.replace('</head>',()=>head+'</head>');
+ // JS 會在每次渲染把 document.title 改回短站名；改成與 <head> 一致的較完整標題，讓執行 JS 的爬蟲也看到
+ const oldT='document.title=lang==="en"?"Taiwan Issue-Based Art and Education Platform":"台灣議題本位藝術與教育平台"';
+ if(h.includes(oldT))h=h.replace(oldT,()=>'document.title=lang==="en"?"'+T_EN+'":"'+T_ZH+'"');
+ const li=(u,t,d)=>'<li><a href="'+u+'">'+esc(t)+'</a>'+(d?' <span>'+esc(d)+'</span>':'')+'</li>';
+ const main='<!--seo-main-start--><h1>'+esc(SITE)+'</h1>'
+  +'<p>台灣議題藝術實踐案例資料庫：以社會議題為入口，收錄台灣各地的社區藝術、社會參與式藝術、公共藝術與藝術教育案例，並整理相關名詞與藝術教育的教學方法。目前共 '+cases.length+' 筆案例、'+terms.length+' 條名詞、'+methods.length+' 種教學方法。案例簡介由 AI 自公開報導整理、經人工審核，每案附原始來源與查證狀態（已查證／待查證）。</p>'
+  +'<p>資料更新日：'+TODAY+'（平台同步日）。內容授權：平台自行撰寫的內容採 <a href="'+LICENSE_URL+'">CC BY-SA 4.0</a>；案例引用的原始報導不在此授權範圍。</p>'
+  +'<h2>入口</h2><ul>'
+  +li(BASE+'/cases.html','案例資料庫（全部案例列表）')+li(BASE+'/glossary.html','名詞解釋')+li(BASE+'/methods.html','教學方法')
+  +li(BASE+'/en/','English: Issue-based Art and Education in Taiwan')+li(BASE+'/llms.txt','llms.txt（給 AI 的資源索引）')+li(BASE+'/llms-full.txt','全文純文字（中文）')+li(BASE+'/llms-full-en.txt','Full text (English)')+li(BASE+'/sitemap.xml','網站地圖')
+  +li('https://github.com/joanpan007-alt/taiwan-issue-art-education','GitHub：結構化資料（JSON）')+'</ul>'
+  +'<h2>案例（'+cases.length+'）</h2><ul>'+cases.map(c=>li(BASE+'/case/'+c.id+'.html',c.name,[c.city,c.year].filter(Boolean).join('・'))).join('')+'</ul>'
+  +'<h2>名詞解釋（'+terms.length+'）</h2><ul>'+terms.map(t=>li(BASE+'/term/'+t.id+'.html',t.zh,t.en||'')).join('')+'</ul>'
+  +'<h2>教學方法（'+methods.length+'）</h2><ul>'+methods.map(m=>li(BASE+'/method/'+m.id+'.html',(m.zh||{}).n||m.id,'')).join('')+'</ul><!--seo-main-end-->';
+ h=h.replace(/<main id="app" tabindex="-1">\s*<\/main>/,()=>'<main id="app" tabindex="-1">'+main+'</main>');
+ fs.writeFileSync(f,h);console.log('inject home: ok');
+})();
 console.log('gen_static: cases',cases.length,'terms',terms.length,'methods',methods.length,'| total urls',urls.length,'-> '+docsDir);
