@@ -167,6 +167,24 @@
 - [關曉榮《八尺門》──百分之二的希望與掙扎](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k144.html)：基隆・1984 起進入現場；1985 年底發表；2013 年出版專書；2014 年展出
 - [關曉榮《蘭嶼報告》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k145.html)：台東・1987–1988 進行攝影與文字工作；1991 年出版《尊嚴與屈辱‧國境邊陲‧蘭嶼1987》
 
+## 社會議題
+
+- [地方記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/local-memory.html)：69 筆案例
+- [環境](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/environment.html)：51 筆案例
+- [都市發展](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/urban-development.html)：25 筆案例
+- [海洋](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/ocean.html)：23 筆案例
+- [勞動與人權](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/labor-human-rights.html)：20 筆案例
+- [原住民族文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/indigenous-cultures.html)：20 筆案例
+- [教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/education.html)：17 筆案例
+- [身分與歷史記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/identity-historical-memory.html)：11 筆案例
+- [威權歷史與轉型正義](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/transitional-justice.html)：11 筆案例
+- [移民](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/migration.html)：9 筆案例
+- [社宅與居住](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/social-housing.html)：9 筆案例
+- [災害與創傷](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/disaster-trauma.html)：7 筆案例
+- [客家文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/hakka-culture.html)：6 筆案例
+- [生命與成長](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/life-growth.html)：6 筆案例
+- [性別](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/gender.html)：5 筆案例
+
 ## 名詞解釋
 
 - [議題本位藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html)：定義：以一個具體的社會議題為出發點與核心的藝術創作或計畫，用議題（而非風格或媒材）來界定作品。
