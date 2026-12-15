@@ -79,7 +79,6 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 
 function shell(title,desc,canonical,bodyHtml,jsonld){
 return `<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow"><meta name="googlebot" content="noindex,follow">
 ${FAVICONS}
 <link rel="alternate" type="text/plain" href="${BASE}/llms-full.txt" title="全部內容（純文字）">
 ${jsonld?ld(jsonld):''}
@@ -232,7 +231,6 @@ fs.writeFileSync(path.join(docsDir,'methods.html'),methodsIndex());urls.push(BAS
 // ---- English landing page /en/ ----
 function enShell(title,desc,canonical,body){
 return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow"><meta name="googlebot" content="noindex,follow">
 ${FAVICONS}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(canonical)}">
@@ -353,8 +351,7 @@ fs.writeFileSync(path.join(docsDir,'llms.txt'),
  +`\n\n## 名詞解釋\n\n`+terms.map(t=>`- [${t.zh}](${BASE}/term/${t.id}.html)：${trunc(t.short||'',60)}`).join('\n')
  +`\n\n## 教學方法\n\n`+methods.map(m=>`- [${(m.zh||{}).n||m.id}](${BASE}/method/${m.id}.html)`).join('\n')+'\n');
 const now=TODAY;
-// 靜態案例／名詞／方法頁已設 noindex，不列入 sitemap；sitemap 只提交首頁（唯一要被搜尋收錄的頁）。
-fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[BASE+'/'].map(u=>`  <url><loc>${u}</loc><lastmod>${lmFor(u)}</lastmod></url>`).join('\n')+'\n</urlset>\n');
+fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>`  <url><loc>${u}</loc><lastmod>${lmFor(u)}</lastmod></url>`).join('\n')+'\n</urlset>\n');
 
 // ---- 首頁（SPA）的 SEO 強化：對 docs/index.html 做「可重複執行」的注入 ----
 // 每日同步會先用線上平台覆蓋 docs/index.html，再執行本腳本，所以這裡必須是冪等的（用標記區塊，重跑先清掉舊區塊）。
