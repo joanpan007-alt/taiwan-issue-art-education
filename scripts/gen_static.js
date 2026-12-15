@@ -12,7 +12,7 @@ const LICENSE_URL='https://creativecommons.org/licenses/by-sa/4.0/';
 const trunc=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s;};
 // JSON-LD：把 < 轉義，避免內容中的 </script> 破壞頁面
 function ld(o){return '<script type="application/ld+json">'+JSON.stringify(o).replace(/</g,'\\u003c')+'</script>';}
-const WEBSITE={"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":ROOT};
+const WEBSITE={"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術平台","台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":ROOT};
 function crumbs(items){return {"@type":"BreadcrumbList","itemListElement":items.map((it,i)=>({"@type":"ListItem","position":i+1,"name":it[0],"item":it[1]}))};}
 // favicon（root-absolute 路徑，任何深度的頁面都正確；檔案放在 docs/ 根層，生成器不會清掉）
 const FAVICONS='<link rel="icon" href="/taiwan-issue-art-education/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/taiwan-issue-art-education/favicon.svg"><link rel="apple-touch-icon" href="/taiwan-issue-art-education/apple-touch-icon.png">';
@@ -459,7 +459,7 @@ fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding=
  if(!/<\/head>/.test(h)||!/<main id="app" tabindex="-1">\s*<\/main>/.test(h)){console.log('inject home: structure not found, skipped');return;}
  h=h.replace(/<title>[^<]*<\/title>/g,'').replace(/<meta name="description" content="[^"]*">/g,'');
  const ldHome={"@context":"https://schema.org","@graph":[
-  {"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":BASE+'/',"inLanguage":["zh-Hant","en"]},
+  {"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術平台","台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":BASE+'/',"inLanguage":["zh-Hant","en"]},
   {"@type":"Dataset","name":SITE+'（案例、名詞與教學方法資料集）',"description":D_ZH+'平台自行撰寫的內容採 CC BY-SA 4.0；各案例引用的原始報導著作權屬原媒體，不在此授權內。',"url":BASE+'/',"inLanguage":["zh-Hant","en"],"isAccessibleForFree":true,"license":LICENSE_URL,"dateModified":maxLM(),
    "keywords":["台灣議題藝術","藝術實踐","藝術教育","社區藝術","社會參與式藝術","Issue-based art","Taiwan art education"],
    "distribution":[{"@type":"DataDownload","encodingFormat":"application/json","name":"案例資料 cases.json","contentUrl":"https://raw.githubusercontent.com/joanpan007-alt/taiwan-issue-art-education/main/data/cases.json"},{"@type":"DataDownload","encodingFormat":"text/plain","name":"全文（中文）","contentUrl":BASE+'/llms-full.txt'},{"@type":"DataDownload","encodingFormat":"text/plain","name":"Full text (English)","contentUrl":BASE+'/llms-full-en.txt'}]}]};
