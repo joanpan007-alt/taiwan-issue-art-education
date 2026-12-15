@@ -102,6 +102,8 @@ p{margin:.6em 0}ul,ol{padding-left:1.3em}li{margin:.35em 0}
 .cite{background:var(--accent-soft);border-radius:10px;padding:2px 16px 8px;margin-top:26px}.cite h2{border-top:none;padding-top:14px;margin-top:0}.cite p{word-break:break-all;font-size:14px}.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:9px 18px;border-radius:9px;text-decoration:none;margin-top:12px;font-weight:500}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}`;
 
+// 標題附英文名：中文名已含該英文、或合計過長（>34 字）時省略，避免標題被搜尋結果截斷
+const withEn=(zh,e)=>{if(!e)return '';const a=String(zh).toLowerCase(),b=String(e).toLowerCase();if(a.indexOf(b)>=0)return '';return (zh.length+e.length>34)?'':'（'+e+'）';};
 const OG_IMG=BASE+'/og-image.png';
 const ogExtra=(title,desc,url,loc,alt)=>`<meta property="og:url" content="${esc(url)}"><meta property="og:locale" content="${loc}"><meta property="og:image" content="${OG_IMG}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(alt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${OG_IMG}">`;
 const MONTH_EN=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -206,7 +208,8 @@ ${cite(t.zh,t.en,BASE+'/term/'+t.id+'.html',LM['term:'+t.id])}
   {"@type":"DefinedTerm","name":t.zh,"alternateName":t.en||undefined,"description":t.short||t.zh,"url":BASE+'/term/'+t.id+'.html',"dateModified":LM['term:'+t.id],"inLanguage":"zh-Hant","license":LICENSE_URL,
    "inDefinedTermSet":{"@type":"DefinedTermSet","name":"名詞解釋","url":BASE+'/glossary.html'},"isPartOf":WEBSITE},
   crumbs([['首頁',BASE+'/'],['名詞解釋',BASE+'/glossary.html'],[t.zh,BASE+'/term/'+t.id+'.html']])]};
- return shell(t.zh, t.short||t.zh, BASE+'/term/'+t.id+'.html', body, jsonld);
+ const tTitle=t.zh+withEn(t.zh,t.en)+'：定義'+((t.cases||[]).some(id=>caseById[id])?'與台灣案例':'');
+ return shell(tTitle, t.short||t.zh, BASE+'/term/'+t.id+'.html', body, jsonld);
 }
 function methodPage(m){
  const zh=m.zh||{}, en=m.en||{};
@@ -232,7 +235,8 @@ ${cite(zh.n||m.id,en.n,BASE+'/method/'+m.id+'.html',LM['method:'+m.id])}
   {"@type":"HowTo","name":zh.n||m.id,"alternateName":en.n||undefined,"description":zh.def||zh.n||m.id,"url":BASE+'/method/'+m.id+'.html',"dateModified":LM['method:'+m.id],"inLanguage":"zh-Hant","license":LICENSE_URL,
    "step":(zh.how||[]).map((h,i)=>({"@type":"HowToStep","position":i+1,"text":h})),"isPartOf":WEBSITE},
   crumbs([['首頁',BASE+'/'],['教學方法',BASE+'/methods.html'],[zh.n||m.id,BASE+'/method/'+m.id+'.html']])]};
- return shell(zh.n||m.id, firstSentence(zh.def)||zh.n||m.id, BASE+'/method/'+m.id+'.html', body, jsonld);
+ const mTitle=(zh.n||m.id)+withEn(zh.n||m.id,en.n)+((zh.n||'').indexOf('：')>=0?' — ':'：')+((zh.how||[]).length?'帶領方式':'教學方法')+((m.cases||[]).some(id=>caseById[id])?'與台灣案例':'');
+ return shell(mTitle, firstSentence(zh.def)||zh.n||m.id, BASE+'/method/'+m.id+'.html', body, jsonld);
 }
 function indexLd(name,url,items){
  return {"@context":"https://schema.org","@graph":[
