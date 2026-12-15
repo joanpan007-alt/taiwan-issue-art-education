@@ -37,6 +37,17 @@ const maxLM=kind=>Object.keys(LM).filter(k=>!kind||k.indexOf(kind+':')===0).map(
 function lmFor(u){const r=u.slice(BASE.length);let x;if((x=r.match(/^\/(case|term|method)\/([^.]+)\.html$/)))return LM[x[1]+':'+x[2]]||TPE;if(r==='/cases.html')return maxLM('case');if(r==='/glossary.html')return maxLM('term');if(r==='/methods.html')return maxLM('method');return maxLM();}
 const caseById=Object.fromEntries(cases.map(c=>[c.id,c]));
 const termById=Object.fromEntries(terms.map(t=>[t.id,t]));
+// ---- 雙向內部連結：案例↔名詞↔方法（皆由既有資料推導，不新增資料）----
+const methodById=Object.fromEntries(methods.map(m=>[m.id,m]));
+const caseTerms={}, caseMethods={};
+terms.forEach(t=>(t.cases||[]).forEach(id=>{(caseTerms[id]=caseTerms[id]||[]).push(t.id);}));
+methods.forEach(m=>(m.cases||[]).forEach(id=>{(caseMethods[id]=caseMethods[id]||[]).push(m.id);}));
+const inter=(a,b)=>{const B=new Set(b||[]);return (a||[]).filter(x=>B.has(x)).length;};
+// 名詞↔方法：兩者共同出現的案例數 ≥ 2 才連結（至多 6 個，依共同案例數排序）
+function related(list,srcCases,getCases,minN,max){return list.map(x=>[x,inter(srcCases,getCases(x))]).filter(r=>r[1]>=minN).sort((a,b)=>b[1]-a[1]).slice(0,max).map(r=>r[0]);}
+const termMethods=Object.fromEntries(terms.map(t=>[t.id,related(methods,t.cases,m=>m.cases,2,6).map(m=>m.id)]));
+const methodTerms=Object.fromEntries(methods.map(m=>[m.id,related(terms,m.cases,t=>t.cases,2,8).map(t=>t.id)]));
+const mName=id=>((methodById[id]||{}).zh||{}).n||id;
 const GRP={A:'藝術實踐的類型',B:'創作與研究方法',C:'議題與社會背景',D:'資料與計畫用語'};
 
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
@@ -125,6 +136,8 @@ function casePage(c){
    "isPartOf":WEBSITE,
    "citation":(c.sources||[]).map(s=>({"@type":"CreativeWork","name":trunc(s[0],120),"url":s[1]}))},
   crumbs([['首頁',BASE+'/'],['案例資料庫',BASE+'/cases.html'],[c.name,BASE+'/case/'+c.id+'.html']])]};
+ const relT=(caseTerms[c.id]||[]).filter(id=>termById[id]).map(id=>`<a href="${BASE}/term/${esc(id)}.html">${esc(termById[id].zh)}</a>`).join('');
+ const relM=(caseMethods[c.id]||[]).filter(id=>methodById[id]).map(id=>`<a href="${BASE}/method/${esc(id)}.html">${esc(mName(id))}</a>`).join('');
  const body=`
 <div class="crumb"><a href="${BASE}/cases.html">案例資料庫</a> ／ ${esc(c.id.toUpperCase())}</div>
 <h1>${esc(c.name)}</h1>
@@ -136,6 +149,8 @@ ${c.pedagogicalInsight?`<h2>教育借鏡</h2>${paras(c.pedagogicalInsight)}`:''}
 ${tech?`<h2>操作手法</h2><ul>${tech}</ul>`:''}
 ${c.statusWhy?`<h2>查證說明</h2>${paras(c.statusWhy)}`:''}
 ${src?`<h2>資料來源</h2><ol class="src">${src}</ol>`:''}
+${relT?`<h2>相關名詞</h2><div class="rel">${relT}</div>`:''}
+${relM?`<h2>相關教學方法</h2><div class="rel">${relM}</div>`:''}
 ${enBlock}
 <a class="btn" href="${BASE}/#case-${esc(c.id)}">在完整互動版開啟 →</a>`;
  return shell(c.name, firstSentence(c.summary)||c.name, BASE+'/case/'+c.id+'.html', body, jsonld);
@@ -146,6 +161,7 @@ function termPage(t){
  const src=(t.src||[]).map(k=>S[k]).filter(Boolean).map(s=>`<li><a href="${esc(s[1])}" rel="nofollow">${esc(s[0])}</a>${s[2]?'（官方）':''}</li>`).join('\n');
  const rel=(t.rel||[]).map(id=>termById[id]?`<a href="${BASE}/term/${esc(id)}.html">${esc(termById[id].zh)}</a>`:'').filter(Boolean).join('');
  const cs=(t.cases||[]).map(id=>caseById[id]?`<a href="${BASE}/case/${esc(id)}.html">${esc(caseById[id].name)}</a>`:'').filter(Boolean).join('');
+ const relMt=(termMethods[t.id]||[]).map(id=>`<a href="${BASE}/method/${esc(id)}.html">${esc(mName(id))}</a>`).join('');
  const enLong=Array.isArray(en.long)?en.long.map(p=>`<p>${esc(p)}</p>`).join('\n'):(en.long?paras(en.long):'');
  const body=`
 <div class="crumb"><a href="${BASE}/glossary.html">名詞解釋</a>${t.g&&GRP[t.g]?' ／ '+esc(GRP[t.g]):''}</div>
@@ -155,6 +171,7 @@ ${t.short?`<p class="sub">${esc(t.short)}</p>`:''}
 <h2>說明</h2>${long||'<p>—</p>'}
 ${src?`<h2>學理來源</h2><ol class="src">${src}</ol>`:''}
 ${rel?`<h2>相關名詞</h2><div class="rel">${rel}</div>`:''}
+${relMt?`<h2>相關教學方法</h2><div class="rel">${relMt}</div>`:''}
 ${cs?`<h2>相關案例（${(t.cases||[]).length}）</h2><div class="cases">${cs}</div>`:''}
 ${en.short||enLong?`<div class="en" lang="en"><h2>Definition (English)</h2>${en.short?`<p class="sub">${esc(en.short)}</p>`:''}${enLong}</div>`:''}
 <a class="btn" href="${BASE}/#term-${esc(t.id)}">在完整互動版開啟 →</a>`;
@@ -169,6 +186,7 @@ function methodPage(m){
  const how=(zh.how||[]).map(h=>`<li>${esc(h)}</li>`).join('');
  const enHow=(en.how||[]).map(h=>`<li>${esc(h)}</li>`).join('');
  const cs=(m.cases||[]).map(id=>caseById[id]?`<a href="${BASE}/case/${esc(id)}.html">${esc(caseById[id].name)}</a>`:'').filter(Boolean).join('');
+ const relTm=(methodTerms[m.id]||[]).filter(id=>termById[id]).map(id=>`<a href="${BASE}/term/${esc(id)}.html">${esc(termById[id].zh)}</a>`).join('');
  const body=`
 <div class="crumb"><a href="${BASE}/methods.html">教學方法</a> ／ 方法</div>
 <h1>${esc(zh.n||m.id)}</h1>
@@ -176,6 +194,7 @@ function methodPage(m){
 ${zh.def?`<p class="sub">${esc(zh.def)}</p>`:''}
 ${how?`<h2>怎麼帶</h2><ol>${how}</ol>`:''}
 ${zh.fit?`<h2>適用</h2><p>${esc(zh.fit)}</p>`:''}
+${relTm?`<h2>相關名詞</h2><div class="rel">${relTm}</div>`:''}
 ${cs?`<h2>使用此方法的案例（${(m.cases||[]).length}）</h2><div class="cases">${cs}</div>`:''}
 ${en.n?`<div class="en" lang="en"><h2>Method (English)</h2><p><strong>${esc(en.n)}</strong></p>${en.def?`<p>${esc(en.def)}</p>`:''}${enHow?`<ol>${enHow}</ol>`:''}${en.fit?`<p>${esc(en.fit)}</p>`:''}</div>`:''}
 <a class="btn" href="${BASE}/#methods">在完整互動版開啟 →</a>`;
