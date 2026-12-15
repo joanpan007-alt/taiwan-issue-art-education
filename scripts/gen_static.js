@@ -17,6 +17,7 @@ function crumbs(items){return {"@type":"BreadcrumbList","itemListElement":items.
 // favicon（root-absolute 路徑，任何深度的頁面都正確；檔案放在 docs/ 根層，生成器不會清掉）
 const FAVICONS='<link rel="icon" href="/taiwan-issue-art-education/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/taiwan-issue-art-education/favicon.svg"><link rel="apple-touch-icon" href="/taiwan-issue-art-education/apple-touch-icon.png">';
 function load(name,alt){for(const n of [name,alt].filter(Boolean)){const p=path.join(dataDir,n);if(fs.existsSync(p))return JSON.parse(fs.readFileSync(p,'utf8'));}throw new Error('missing data file: '+name);}
+const UI=(()=>{try{return load('ui_dict.json');}catch(e){return {};}})();
 const cases=load('cases.json'), ce=load('case_en.json'), terms=load('terms.json'), te=load('terms_en.json'), methods=load('methods.json'), S=load('sources.json','s.json');
 const caseById=Object.fromEntries(cases.map(c=>[c.id,c]));
 const termById=Object.fromEntries(terms.map(t=>[t.id,t]));
@@ -82,24 +83,28 @@ function casePage(c){
  const yearIso=/^\d{4}$/.test(String(c.year||''))?String(c.year):(/^\d{4}[–-]\d{4}$/.test(String(c.year||''))?String(c.year).replace(/[–-]/,'/'):null);
  const facts=[['編號',c.id.toUpperCase()],['創作者／團體',c.creator],['地點',[c.city,c.place].filter(Boolean).join('・')],['年份',c.year],['社會議題',J(c.issue)],['藝術形式',J(c.form)],['實踐方式',J(c.practice)],['對象',J(c.audience)||'來源未提及'],['查證狀態',c.status]]
   .filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
+ const tr=a=>arr(a).map(x=>UI[x]||x);
+ const enStatus=c.status==='已查證'?'Verified':'Pending verification';
+ const enFacts=[['Case ID',c.id.toUpperCase()],['Creator / team',e.creator],['Location',[tr(c.city).join(', '),e.place].filter(Boolean).join(' — ')],['Year',e.year],['Social issue',tr(c.issue).join(', ')],['Art form',tr(c.form).join(', ')],['Practice type',tr(c.practice).join(', ')],['Audience',tr(c.audience).join(', ')||'Not stated in the sources'],['Verification status',enStatus]]
+  .filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
  const pv=(n,v)=>v?{"@type":"PropertyValue","name":n,"value":v}:null;
  const st=c.status==='已查證'?`<span class="badge v">已查證</span>`:`<span class="badge p">待查證</span>`;
  const tech=(c.techniques||[]).map(t=>`<li>${esc(t.t)}</li>`).join('\n');
  const src=(c.sources||[]).map(s=>`<li><a href="${esc(s[1])}" rel="nofollow">${esc(s[0])}</a>${s[2]?'（官方）':''}</li>`).join('\n');
  const enTech=(c.techniques||[]).filter(t=>t.te).map(t=>`<li>${esc(t.te)}</li>`).join('\n');
  const enMeta=[e.creator,[e.place,e.year].filter(Boolean).join(', ')].filter(Boolean).join(' — ');
- const enBlock=e.summary?`<div class="en" lang="en"><h2>English</h2><p><strong>${esc(e.name||'')}</strong></p>${enMeta?`<p class="sub">${esc(enMeta)}</p>`:''}<p class="sub">Status: ${c.status==='已查證'?'Verified':'Pending verification'}</p><h3>Summary</h3>${paras(e.summary)}${e.selfDesc?`<h3>What the sources say</h3>${paras(e.selfDesc)}`:''}${e.pedagogicalInsight?`<h3>Takeaways for teaching</h3>${paras(e.pedagogicalInsight)}`:''}${enTech?`<h3>Techniques</h3><ul>${enTech}</ul>`:''}${e.why?`<h3>Verification note</h3>${paras(e.why)}`:''}</div>`:'';
+ const enBlock=e.summary?`<div class="en" lang="en"><h2>English</h2><p><strong>${esc(e.name||'')}</strong></p><dl class="facts">${enFacts}</dl><h3>Summary</h3>${paras(e.summary)}${e.selfDesc?`<h3>What the sources say</h3>${paras(e.selfDesc)}`:''}${e.pedagogicalInsight?`<h3>Takeaways for teaching</h3>${paras(e.pedagogicalInsight)}`:''}${enTech?`<h3>Techniques</h3><ul>${enTech}</ul>`:''}${e.why?`<h3>Verification note</h3>${paras(e.why)}`:''}</div>`:'';
  const jsonld={"@context":"https://schema.org","@graph":[
   {"@type":"CreativeWork","name":c.name,"alternateName":e.name||undefined,"description":firstSentence(c.summary)||c.name,"url":BASE+'/case/'+c.id+'.html',"inLanguage":"zh-Hant","isAccessibleForFree":true,"license":LICENSE_URL,
    "keywords":[...arr(c.issue),...arr(c.form),...arr(c.practice),...arr(c.audience)].join(', ')||undefined,
    "identifier":c.id.toUpperCase(),
    "spatialCoverage":(c.city||c.place)?{"@type":"Place","name":c.place||c.city,"address":{"@type":"PostalAddress","addressRegion":c.city||undefined,"addressCountry":"TW"}}:undefined,
    "temporalCoverage":yearIso||undefined,
-   "about":arr(c.issue).map(x=>({"@type":"DefinedTerm","name":x})),
+   "about":arr(c.issue).map(x=>({"@type":"DefinedTerm","name":x,"alternateName":UI[x]||undefined})),
    "genre":arr(c.form).length?arr(c.form):undefined,
    "audience":arr(c.audience).map(x=>({"@type":"Audience","audienceType":x})),
    "creativeWorkStatus":c.status||undefined,
-   "additionalProperty":[pv('創作者／團體',c.creator),pv('年份（原文）',c.year),pv('實踐方式',J(c.practice)),pv('查證狀態',c.status)].filter(Boolean),
+   "additionalProperty":[pv('創作者／團體 / Creator',c.creator),pv('年份（原文）/ Year (as written)',c.year),pv('實踐方式 / Practice type',J(c.practice)+(tr(c.practice).join(', ')?'（'+tr(c.practice).join(', ')+'）':'')),pv('查證狀態 / Verification status',c.status+'（'+enStatus+'）')].filter(Boolean),
    "isPartOf":WEBSITE,
    "citation":(c.sources||[]).map(s=>({"@type":"CreativeWork","name":trunc(s[0],120),"url":s[1]}))},
   crumbs([['首頁',BASE+'/'],['案例資料庫',BASE+'/cases.html'],[c.name,BASE+'/case/'+c.id+'.html']])]};
