@@ -2234,9 +2234,9 @@ function renderNav(token){
   }).join("");
 }
 function route(token){
-  token=token||"home";current=token;
-  renderNav(token);
-  if(token==="home"){app.innerHTML=viewHome();bindHome();}
+  token=token||"home";current=token;var toIssues=(token==="issues");
+  renderNav(toIssues?"home":token);
+  if(token==="home"||toIssues){app.innerHTML=viewHome();bindHome();}
   else if(token==="directory"){app.innerHTML=viewDirectory();bindDirectory();}
   else if(token.indexOf("case-")===0){app.innerHTML=viewCase(token.slice(5));}
   else if(token==="stories"){app.innerHTML=viewStories();bindStories();}
@@ -2249,6 +2249,7 @@ function route(token){
   else if(token.indexOf("series-")===0){app.innerHTML=viewSeries(token.slice(7));updateSeriesList();}
   else{app.innerHTML=viewNotFound();}
   applyLang();
+  if(toIssues){var ie=document.getElementById("issuedist");if(ie){var gi=function(){ie.scrollIntoView({block:"start"});};gi();setTimeout(gi,60);}}
 }
 function jumpToResults(){
   try{if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();}catch(e){}
