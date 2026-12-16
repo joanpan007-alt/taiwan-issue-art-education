@@ -1,14 +1,14 @@
 {
-  "extracted_at": "2026-12-15T03:24:17.287Z",
-  "platform_version": "1797223550-d352",
+  "extracted_at": "2026-12-16T03:24:43.427Z",
+  "platform_version": "1797387955-a715",
   "source": "線上平台 slug WWMo1NHxCjhQiLoFkzaJmp (UUID eef2679d-2fd9-4781-909a-9514225326a3)",
   "counts": {
-    "cases.json": 144,
+    "cases.json": 150,
     "terms.json": 93,
     "methods.json": 13,
     "series.json": 28,
     "dims.json": 7,
-    "case_en.json": 144,
+    "case_en.json": 150,
     "terms_en.json": 93,
     "sources.json": 133,
     "sources_en.json": 133,

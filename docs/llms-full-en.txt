@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-15
-- Contents: 144 cases, 93 terms, 13 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-16
+- Contents: 150 cases, 93 terms, 13 teaching methods
 
 ---
 
-# Cases (144)
+# Cases (150)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -1429,6 +1429,9 @@ Verified: beyond the C-LAB interview, the international Institute for Public Art
 ### Summary
 Humanity Theater's director Cai Min-ni fell for the Fangyuan coast while surveying the tidal flats for Ke Jin-yuan's documentary 'The Coast' in 2021; in 2022 she proposed the 'Seeing the Tidal Flats' incubation plan and in 2023 founded a community theatre with the local Ren-ai association, making theatre with amateurs across three generations. In 2025 the township office, the troupe and the community launched the 1st 'Chao-Fangyuan: Seeing the Tidal Flats Arts Festival', opening 9 August at Fangyuan Primary School with Ocean Affairs Council funding, built on four themes - walking tours with local co-performance, static shows with community co-creation, a music market with a night party, and eco-theatre on the flats - with community mothers, community-college learners and local students performing on the tidal mud.
 
+### What the sources say
+Tsai Min-ni says that the deepest feeling she has for creating on this land comes from the people of Fangyuan, who weave Fangyuan’s own cultural thread out of the everyday act of treading the mudflat.
+
 ### Takeaways for teaching
 An outside troupe spending years on fieldwork and accompaniment (2022 incubation, 2023 community theatre) before putting amateurs on the tidal flats in 2025 models the slow craft of community theatre - relationship and trust first, then a stage.
 
@@ -1518,7 +1521,7 @@ Verified: the two original reports were from the same media group (UDN) and not 
 
 ## K44 Making the Village Together: Zhongxing New Village Co-scene Action
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k44.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Zhongxing New Village (juan-cun) cultural park, Changhua, 2026 (exhibition May 2–31; art actions May 2, 3, 9, 10)
 - Team / organiser: Changhua County Cultural Affairs Bureau (host); sound artist Wu Hsiu-ming, artist Hsu Chia-chen, with the Muzhiyan team
 
@@ -1541,7 +1544,7 @@ Opening a formerly closed military dependents’ village site as a public space 
 - Hold the activities at the formerly closed village site itself and include parent-child interactive theatre.
 
 ### Verification note
-Pending: the project website (curator and schedule) was read this time, but it is organiser-side material; the earlier bylined reports largely quote the Cultural Affairs Bureau and use county-supplied images, so independent reporting is still missing. The opening date differs: this page says 2 May, the project website says 30 April. (2026-12-10)
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Reservation: the project website (curator and schedule) was read this time, but it is organiser-side material; the earlier bylined reports largely quote the Cultural Affairs Bureau and use county-supplied images, so independent reporting is still missing. The opening date differs: this page says 2 May, the project website says 30 April. (2026-12-10)
 
 ### Sources (original titles and links)
 - 眾人成莊：中興莊共景行動（中央社訊息平台投稿；標示訊息來源：彰化縣政府〔廣告〕；本平台未能直接讀取）: https://www.cna.com.tw/postwrite/chi/432367
@@ -1734,6 +1737,9 @@ Verified: the core facts (an informal settlement saved as a historic settlement,
 
 ### Summary
 Tainan's old city has a 'doing sixteen' coming-of-age rite, which the city's Cultural Affairs Bureau turned into an annual summer youth arts festival. 2024 was the 10th edition and 10th anniversary, themed 'Building Dreams', 29 Jun - 11 Aug at Tainan Cultural Center. Its core Youth Theatre Project, led by Lab Theatre's Lu Yi-hsin, selected 50 students aged 16-18 who, after half a year of three-stage training, collectively devised and ticket-performed the 10th original play 'O'. The edition added visual art for the first time (2024 Tainan New Art Award winner Wu Jian-xing) and a '10 Years of Youth Theatre' retrospective.
+
+### What the sources say
+The Tainan Cultural Center describes it itself: each year from March it selects 50 senior-high students aged 16–18 for script creation and rehearsal, and they “do sixteen” in the theatre in ticketed performances, “the most special contemporary coming-of-age rite”.
 
 ### Takeaways for teaching
 Translating a local coming-of-age rite into a contemporary one through youth theatre - half a year of training, teenagers devising from their own lives and performing to a ticketed audience - makes arts education a real rite of passage.
@@ -2134,6 +2140,9 @@ Verified: Hakka News (Li Tai-yuan, 2023-12-23) and PeoPo (Wang Zheng-kui, 2023-1
 
 ### Summary
 Luzhunan is Toufen's only large surviving courtyard-house settlement (about 50 sanheyuan), preserved by accident when a 1968 industrial-zone building ban froze it. Porcelain-brand founder Lin Guang-qing launched the 'Luzhunan Lantern Good-Fortune Festival' in 2014, built each year on Lantern-Festival customs. The 2018 5th edition was expanded (14 Feb - 2 Mar), bringing in National Award for Arts winner Li Xiao-ping as chief director and the Ju Percussion Group for the Lantern Festival, with six artist groups making 12 works in the old houses. Li stressed not upstaging locals: 'the locals and the reviving local tradition are the protagonists.'
+
+### What the sources say
+Li Hsiao-ping says the main axis he planned was not to steal the show, since the locals and the traditional culture being rebuilt locally are the real protagonists.
 
 ### Takeaways for teaching
 Bringing in national-level teams yet deliberately keeping the protagonists as local customs and residents models how outside professionals can accompany rather than replace local culture.
@@ -3470,6 +3479,9 @@ Confirmed: besides the Central News Agency (20 Dec 2024), this run read ETtoday 
 ### Summary
 Palafang Hualien Jumping Waves is a contemporary visual-art brand launched by the Hualien County Cultural Affairs Bureau in 2021; its first edition took 'Post-Eight Views of Hualien' as its theme. 'Palafang' is Amis for 'to visit', and 'Jumping Waves' is a place name and a way of life from when east-coast people crossed reefs by the rhythm of the waves - both carry a sense of 'coming home'. The first edition showed a themed exhibition at the Stone Sculpture Museum and linked 'eight waves' satellite venues across the city, inviting artists to echo the old Eight Views through contemporary work, with 'local studies' as the curatorial core.
 
+### What the sources say
+The Bureau of Cultural Affairs describes the event as having “Hualien contemporary art” as its display keynote and “local studies” as its curatorial core, continuing to build up the texture of Hualien’s contemporary art history with each edition.
+
 ### Takeaways for teaching
 Revisiting a set of local classic images (the Eight Views) through contemporary art, split across a museum show and city satellite venues, turns 'getting to know a place' into a walkable art route.
 
@@ -3494,6 +3506,9 @@ Confirmed: LINE TODAY (by VERSE writer Wu Che-fu) and the Hualien bureau's offic
 
 ### Summary
 The 2022 2nd edition, themed 'Breaking Ball', ran 22 Oct 2022 - 2 Jan 2023 at the Hualien Stone Sculpture Museum. Three curators invited 10 groups of artists to switch viewpoints through different species' 'eyeballs' onto a rapidly changing 'Earth', reflecting on coexistence from volcano and ocean to forest. The opening featured the NSO with singers Ilid Kaolo and Anu; the 'Jumping Waves Bus' again brought children who can't easily reach the city to see the show.
+
+### What the sources say
+The curator Nakaw Putun says that, unlike the first edition’s “Post-Eight Views of Hualien” which invited Hualien artists, this edition uses 10 groups of domestic and international artists, from volcano to ocean, and turns the way of seeing upside down with a non-human-centred perspective.
 
 ### Takeaways for teaching
 One central metaphor (the breaking ball - different species' eyeballs, and a changing Earth) unifies the season; the 'Jumping Waves Bus' turns gallery-going into educational outreach.
@@ -3524,6 +3539,9 @@ From March the project ran theatre courses covering onstage and backstage work, 
 
 'Detour' was ticket-performed in four shows on 11-13 August at the Tainan Cultural Center Black Box. Reports also note that 438 teenagers have received performing-arts production training over nine editions (a cumulative figure, not this edition's number).
 
+### What the sources say
+Ying-Xiang · New Theatre describes it itself: “Detour” starts from a teenage coming-of-age story and makes an unforgettable guide to youth.
+
 ### Takeaways for teaching
 This case shows how teenagers' own growing-up experience can be turned, through a full course and rehearsal process, into a complete ticketed production; the techniques below can be brought into the classroom. A caution: the reports do not say how many teenagers took part this edition or how they were selected.
 
@@ -3545,7 +3563,7 @@ Confirmed: besides the organiser's official brochure PDF and Lab Theatre's own s
 
 ## K105 2025 Sixteen Coming-of-Age Arts Festival (11th ed.) — 'Real Me'
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k105.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Tainan (Tainan Cultural Center and other venues), 2025 (11th ed.)
 - Team / organiser: Tainan City Cultural Affairs Bureau; Lab Theatre; TSMC Education and Culture Foundation
 
@@ -3567,7 +3585,7 @@ This case shows how a local coming-of-age tradition can be turned into theatre m
 - Turn the local coming-of-age rite of 'doing sixteen' into modern youth theatre, using local culture as the starting point for making.
 
 ### Verification note
-To be verified: this run also read Money Weekly (4 Jul 2025, reporter Wu Shun-yung), which adds the festival dates, the Youth Theatre Project's work 'Authentic' and its performance dates; but the UDN, China Daily News and Money Weekly pieces are all media reports of city-government event information and may share one origin, so first-hand organiser material or independent reporting is still needed. The report also uses both '11th edition' and '11th anniversary', to be clarified.
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Reservation: this run also read Money Weekly (4 Jul 2025, reporter Wu Shun-yung), which adds the festival dates, the Youth Theatre Project's work 'Authentic' and its performance dates; but the UDN, China Daily News and Money Weekly pieces are all media reports of city-government event information and may share one origin, so first-hand organiser material or independent reporting is still needed. The report also uses both '11th edition' and '11th anniversary', to be clarified.
 
 ### Sources (original titles and links)
 - 2025 第 11 屆『Real Me 真實的我』（聯合報，2025）: https://udn.com/news/story/7326/8850379
@@ -3822,7 +3840,7 @@ Confirmed: the theme, locations and dates are corroborated by two Liberty Times 
 
 ## K113 2026 Xiangshan Wetland Art Festival 'Step by Step'
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k113.html
-- Status: Pending verification
+- Status: Verified
 - Place and year: Xiangshan District, Hsinchu City (crab-watching boardwalk, Xiangshan Wetland Nature Park, Meishan community, Haishan fishing port, etc.), 2026 (2 Oct - 1 Nov)
 - Team / organiser: Organised by the Hsinchu City Government; 2026 curated by Jiego Creative; artists incl. Takahito Kimura, Elena Redaelli, Chou Hsueh-han, Chu Wei-lung, Chen Sheng-wen, Ting Chien-chung, Mu-Zi-11 studio
 
@@ -3845,7 +3863,7 @@ Holding the festival in a bird habitat and tidal flat itself makes 'does art int
 - Collect the memories of residents, travellers and wetland patrollers about the place, and turn them into a work.
 
 ### Verification note
-To be verified: the 2026 edition's reports appear to share a source with a city-government advertorial; its standalone independence is weak. The series' existence and the wetland-installation / ecology theme are supported by independent 2024 (CNA + UDN, the birdwatching controversy) and 2025 (Liberty Times) reporting. A UDN 500 Times piece and a Yam report read this time closely follow city material, with no interviews of residents or artists, so they do not add independent support.
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Reservation: the 2026 edition's reports appear to share a source with a city-government advertorial; its standalone independence is weak. The series' existence and the wetland-installation / ecology theme are supported by independent 2024 (CNA + UDN, the birdwatching controversy) and 2025 (Liberty Times) reporting. A UDN 500 Times piece and a Yam report read this time closely follow city material, with no interviews of residents or artists, so they do not add independent support.
 
 ### Sources (original titles and links)
 - 2026 香山濕地藝術季『踏走一道波痕』（客新聞，2026-10-08）：新竹市府主辦、擷果創意策展、8 件作品、美山社區共創: https://hakkanews.tw/2026/10/08/306391/
@@ -4469,6 +4487,9 @@ The most borrowable move is 'turn archives into songs and bring the theatre to w
 - Use nianko (sung storytelling), kua-a and talking blues to turn White Terror history into songs people can sing along to.
 - Take the theatre to the towns where White Terror cases happened, performing on-site in community centres, temple squares, old houses and disused halls.
 
+### Verification note
+Verified: four independent sources corroborate one another — The Reporter, PAR Performing Arts Reviews (Taishin Arts Award), Newtalk and PTS News — the director Huang Szu-nung of the Re-Refuse Theatre, the 2019 commission by the Transitional Justice Commission, about eight months combing the National Archives Administration, touring to the countryside, and the 18th Taishin Arts Award’s Annual Grand Prize. Reservation: the number of tour dates in each edition follows each source.
+
 ### Sources (original titles and links)
 - 悼亡與續命──當藝術走向地方，打開白色恐怖的歷史對話現場（報導者，2022）: https://www.twreporter.org/a/228-2022-white-terror-conversation-through-art
 - 第 18 屆台新藝術獎年度大獎《明白歌》（PAR 表演藝術評論台／國家表演藝術中心）: https://par.npac-ntch.org/article/tag/26712
@@ -4498,6 +4519,9 @@ The most borrowable move is 'reopen a taboo history through forms young people k
 - Use an exhibition of replica objects to show the state violence each region suffered in the 228 Incident, making objects an entry point into history.
 - Set up a human-rights market and a family picture-book craft area, so all ages can take part hands-on.
 
+### Verification note
+Verified: several independent sources corroborate one another — Mirror Media, Newtalk (multiple editions), The News Lens and PTS PNN — started in 2013 at Liberty Square / Ketagalan Boulevard, hosted by the Taiwan Symbiosis Youth Association, youth-initiated, music + exhibitions + human-rights market + human library, the largest civil 228 commemoration in Taiwan. Reservation: each edition’s theme and chief organiser follow each source.
+
 ### Sources (original titles and links)
 - 第 10 屆共生音樂節「時至今日」二二八 75 週年（鏡週刊，2022-02-28）: https://www.mirrormedia.mg/story/20220228edi026
 - 2026 共生音樂節「遺緒與它的產地」28 日自由廣場登場（Newtalk，2026-02-26）: https://newtalk.tw/news/view/2026-02-26/1021620
@@ -4526,6 +4550,9 @@ The most borrowable move is 'create on the historical site, with survivors and t
 - Invite White Terror survivors and their descendants to be artists, responding to personal and family memory through their work.
 - Extend human-rights education through curator-led tours, creative workshops, campus talks and a touring book fair with independent bookshops.
 
+### Verification note
+Verified: two independent sources, The News Lens and CommonWealth Smile Taiwan, corroborate one another — the 2025 fifth-edition theme, the National Human Rights Museum Green Island Park, 23 groups of artists creating on site, run 5/17–9/21; the 2019 launch is also covered in the 2023 edition’s reports.
+
 ### Sources (original titles and links)
 - 2025 綠島人權藝術季「一四九海浬的時間：對抗遺忘」（The News Lens）: https://www.thenewslens.com/article/260781
 - 2025 綠島人權藝術季開展（天下微笑台灣）: https://smiletaiwan.cw.com.tw/article/8200
@@ -4552,6 +4579,9 @@ The borrowable move is 'use one sound concept (white noise) as a metaphor for ho
 - Use the audio term 'white noise' as a metaphor for how dissidents' voices were silenced under state suppression.
 - Drop a heroic script and let actors devise collectively, recovering the dissonant voices history dissolved.
 - Use the body (e.g. the binding before an execution) to convey the anger suppressed beneath the silence.
+
+### Verification note
+Pending verification: currently only one piece, a “reader contribution” in The Reporter, describes this work; its independence is somewhat weak and a second independent source is still lacking; the troupe and the performance year and place follow that piece. It has been handed to the weekly source-expansion task to add sources, then re-checked, as the user instructed.
 
 ### Sources (original titles and links)
 - 當觀眾也『經歷』白色恐怖──劇場如何開啟社會對話？【不願提起的白色年代】之二（報導者，讀者投稿）：饕餮劇集《白噪音》2019/8 台大雅頌坊、導演林頎姍 2017 成立劇團、演員集體創作、白噪音音響術語隱喻: https://www.twreporter.org/a/white-terror-transitional-justice-theater
@@ -5006,6 +5036,243 @@ Verified: the core facts of this series previously rested mainly on an author bi
 
 ---
 
+## K146 The Tide of Return (Taijiang community theatre)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k146.html
+- Status: Verified
+- Place and year: Annan District, Tainan City — Taijiang Theatre, Taijiang Cultural Center, Premiered 18 October 2025 (after a five-month empowerment workshop; the director and troupe had built up seven years of fieldwork)
+- Team / organiser: Director-playwright Li Hsiu-hsun; Tuchengzi Xiangyin Theatre Troupe; Annan District Office, Tainan (one of the credited performing units); staff and students of the Department of Space Design, Kun Shan University (stage and props)
+
+### Summary
+For two hundred years the Taijiang area has lived with the tides and with environmental change. The Annan District Office in Tainan received a 2025 (ROC year 114) grant from the Ocean Affairs Council’s “Ocean Culture Leadership Programme” and worked with director Li Hsiu-hsun and the Tuchengzi Xiangyin Theatre Troupe to turn this history into a community play, The Tide of Return, which premiered on the afternoon of 18 October 2025 at the Taijiang Theatre in the Taijiang Cultural Center.
+
+The performers are residents of the Denglu and Chengxi communities, mostly local elders. The Ocean Affairs Council’s press release gives an average age over sixty and an oldest performer of eighty-three, while the Performing Arts Reviews site says they are mainly local women over seventy. They first went through a five-month empowerment workshop, starting with gathering documents and exchanging life stories, then moving on to scriptwriting and rehearsal, with residents and students taking part together; staff and students of the Department of Space Design at Kun Shan University handled the stage and props.
+
+The play has six chapters: “People on the Waves”, “Borrowing the Sea as Fields”, “Island and Shore Migration”, “Gods on the Sea”, “Helping One Another, Looking to the Sea and Sky” and “The Sound of the Rising Tide”. The review describes content that includes the 1823 flooding after the Zengwen River changed course, borrowing the sea as fields, island and shore migration, a home place pushed to the margins and turned into a landfill, and floods.
+
+### What the sources say
+The Ocean Affairs Council press release (published 19 October 2025) says the play presents “the human memory of two hundred years of the Taijiang area coping with the tides and environmental change”, and that everything from gathering documents, exchanging life stories and writing the script through to rehearsal was done by residents and students together. The Performing Arts Reviews site (Wang Wan-jung, 3 November 2025) says director Li Hsiu-hsun and the troupe had accumulated seven years of fieldwork and theatre workshops, including collecting oral-history documents, script writing and body training.
+
+### Takeaways for teaching
+This case shows how to take elders from “telling their own life stories” to “making a play together”: gather documents and exchange stories first, then write the script and rehearse, so the issue grows out of residents’ own experience of the tides and the land. A caution: the sources give neither the total number of participating residents nor how much say residents had in the script; and it rests on seven years of fieldwork by the director and troupe, so it is not a one-off workshop.
+
+### Techniques
+- Run a five-month empowerment workshop that moves in order through gathering documents, exchanging life stories, writing the script and rehearsing.
+- Place the exchange of life stories before the scriptwriting, so residents first speak about their own experience.
+- Have residents and university staff and students take part in the production together, with the university’s space-design staff and students handling stage and props.
+- Divide two hundred years of local history into six chapters, each with its own theme (for example ‘Borrowing the Sea as Fields’ and ‘Island and Shore Migration’).
+
+### Verification note
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Sources read: the Ocean Affairs Council press release (first-hand material from the funding body), the review by Wang Wan-jung on the Performing Arts Reviews site (independent review) and the China Daily News report of 16 October 2025 (via LINE TODAY). MORE News appears to follow the Council release and does not corroborate it; the Kun Shan University release on the CNA message platform was issued by the university itself and is not independent. The review and the China Daily News are two independent sources that corroborate the premiere at the Taijiang Cultural Centre and the amateur elderly cast; The sources differ slightly on participants’ ages and numbers, the grant’s name and the play’s title wording; the versions are shown side by side. The PChome / Taiwan Power News repost, st-media and the Facebook post could not be read and are not counted as evidence.
+
+### Sources (original titles and links)
+- 海洋委員會新聞稿（2025-10-19 發布、10-20 更新）：補助、首演日期與場地、五個月培力工作坊、居民與學生共同參與、六篇章: https://www.oac.gov.tw/ch/home.jsp?id=63&parentpath=&mcustomize=news_view.jsp&dataserno=202510200005
+- 展現台江生命史詩及澎湃樸實的社區劇場美學《洄流・歸潮》（表演藝術評論台，王婉容，2025-11-03）：獨立劇評，佐證演出資訊、素人長者演員、七年田野調查與劇情內容: https://pareviews.ncafroc.org.tw/comments/fa694850-104e-418e-b1d9-0f658b4773ec
+- 安南大戲《洄流．歸潮》揭幕 週六台江文化中心展演（中華日報，陳治交，2025-10-16；經 LINE TODAY 轉載）：首演 10 月 18 日下午 2 點 30 分、安南區公所與中華海洋觀光與農業特色振興協會籌辦、30 位全素人演員、最年長 83 歲、平均年齡逾 60 歲、自 6 月起口述歷史與排練、延續去年《…: https://today.line.me/tw/v3/article/mWVxZ7p
+- 《洄流‧歸潮》戲劇首演 居民共演展現海與土地的情感流轉 海委會攜手安南區公所 以戲劇書寫台江兩百年海洋記憶（墨新聞 MORE News，記者蘇舒，2025-10-20；網頁作者欄標屏東時報）：首演日期與台江劇場、六幕篇章、海委會 114 年度補助、導演李秀珣與土城子鄉音劇團、五個月培力工作坊；內容與海委會新聞稿高度重…: https://more-news.tw/427122/
+- 崑大空設系助力安南大戲《洄流。歸巢》（中央社訊息平台，崑山科技大學投稿，2025-11-14）：校方自己發布的稿件，不算獨立來源；寫農委會水保署「洄家2.0」計畫、土城子鄉音劇團負責田野調查與採集、超過 30 名素人演員跨四代、學生負責舞台設計與道具、指導老師郭一勤: https://www.cna.com.tw/postwrite/chi/418583
+- 崑大空設系助力安南大戲《洄流。歸巢》（PChome／台灣電報，2025-11-14）：未能讀取內文（站方錯誤），僅記連結；標題與中央社訊息平台的崑山科大稿相同，應為同稿轉載，不列為佐證: https://news.m.pchome.com.tw/living/twpowernews/20251114/index-17631359407263747009.html
+- st-media 新聞：站方的機器讀取規則無法讀取，未能讀取內文，僅記連結，不列為佐證: https://news.st-media.com.tw/news/53365
+- Facebook 貼文（分享連結）：站方禁止自動讀取，未能讀取發布者與內文，僅記連結，不列為佐證: https://www.facebook.com/share/p/1E4yDpPuAp/
+
+---
+
+## K147 Lin Ting-hsu: Eight-Eight (八八)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k147.html
+- Status: Pending verification
+- Place and year: 22 March 2019 Huashan Wumei Theatre (Taipei; 2nd Encounter Dance Festival of 30 Dance Theatre); 2020 Tainan Arts Festival; 2020 YDC Yokohama arts festival, Japan; 27–28 June 2026 Pier-2 Zhenggang Small Theatre, Kaohsiung (2026 Kaohsiung Spring Arts Festival small-theatre series), Touring from 2019 to 2026
+- Team / organiser: Choreographer Lin Ting-hsu (artistic director of Autumn Cedar Sóo-Tsāi since January 2022); dancers Wen Yun-chu (文韻筑), Tu Li-wei (凃立葦) and Hsieh Wan-lin (謝宛霖); sound design Yen Sheng-wen (顏晟文); live percussion Hung Yu-wen (洪于雯)
+
+### Summary
+On 8 August 2009 Typhoon Morakot brought torrential rain that caused a landslide at Xiaolin Village in Jiaxian, Kaohsiung, taking 462 villagers in a single night. From mid-2018 the choreographer Lin Ting-hsu interviewed survivors of the typhoon and took part in Xiaolin Village’s rites for the dead, and he also visited Jiaxian; he made this experience into the trio Eight-Eight (八八), about 30 minutes long.
+
+The Artemperor interview says the dance began from a rite of universal salvation for those lost in Typhoon Morakot, and Newtalk says the work does not directly reproduce the scene of the disaster. In the performance on 22 March 2019 at Huashan Wumei Theatre, Lin invited Chou Chin-yuan (周金源) of Xiaolin Village to speak on stage (the review calls him a family member of victims of the 8/8 flood who was also a Xiaolin villager, while the interview calls him a Xiaolin survivor; both are shown).
+
+Lin considers that, not having lived through Typhoon Morakot himself, he should not casually speak on behalf of the victims. The work was shortlisted as an annual work for the 18th Taishin Arts Award, and has been shown at the 2020 Tainan Arts Festival and the YDC Yokohama festival in Japan; on 27–28 June 2026 it was performed at Pier-2 Zhenggang Small Theatre in Kaohsiung, recorded in the submission email as its first return to Kaohsiung.
+
+### What the sources say
+Newtalk (Sun Chia-ming, 11 June 2026) says Lin does not consider himself someone who lived through Typhoon Morakot and feels he should not casually speak for the victims. The Artemperor interview (compiled by Hsu Yu-lun, 28 April 2020) says the trio Eight-Eight began from a rite of universal salvation for those lost in Typhoon Morakot, that Lin took part in the rites held in autumn 2018 at the Xiaolin Village site, and that he later visited the Xiaolin reconstruction community to interview survivors about their different life stories.
+
+### Takeaways for teaching
+This work suits a discussion of “how a maker who was not there deals with other people’s disaster”: it does not restage the scene, the maker says openly that he did not live through it and should not speak for the victims, and he invites a person directly concerned onto the stage. The reviewer Fan Hsiang-chun voiced reservations about that stage segment, asking how Mr Chou himself sees the dance and the real events that happened to him, an ethical question that can go straight into class discussion. A caution: resident participation is limited to Chou Chin-yuan alone on stage, and the sources do not say he took part in making the work, so it should not be used as an example of community co-creation.
+
+### Techniques
+- Do fieldwork before choreographing: visit Jiaxian, interview survivors of the typhoon and take part in Xiaolin Village’s rites for the dead and local rituals.
+- Do not restage the disaster scene directly; take the rite of universal salvation and the fieldwork as the starting point.
+- Invite a person directly concerned to speak live on stage (the 2019 version invited Chou Chin-yuan).
+- The maker states openly that he was not there in the disaster and should not speak for the victims, putting his position into how the work is explained.
+
+### Verification note
+Pending verification: newly entered, to be extended. The 2019 review on the Performing Arts Reviews site (Fan Hsiang-chun) and the 2020 Artemperor interview are two independent sources that corroborate the subject, the fieldwork method and the Chou Chin-yuan segment; the 2026 pieces in Newtalk, the Liberty Times and JNEWS are probably from one press release and do not corroborate each other; the NCAF results archive is first-hand material; the OPENTIX programme page is the organiser’s own material and adds the 2026 cast list (including Chou); the official Taishin award page and the Autumn Cedar Facebook and Instagram pages could not be read.
+
+### Sources (original titles and links)
+- 《八八》評論（表演藝術評論台，樊香君，2019-04-01）：2019/03/22 華山烏梅劇院、三位舞者、周金源上台說話、田野訪談與超拔法會: https://pareviews.ncafroc.org.tw/comments/ef56d631-2f1b-4047-b5b6-59921748975e
+- 《八八》訪談（非池中藝術網，許祐綸整理，2020-04-28）：緣起於超渡法會、訪問倖存者、周金源獨白: https://artemperor.tw/focus/3277
+- Newtalk 新頭殼（孫家銘，2026-06-11）：2026 高雄春天藝術節小劇場系列、創作起點、不代替災民發聲、台新獎入圍: https://newtalk.tw/news/view/2026-06-11/1040830
+- 自由藝文網（黃佳琳，2026-06-11）：同場演出資訊；與 Newtalk 疑似同一份新聞稿，不算互證: https://art.ltn.com.tw/article/breakingnews/5468597
+- 國藝會補助成果檔案庫「新人新視野」林廷緒頁（資料提供 2023-08-22）：藝術監督任職、《八 八》台新獎入圍與演出紀錄: https://archive.ncafroc.org.tw/youngstar/detail.html?id=bd9eba0682a715fb01833b0cdfec32f7
+- 第 18 屆台新藝術獎《八 八》作品頁：未能讀取（robots 無法讀取），僅記連結，不列為佐證: http://award.taishinart.org.tw/portfolio/300a516b516b300b201976f89047821e8e487bc0
+- 2026高雄春天藝術節小劇場系列 秋杉所在《八 八》首度回高雄演出（今傳媒 JNEWS，記者李祖東，2026-06-11）：創作起點為甲仙田野踏查、林廷緒表示自己不是親歷者而不代替災民發聲、融合拔超科儀、2026 年 6 月 27 至 28 日於駁二正港小劇場；與 Newtalk、自由藝文網同日同題材，同樣引用文化局…: https://focusnews.com.tw/2026/06/706367/
+- 2026 KSAF—正港小劇場系列《八 八》（Deluge）節目頁（OPENTIX，主辦：秋杉所在；頁面標示已下架）：藝術監督暨編創林廷緒、舞者趙怡瑩、陳姿帆、巫欣諭、演出者周金源、電子聲響顏晟文、擊樂洪于雯，取材 2009 年甲仙鄉大洪水與拔超科儀；主辦方在售票平台上的節目資料，不算獨立來源: https://www.opentix.life/event/2021148819641479169
+- 秋杉所在 Facebook 粉絲專頁：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.facebook.com/AutumnCedarSooTsai/
+- 秋杉所在 Instagram 貼文：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.instagram.com/p/DfwFk0Xw_9O/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ==
+
+---
+
+## K148 Daman Dance Troupe (Riguang Xiaolin community)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k148.html
+- Status: Verified
+- Place and year: Kaohsiung (Xiaolin Village stood in Jiaxian; after the disaster its people moved to Wulipu Xiaolin, Riguang Xiaolin and the Xiao’ai Xiaolin community of the Da’ai Park); tours have included the Weiwuying Playhouse, the Taichung National Theater and the 311 disaster areas in Japan, Founded 2011 (Central News Agency; National Cultural Memory Bank); the “Dancing Home” tour began in 2019 for the tenth anniversary of Morakot and played the Weiwuying Playhouse on 20 September 2020
+- Team / organiser: Daman Dance Troupe (leader Wang Min-liang (王民亮); elder Luo Pan Chun-mei (羅潘春美) teaches the early songs and ritual dance steps); “Dancing Home” tour team: choreographers Pan Pin-tsen (潘品岑) and Pan Chia-hua (潘家樺), music design Kudo Hitoshi (工藤仁志), cultural adviser Chien Wen-min (簡文敏), art adviser Chen Chin-cheng (陳錦誠), executive director Kuo Wan-wei (郭萬蔚)
+
+### Summary
+Typhoon Morakot in 2009 buried Xiaolin Village in Jiaxian, Kaohsiung, under earth and rock; the Kaohsiung Pictorial report says the typhoon wiped out the village’s culture bearers, centre of worship, traditional artefacts and homes overnight, and the Central News Agency says 169 households were swallowed by the landslide and the head of the self-help association says 462 people were buried alive. The Weiwuying programme page says the Daman Dance Troupe was founded by surviving villagers, that its name commemorates the village’s gongxie shrine and also stands for the ethnic name “Taivoan (大武壠)”; the Kaohsiung Pictorial says instead that it was formed spontaneously by people who had moved to Riguang Xiaolin. The Central News Agency says the troupe was formally founded in 2011; the National Cultural Memory Bank also gives 2011 (registered founding date 11 December 2011, founder Wang Min-liang) and says the name comes from the Taivoan self-name “Daman (大滿族)”.
+
+The old Taivoan melodies have no written form and were passed on orally using Romanised spelling. Members use fieldwork to recover them: visiting the ancestral sites of the settlements, looking for elders, consulting staff notation in the literature, listening to recordings from the Japanese period and collecting in each settlement. The National Cultural Memory Bank says the troupe at first mainly danced and once re-enacted in theatre the villagers’ flight from the typhoon, then, because of the members’ psychological and physical burden, gradually turned to singing the old Taivoan songs. The elder Luo Pan Chun-mei, who lost her husband in the typhoon, now teaches younger people the early songs and ritual dance steps.
+
+The members are not professional performers and rehearse every week. The troupe has performed outside the disaster area, including the 311 disaster areas in Japan, the Taichung National Theater in January 2019 and, on 20 September 2020, the Weiwuying Playhouse in “Dancing Home — Morakot Tenth Anniversary Xiaolin Village Tour”, which combines ritual with Taivoan old songs. The National Cultural Memory Bank says the members are Taivoan people of Riguang Xiaolin, aged from 6 to 72, and that in 2017 the troupe was invited by the Asia Indigenous Peoples Pact (AIPP) to an international indigenous arts festival in Selangor, Malaysia; taivoan.org says it performs old tunes every year at the Xiaolin night ritual. An annual Taivoan song-and-dance cultural festival is also held (the Kaohsiung Pictorial says late April; PeoPo says a Taivoan cultural festival on 15 March each year; both are shown).
+
+### What the sources say
+PeoPo citizen news (Yu Heng-jui, 1 November 2019) quotes the leader Wang Min-liang: “We have to come back quickly and rescue our culture.” The Central News Agency (Wang Shu-fen, 7 August 2019) says members use fieldwork to visit ancestral sites in the settlements and look for Taivoan elders so as to recover the old melodies, and pass on Taivoan culture in song and dance.
+
+### Takeaways for teaching
+What stands out here is that residents are themselves the makers: the people started the troupe on their own and treat elders, staff notation in the literature and recordings from the Japanese period as leads for recovering old songs, finding them again one line at a time through fieldwork. What can be borrowed is “elders as teachers, archives as clues”. A caution: the sources give no total number of members (the National Cultural Memory Bank only says ages run from 6 to 72), nor do they say for each member whether he or she is a survivor or only relocated, so it should not be written that the whole troupe are survivors.
+
+### Techniques
+- Let the relocated community members start the troupe themselves, rather than a programme brought in from outside.
+- Recover old melodies through fieldwork: visit ancestral sites, interview elders in each settlement, consult staff notation in the literature and listen to recordings from the Japanese period.
+- Ask an elder to teach the early songs and ritual dance steps.
+- Members are not professional performers; they rehearse every week, putting learning into daily life.
+- Combine ritual and old songs into stage performances and tour beyond the disaster area.
+
+### Verification note
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Sources read: the Central News Agency (2019), PeoPo citizen news (2019), the Weiwuying programme page (2020, first-hand material), the Kaohsiung Pictorial (2026, published by the Kaohsiung City Government Information Bureau; Smile Taiwan reposts the same article, so they count as one source), the National Cultural Memory Bank (run by the National Museum of Taiwan History, compiled from fieldwork) and taivoan.org (the community’s own site, not independent). They corroborate that the troupe is made up of Taivoan people of Riguang Xiaolin, that it was founded after the typhoon, and how the old songs are recovered; 2011 is given by both the Central News Agency and the National Cultural Memory Bank, and taivoan.org’s “about two years later” fits; the total number of members still has no source. The Central News Agency, PeoPo and the Kaohsiung Pictorial are independent of one another and corroborate that the troupe is made up of local people, was founded after the typhoon and recovers old songs. Open points: no source for the total number of members; sources differ on whether all members are survivors, so it is not written that the whole troupe are survivors; the festival dates (15 March and late April) are shown side by side; the National Cultural Memory Bank and taivoan.org have limited independence; the Facebook page could not be read.
+
+### Sources (original titles and links)
+- 中央社報導（王淑芬，2019-08-07）：2011 年成立、田野調查重現古調、日本 311 震災區巡演、臺中歌劇院: https://www.cna.com.tw/news/aloc/201908070190.aspx
+- PeoPo 公民新聞（長榮大傳系游恒睿，2019-11-01）：遷居地、王民亮談搶救文化、古調口傳、周金源為創始團員: https://www.peopo.org/news/428963
+- 衛武營國家藝術文化中心節目頁「回家跳舞—莫拉克十周年小林村巡演」（演出日 2020-09-20）：場館一手節目資料，團隊名單與曲目: https://www.npac-weiwuying.org/programs/5da6e4d6cef41600061a0832
+- 以古謠共振 打造大武壠土地迴響（《高雄畫刊》《高雄，築夢之地》No.05，2026-05，高雄市政府新聞局出版，李曉萍文／攝影，網站刊登日 2026-05-04）：自發組成、非專業演出者、古調重建做法、每週排練、2026 年歌舞文化節 5 月 1 至 2 日、團名與大武壠的關係、全國原住民運動會開幕演出: https://takao.kcg.gov.tw/article/3810
+- 國家文化記憶庫「大滿舞團」（國立臺灣歷史博物館營運；內容由南島之眼文化工作室於日光小林田野調查後彙整，頁面未標更新日期）：2011 年成立（登記創辦日 2011-12-12）、創辦人王民亮、團員為日光小林的大武壠族人（6 至 72 歲）、團名取自自稱「大滿族」、成立初期以劇場方式重現逃難、後轉為演唱古謠、2017 年…: https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=574808
+- 看見小林 ‧ Mahanru Taivoan「大滿舞團」頁（taivoan.org，高雄小林村大武壠族後裔經營的社群網站）：風災約兩年後族人自組「小林大滿舞團」、以古調與耆老口述歷史傳承文化、每年於小林夜祭演出古調；未寫確切成立年份與人數；族人自己的網站，不算獨立來源: https://www.taivoan.org/?page_id=39
+- 微笑台灣轉載《高雄畫刊》同篇報導（李曉萍，2026-05-11）：與上列《高雄畫刊》為同一篇文章，算同一來源: https://smiletaiwan.cw.com.tw/article/9111
+- Facebook 粉絲專頁（TaivoanPingpu）：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.facebook.com/TaivoanPingpu/?locale=zh_TW
+
+---
+
+## K149 Yunlin County community theatre (county-level long-term programme)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k149.html
+- Status: Verified
+- Place and year: Yunlin County (Yuanchang, Dapi and other townships), The county government says it has run the programme since 2011; this entry rests on 2025 reports (Kuan Chuan Media, 2 April 2025; the programme covers ROC years 113–114)
+- Team / organiser: Yunlin County Government Bureau of Culture and Tourism (organiser); community groups, for example Changnan Community in Yuanchang Township (《長南~故事多》), Wayao Community (《瓦作伙鬪陣行》), Yunlin Lehuo Community Promotion Association (《台灣情花布心》), Fengtian Community in Dapi Township (《春花夢露》), Lunan Community in Yuanchang Township (《甘味人生-廟埕風華》)
+
+### Summary
+The Yunlin County Government Bureau of Culture and Tourism has promoted community theatre in communities since 2011. The county says it has run more than 50 community theatres, trained more than 300 amateur performers, over 40% of them older people, with subsidies of more than NT$6 million (county news reference material, 2 April 2025; Kuan Chuan Media reports the same figures the same day).
+
+The course has two stages: first elders share life stories, then body and performance training, guided by professional teachers through improvisation, with residents creating collectively. The plays and communities listed in the report include Changnan Community in Yuanchang Township (《長南~故事多》), Wayao Community (《瓦作伙鬪陣行》), the Yunlin Lehuo Community Promotion Association (《台灣情花布心》), Fengtian Community in Dapi Township (《春花夢露》) and Lunan Community in Yuanchang Township (《甘味人生-廟埕風華》).
+
+On 25 November 2023 three community troupes (Fengtian in Dapi, Wukuai and Lunan in Yuanchang) performed at the Dafu Theatre in Beigang (county news release). In 2025 the county also ran the “Play the Stage! Prop-Making Party Project”, training seed teachers and community partners to use puppet heads in performances; the 2025 Yunlin Community-Building Carnival held in Linnei on 8 November included community theatre among its activities, and the United Daily News, Liberty Times and China Times report 30 elders of Tanxi Community in Yuanchang, averaging 80 years old, performing “Tanxi Lively Procession”. These three pieces are about the carnival and do not describe the theatre-making process.
+
+### What the sources say
+Kuan Chuan Media (Hung Chia-ling, 2 April 2025) relays the county’s account: since 2011 more than 50 community theatres, more than 300 amateur performers, over 40% of them older people, and subsidies of more than NT$6 million. Another piece, an advertorial sponsored by the county (Smile Taiwan, CommonWealth, 30 November 2021), says Yunlin has more than 35 amateur community-theatre productions and over 500 performers aged 5 to 95; because it is an advertorial, it does not count as an independent source.
+
+### Takeaways for teaching
+The two-stage course of “share life stories first, then train the body, then devise by improvisation” suits a community-theatre unit with elders or across generations: participants do not need to know how to perform, only to have a story. A caution: this is a long-term county programme rather than a single work; the reports do not say how far residents took part in writing, when and how often each troupe actually performed, or what the 2025 prop project produced; and the issue (population ageing, local memory) is a mild one, not a critical one.
+
+### Techniques
+- Teach in two stages: first invite elders to share life stories, then develop body work and performance training.
+- Have professional teachers guide through improvisation so residents devise the plays collectively.
+- Draw the plays from residents’ own lives and memories (for example printed floral cloth and elders’ recollections, traditional lion heads and beiguan music).
+- Train seed teachers and community partners to make puppet-head props and then use them in performances (the 2025 prop-making party project).
+
+### Verification note
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Reservation: the figures (more than 50 theatres, more than 300 performers) rest only on the county’s own account. The sources that speak about the community theatre itself are the county’s own news material (2 April 2025 and 25 November 2023); Kuan Chuan Media (2 April 2025) carries the same figures the same day and probably rewrites the county release, and Smile Taiwan (2021) is a county-sponsored advertorial, so neither is independent; the United Daily News, Liberty Times and China Times pieces cover the 2025 community-building carnival and can only show elders from the communities on stage and the county’s long-term promotion. “Two or more independent corroborations” holds only in part.
+
+### Sources (original titles and links)
+- 觀傳媒／Yahoo 奇摩（洪佳伶，2025-04-02）：縣府自 2011 年起推動、50 多個社區劇場、300 多位素人演員、兩階段課程與五個劇目: https://n.yam.com/Article/20250402609694
+- 聯合新聞網（陳雅玲，2025-10-28）：2025 雲林社造嘉年華，只佐證長者居民上台與縣府長期推動: https://udn.com/news/story/7326/9101920
+- 自由時報（李文德，2025-10-29）：2025 雲林社造嘉年華，只佐證長者居民上台與縣府長期推動: https://news.ltn.com.tw/news/Yunlin/paper/1730016
+- 中時新聞網（周麗蘭，2025-10-29）：2025 雲林社造嘉年華，只佐證長者居民上台與縣府長期推動: https://wantrich.chinatimes.com/news/20251029900127-420501
+- 天下《微笑台灣》廣編（2021-11-30）：縣府贊助的廣編，不算獨立來源: https://smiletaiwan.cw.com.tw/article/5032
+- 雲林社區劇場十年有成，偶頭工藝成亮點，創意展現無限，打造專屬地方的戲劇盛宴！（雲林縣政府文化觀光處新聞參考資料，上版 2025-04-02）：縣府自己的統計（2011 年起 50 多個社區劇場、300 多位素人演員、其中 40% 以上為高齡者、補助逾 600 萬元）、兩階段課程、2025 年道具計畫、五個社區劇目；觀…: https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=534132
+- 大復戲院社區劇場舊日情懷三部曲｜作伙扮戲，講咱的故事（雲林縣政府文化觀光處，上版 2023-11-25）：2023 年 11 月 25 日下午 2 點在北港大復戲院由大埤鄉豐田、元長鄉五塊、元長鄉鹿南三個社區劇團演出；鹿南由理事長顏振祥帶領 20 多人、邀 168 劇團張美香老師指導、每週五晚上練習；計畫由元長鄉公所…: https://content.yunlin.gov.tw/News_Content.aspx?n=1438&s=437861
+
+---
+
+## K150 Bantou Qiansui Troupe storytelling theatre (Xingang, Chiayi)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k150.html
+- Status: Verified
+- Place and year: Bantou community, Xingang Township (the NCAF page says the results toured five community care stations; exact venues are not listed), NCAF grant in 2020; workshops and tour in 2021; results presentation and forum on 30 October 2021
+- Team / organiser: Led by Yang Mei-ying (楊美英), artistic director of That Troupe (那個劇團); the Bantou Qiansui Troupe (“Thousand-Years Troupe”, about 20 elders); Xingang Foundation for Culture and Education (grantee of the NCAF grant); the NCAF page also lists arts worker Hsueh Mei-hua (薛美華) and host Dr Chen Chin-huang (陳錦煌)
+
+### Summary
+The Bantou Qiansui Troupe is a group of elders in the Bantou community of Xingang, Chiayi, led by Yang Mei-ying, artistic director of That Troupe. Smile Taiwan says about 20 elders whose ages add up to “more than 1,500 years”; the NCAF results archive says 20 elders with an average age of 83; Yang herself writes that members are about 63 to 93.
+
+The NCAF results archive records that in 2020 the Xingang Foundation for Culture and Education received a grant (NT$600,000 approved) for “Silver-Age Cross-Disciplinary Story-Telling Theatre — Visiting Xingang with the Weitai”. In 2021 it held a cross-disciplinary story-telling-and-acting workshop and an object-theatre workshop to draw out local life stories, toured the results to five community care stations by the “Weitai” mobile library, and held a results presentation and forum on 30 October 2021. The project uses “social prescription” as its concept and evaluates how performing arts help elders’ health.
+
+Smile Taiwan (21 January 2026) says Yang led the elders to take “My Story with the Beigang River” as the topic, dig out life memories, build oral history step by step and develop it into story-telling theatre; in rehearsals the elders shared their own experience, which gradually became a theatre piece. The Beigang River topic appears only in Smile Taiwan, not on the NCAF page.
+
+### What the sources say
+Yang Mei-ying (writing in Hongdao magazine, issue 389) says she worked with elders at the Bantou community care station, using theatre games and body-and-voice exercises from 2020 to draw out life stories; after the workshops were interrupted the elders were less confident in expressing themselves but gradually became absorbed as they kept taking part; she cites the concept of “social prescription”, hoping to grow old and do well together with the community. She names a performance, “Grandma’s Eighteenth Birthday”, with song-and-dance movement, story-telling and live interaction.
+
+### Takeaways for teaching
+This case shows how elders can begin speaking without first knowing how to perform: warm up with theatre games and body and voice, let a performance grow from their own life stories, and then send the results back by mobile library to the care stations they already visit. A caution: “benefit to elders’ health” is the project’s evaluation concept, and the sources give no results; they also do not say how much say the elders had over the content, or how the Beigang River topic relates to the 2021 project. Also, “Qiansui Troupe” is a very common name, so do not confuse this one with troupes elsewhere.
+
+### Techniques
+- Use theatre games and body-and-voice exercises to enter elders’ life stories through their bodies and voices.
+- Run two kinds of workshop side by side, cross-disciplinary story-telling-and-acting and object theatre, to draw out local life stories.
+- Take “My Story with the Beigang River” as the topic, build oral history from the elders’ life memories and then develop it into theatre.
+- Tour the results to five community care stations by the “Weitai” mobile library, so the work returns to the places elders use every day.
+
+### Verification note
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Reservation: only one independent media source, Smile Taiwan (21 January 2026); the NCAF results archive is first-hand material and Yang’s magazine article is the maker’s own account, neither of which counts as independent under the platform rules. The three sources agree on the troupe, the leader, the number and the ages (NCAF average 83 fits Smile Taiwan’s combined 1,500-plus years); the “My Story with the Beigang River” topic appears only in Smile Taiwan; details of the 2020–2021 project appear only on the NCAF page.
+
+### Sources (original titles and links)
+- 走讀嘉義藝術改造社區，到溪口崙尾嚐蘆筍辦桌、從竹崎藝術牆看見在地意象（微笑台灣，2026-01-21，署名嘉義異鄉人）：千歲團一段，楊美英帶約 20 位長者、「我與北港溪的故事」、口述歷史與說演故事劇場；全文為多社區走讀報導，未寫年份: https://smiletaiwan.cw.com.tw/article/8842
+- 銀齡跨域說演故事劇場─跟著維泰號來去迺新港（國藝會補助成果檔案庫）：新港文教基金會 2020 年補助、2021 年工作坊與巡迴、2021-10-30 成果發表: https://archive.ncafroc.org.tw/result?id=b9d61eb243ff472bb39c3d3452bd9de9
+- 【389期】穿越時光的青春回憶：社區故事說演交流行動（《弘道》雜誌，楊美英自撰）：當事人自述，成員年齡、2020 年起的做法、演出《阿嬤ㄟ十八歲》；刊登日期未確認，不計獨立佐證: https://www.hkfce.org.tw/tw/magazine/2021%E7%89%9B%E8%BD%89%E4%B9%BE%E5%9D%A4/389%E6%9C%9F%E7%A9%BF%E8%B6%8A%E6%99%82%E5%85%89%E7%9A%84%E9%9D%92%E6%98%A5%E5%9B%9E%E6%86%B6%E7%A4%BE%E5%8D%80%E6%95%85%E4%BA%8B%E8%AA%AA%E6%BC%94%E4%BA%A4%E6%B5%81%E8%A1%8C%E5%8B%95
+
+---
+
+## K151 Daofeng Co-learning / Oyster-Cart Mobile Exhibition (Huisheng Community-Building, Sanliaowan and Luzhugou, Beimen)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k151.html
+- Status: Verified
+- Place and year: Sanliaowan and Luzhugou, Beimen District, Tainan, 2021–2023 (the 2023 plan data page says fieldwork from 2021 and an oyster-cart exhibition made together in 2023; the oyster-cart action took place in October 2023)
+- Team / organiser: Huisheng Community-Building (迴聲社造; a team of history students at National Cheng Kung University — the plan data page instead says students and residents of Sanliaowan and Luzhugou formed it together, both versions shown); partner: Sanci Elementary School in Beimen District (camp pupils); the plan data page also lists Donglong Temple as a partner
+
+### Summary
+Huisheng Community-Building (迴聲社造) is a team of history students at National Cheng Kung University. By the team’s own account, from autumn 2020 they raised their own funds, applied for a Tainan City Cultural Affairs Bureau community-building grant and went to Sanliaowan and Luzhugou in Beimen to run camps; residents shared local industry and belief such as growing spring onions, raising oysters and the Da Wang Ye temple, and returning young people and community elders gradually became camp mentors. “Daofeng Co-learning: Sanliaowan and Luzhugou, Our Museum” is the project name on a 2023 plan data page.
+
+The three years of camps, in the team’s own words: in the first year a history life camp for pupils from Sanci Elementary School, with live puzzle games, visits to village shops, hands-on oyster-industry experience and marketing and media literacy; in the second year a summer “university” in which pupils began by drafting interview outlines, then did fieldwork, writing and layout to make the Daofeng Island magazine; in the third year the oyster cart became the vehicle, with Sanci pupils visiting community craftspeople, writing and drawing up what they found, and making it into an oyster-cart exhibition. The plan data page also says the exhibition, made together, promotes the community outward and builds community identity inward.
+
+In October 2023 an oyster cart loaded with oyster shells moved around Beimen, carrying handwritten cards, painted shells and a large doll; a Cheng Kung student explained to passers-by that it was a mobile exhibition made with children over the summer.
+
+### What the sources say
+This entry draws mainly on a first-person account by the team member Rui-zhen (芮甄), whose page does not give a magazine name, issue or date. It says the team did not at first know what community building was, that residents often opened with “What are you lot doing here?”, and that a child from an oyster-farming family would teach classmates how to tie oyster shells. The National Cheng Kung University history department page (13 February 2025) says the team grew out of the first Beimen history life camp in 2020, covers camps, a publication and exhibitions, and links local issues such as solar panels, population outflow and ageing.
+
+### Takeaways for teaching
+This case shows how to turn pupils from people who are taught into people who do fieldwork: first get to know the place through puzzle games, interviews and hands-on work, then draft their own interview outlines and write and lay out a magazine, and finally turn what they learned from visiting craftspeople into a moving oyster-cart exhibition. A caution: nearly all current sources are the team’s own account or plan data, and no independent report describes the exhibition itself or how residents decided its content; the claim that residents co-formed the team also appears on one page only.
+
+### Techniques
+- In the first year, use live-action puzzle games, interviews at village shops and hands-on oyster-industry experience so pupils get to know the place through their bodies.
+- In the second year, have pupils start by drafting their own interview outlines, then do the fieldwork, writing and layout themselves and publish the Daofeng Island magazine.
+- Ask returning young people and community elders to act as mentors who introduce pupils to local industry and belief.
+- Use an oyster cart as the vehicle, turning what pupils wrote and drew after visiting local craftspeople into a moving exhibition.
+
+### Verification note
+Verified: upgraded on 16 December 2026 at the user’s instruction (manual review). Reservation: no independent media report covers “Daofeng Co-learning / Oyster-Cart Mobile Exhibition” specifically. The content rests mainly on the team’s own account (the Cheng Kung campus magazine) and a plan data page, both of which share the team’s origin; the history department page and the Tainan community-building site only show that the group exists and is active in Beimen; the United Daily News (2026) and dayseechat discuss a different 2025 award project and the two pieces seem to share one release. How far residents took part (the plan data page says residents co-formed the team) appears on a single page only.
+
+### Sources (original titles and links)
+- 迴聲社造自述（成功大學校刊 PDF，成員芮甄第一人稱；原頁面未列刊次與日期）：三年營隊做法、三慈國小、《倒風島豐》刊物、2023 年 10 月蚵車行動；當事人自述，不計獨立佐證: https://magazine.web2.ncku.edu.tw/var/file/70/1070/img/4295/p58.pdf
+- 倒風共學：三寮灣與蘆竹溝，我們的博物館（taiwan4718 計畫資料頁，2023 年度）：提案團體資料，2021 年起田野調查、與三慈國小和東隆宮合作、2023 年蚵車展覽共作；頁面運營者本次未確認，視為提案方資料: https://www.taiwan4718.tw/know_detail002.php?plan_id=12382
+- 歷史與地方的對話——迴聲社造（成功大學歷史學系網頁，2025-02-13）：團隊起源於 2020 年北門歷史生活營、營隊刊物與展覽、在地議題；學系網頁，與團隊關係近，不計獨立佐證: https://ncku-history.org/2025/02/13/reurl-cc-qna7rg/
+- 吳芮甄│迴聲社造│邱永仁、邱百里：世代對話（臺南社造資訊網，臺南市文化局營運，2025-02-27 上架）：影片頁，標籤含迴聲社造與北門區蘆竹溝，未描述蚵車展覽: https://community-culture.tainan.gov.tw/index.php?inter=communityVideo&id=597&page=1
+- 「一個人也能改變地方」台南青年文化行動與青年學校接力推動（聯合報，吳淑玲，2026-03-12）：只佐證 114 年度獲獎團隊「迴聲社造」在北門沿海社區做影像紀錄、地方刊物與遊程，未談本案的蚵車展覽: https://udn.com/news/story/6885/9376036
+- 現在就提案！一個人也能改變台南──加入2026「台南青年文化行動計畫」（dayseechat，2026-03-13）：內容與聯合報幾乎相同，疑似同一份文化局稿，不算互證: https://dayseechat.com/case-study/case-258/
+- 迴聲社造 Facebook 粉絲專頁：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.facebook.com/Community13uiling/?locale=zh_TW
+- 迴聲社造 Instagram：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.instagram.com/slwlzg_echo/
+
+---
+
 # Glossary (93)
 
 ## Term: Issue-based art (議題本位藝術)
@@ -5026,7 +5293,7 @@ In the international art-education literature the approach is well defined. Atki
 
 ## Term: Socially engaged art (社會參與式藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sea.html
-- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117, K119, K120, K121, K122, K123, K124, K125, K126
+- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117, K119, K120, K121, K122, K123, K124, K125, K126, K130, K131, K132, K134
 
 Definition: Art practice that treats the real participation of people and communities as part of the work, through collaboration and interaction, where process often matters as much as the result.
 
@@ -5042,7 +5309,7 @@ In Education for Socially Engaged Art (Chinese ed. trans. Wu Dai-Rong and Su Yao
 
 ## Term: Community art (社區藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-art.html
-- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111, K127, K129, K124, K125, K128
+- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111, K127, K129, K124, K125, K128, K130, K146, K148, K149, K150, K151
 
 Definition: Art activities carried out within a particular community, interacting with or made together with its residents.
 
@@ -5066,7 +5333,7 @@ Under the Regulations for Public Art Installation, an installation plan must inc
 
 ## Term: Arts education (藝術教育)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-ed.html
-- Related cases: K31, K04, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117, K122, K126, K127, K128
+- Related cases: K31, K04, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117, K122, K126, K127, K128, K131, K132, K134, K151
 
 Definition: Education that cultivates aesthetic sense, expression and understanding through learning and making art, often in schools or communities.
 
@@ -5092,7 +5359,7 @@ Platform note: no Chinese or English source was found that formally defines this
 
 ## Term: Curation (策展)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/curation.html
-- Related cases: K116, K94, K95, K92, K93, K80, K79, K31, K10, K15, K18, K35, K36, K55, K57, K59, K05, K17, K30, K39, K45, K46, K47, K64, K65, K78, K07, K85, K96, K97, K100, K102, K103, K110, K112, K123
+- Related cases: K116, K94, K95, K92, K93, K80, K79, K31, K10, K15, K18, K35, K36, K55, K57, K59, K05, K17, K30, K39, K45, K46, K47, K64, K65, K78, K07, K85, K96, K97, K100, K102, K103, K110, K112, K123, K134, K140
 
 Definition: The work of planning an exhibition - setting its theme, selecting works and arranging how they are interpreted and shown.
 
@@ -5104,7 +5371,7 @@ The platform labels projects presented as exhibitions and planned by a curatoria
 
 ## Term: Arts festivals (藝術節與藝術祭)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/festival.html
-- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K127, K129, K124, K125, K126
+- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K127, K129, K124, K125, K126, K131, K132
 
 Definition: An arts event that concentrates performances, workshops and activities within a set period, often staged in a particular place.
 
@@ -5116,7 +5383,7 @@ The platform groups festivals with residencies because the two often appear toge
 
 ## Term: Artist residency (駐村)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/residency.html
-- Related cases: K89, K90, K91, K79, K19, K16, K23, K34, K56, K22, K27, K32, K41, K42, K45, K46, K47, K48, K49, K50, K53, K54, K58, K62, K78, K80, K83, K84, K85, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K112, K113, K124, K125, K126, K129
+- Related cases: K89, K90, K91, K79, K19, K16, K23, K34, K56, K22, K27, K32, K41, K42, K45, K46, K47, K48, K49, K50, K53, K54, K58, K62, K78, K80, K83, K84, K85, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K112, K113, K124, K125, K126, K129, K131, K132
 
 Definition: An arrangement in which an artist stays in a place for a period to research and create there.
 
@@ -5128,7 +5395,7 @@ In issue-based projects, residencies often give artists time to get to know a pl
 
 ## Term: Co-creation (共創／共同創作)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/co-creation.html
-- Related cases: K113, K86, K87, K88, K84, K81, K83, K17, K01, K20, K13, K37, K34, K54, K57, K09, K23, K41, K61, K65, K78, K127, K128
+- Related cases: K113, K86, K87, K88, K84, K81, K83, K17, K01, K20, K13, K37, K34, K54, K57, K09, K23, K41, K61, K65, K78, K127, K128, K151
 
 Artists and participants decide on and complete the work together, rather than the artist creating alone.
 
@@ -5140,7 +5407,7 @@ The platform reminds readers that a report saying "residents took part" does not
 
 ## Term: Fieldwork (田野調查)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/fieldwork.html
-- Related cases: K115, K81, K83, K79, K05, K29, K16, K32, K34, K37, K59, K41, K42, K47, K08, K78
+- Related cases: K115, K81, K83, K79, K05, K29, K16, K32, K34, K37, K59, K41, K42, K47, K08, K78, K146, K147, K148, K151
 
 Going to the site and gathering data directly through observation, interviews and similar means.
 
@@ -5152,7 +5419,7 @@ The platform's planned in-depth reporting is based on field interviews, recordin
 
 ## Term: Oral history (口述歷史)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/oral-history.html
-- Related cases: K115, K113, K104, K105, K50, K79, K08, K13, K10, K03, K59, K04, K26, K54, K07, K61, K78, K106
+- Related cases: K115, K113, K104, K105, K50, K79, K08, K13, K10, K03, K59, K04, K26, K54, K07, K61, K78, K106, K146, K150
 
 Asking people to tell their own experiences and recording them, so ordinary people's memories become historical material.
 
@@ -5227,7 +5494,7 @@ Note that "land art festival" is not quite the same as the English term land art
 
 ## Term: Empowerment (培力（賦權）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/empowerment.html
-- Related cases: K117, K18, K26, K34, K37, K51, K14, K78
+- Related cases: K117, K18, K26, K34, K37, K51, K14, K78, K146
 
 Helping people or communities gradually gain the ability to raise and solve problems themselves.
 
@@ -5239,7 +5506,7 @@ Whether empowerment is truly achieved is hard to measure. The Futurists review, 
 
 ## Term: Social housing (社會住宅（社宅）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-housing.html
-- Related cases: K13, K18, K12, K49, K63, K65, K77, K123
+- Related cases: K13, K18, K12, K49, K63, K65, K77, K123, K144
 
 Housing built by government or with government incentives, for rent only.
 
@@ -5317,7 +5584,7 @@ Among the platform's cases, the Yijia Art Museum project envisions turning the v
 
 ## Term: Installation art (裝置（裝置藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/installation.html
-- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125
+- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125, K132, K134, K136
 
 Large-scale, mixed-media work, often made for a specific place or time, in which the whole space is the work.
 
@@ -5329,7 +5596,7 @@ In the platform's "art form" filter, installation is one of the most common form
 
 ## Term: Sound art (聲音（聲音藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sound-art.html
-- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113, K120, K121, K122, K126
+- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113, K120, K121, K122, K126, K130
 
 Art that uses sound as both its medium and its subject.
 
@@ -5402,7 +5669,7 @@ Among the platform's cases, Mend the Dragon (K19) has an artist guiding elders a
 
 ## Term: Social prescribing (社會處方（社會處方箋）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-prescribing.html
-- Related cases: K13
+- Related cases: K13, K150
 
 Health workers refer people to community resources such as arts, gardening, exercise and shared meals to improve physical and mental health.
 
@@ -5445,7 +5712,7 @@ Among the platform's cases, the Romantic Route 3 Art Festival (K22) is part of t
 
 ## Term: Individual artist's work (藝術家個人創作)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/solo-artist.html
-- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118
+- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118, K133, K135, K136, K137, K138, K139, K140, K141, K142, K143, K144, K145, K147
 
 Definition: Work conceived and made by an artist alone, without resident co-creation (the platform's category, used as a contrast to participatory practice).
 
@@ -5482,7 +5749,7 @@ The platform therefore prefers more specific terms such as community art or soci
 
 ## Term: Community empowerment / community building (shequ yingzao) (社區營造)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-building.html
-- Related cases: K114, K85, K83, K78, K127
+- Related cases: K114, K85, K83, K78, K127, K149, K151
 
 Definition: A policy approach promoted by Taiwan's Council for Cultural Affairs since 1994, building community by having residents solve shared problems together and strengthen ties; often the backdrop to community art.
 
@@ -5505,7 +5772,7 @@ It is often used alongside "arts education" but the scope differs: the policy sp
 
 ## Term: Indigenous peoples (including tribes/communities) (原住民族（含部落）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/indigenous.html
-- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125
+- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125, K144, K145
 
 A legal term defined by Taiwan's Indigenous Peoples Basic Law; the platform's "Indigenous culture" issue marks related cases.
 
@@ -5579,7 +5846,7 @@ This is a platform rule, not a judgement that the reports are unreliable: a pres
 
 ## Term: Community theatre (社區劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-theatre.html
-- Related cases: K41, K51, K61, K129
+- Related cases: K41, K51, K61, K129, K146, K149, K150
 
 Definition: A form of theatre taken part in by residents themselves, developed through collective improvisation and not aimed at professional performance.
 
@@ -5639,7 +5906,7 @@ The platform has several cases with migrant workers as participants, such as Sun
 
 ## Term: Local memory (地方記憶)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/local-memory.html
-- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125
+- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125, K137, K146, K149, K150, K151
 
 Residents' shared recollections of a place: its scenes, stories and ways of life.
 
@@ -5975,7 +6242,7 @@ Two provisions matter most to the platform's education side: Article 16(2) requi
 
 ## Term: Applied Theatre (應用劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/applied-theatre.html
-- Related cases: K51, K50, K104, K105, K106, K119
+- Related cases: K51, K50, K104, K105, K106, K119, K150
 
 An umbrella term for using theatre outside conventional stages, with particular groups and in particular settings, for educational or social ends, often involving the audience.
 
@@ -6030,7 +6297,7 @@ It is close to community building but stresses placing art within cross-sector l
 
 ## Term: Arts and Health (藝術與健康)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/arts-and-health.html
-- Related cases: K13
+- Related cases: K13, K150
 
 A cross-disciplinary field that uses arts engagement and arts therapies to promote the physical and mental health and wellbeing of individuals and groups.
 
@@ -6076,7 +6343,7 @@ PAR is strongly influenced by Paulo Freire's thought and is related to critical 
 
 ## Term: Place-Based Education (地方本位教育)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/place-based-education.html
-- Related cases: K31, K67, K66, K68
+- Related cases: K31, K67, K66, K68, K151
 
 An educational approach that uses the local community and environment as a starting point to teach across subjects and to raise students as active local citizens.
 
@@ -6180,7 +6447,7 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -6214,7 +6481,7 @@ Migrant workers, youth, often-labelled groups; the point is to hand narrative co
 
 ## Teaching method: Community theatre & collective improvisation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/theatre.html
-- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104
+- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150
 
 Don’t teach acting; use theatre games and collective improvisation so residents turn their own lives into a play.
 
@@ -6248,7 +6515,7 @@ Labour, local memory; suits participants who would rather not be seen.
 
 ## Teaching method: Local & found-material making
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html
-- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128
+- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128, K137
 
 Make work from local or discarded materials — fishing nets, driftwood, marine debris, old banners — so the material itself carries the issue.
 
@@ -6265,7 +6532,7 @@ Environment, community; fuses action (a cleanup) with creation.
 
 ## Teaching method: Field walks, maps & perception archives
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/walk.html
-- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126, K81
+- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126, K81, K122
 
 Take participants on a field walk and gather their observations with maps, worksheets or a stamp-and-file system.
 
@@ -6282,7 +6549,7 @@ Getting to know a place, urban change; good for families and students.
 
 ## Teaching method: Found documents & artefacts as provocation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/document.html
-- Cases using this method: K10, K37, K39, K59, K64, K110, K11, K134
+- Cases using this method: K10, K37, K39, K59, K64, K110, K11, K134, K130, K131, K137
 
 Start from a real historical document, collection or artefact, letting the big question grow from a concrete object rather than a teacher-set topic.
 
@@ -6299,7 +6566,7 @@ History, identity, aesthetic education; the key move for letting issues emerge f
 
 ## Teaching method: Cross-generational co-creation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/intergen.html
-- Cases using this method: K114, K10, K24, K33, K54, K59, K107
+- Cases using this method: K114, K10, K24, K33, K54, K59, K107, K146
 
 Deliberately put different generations — elders with students or dancers — in the same group, so memory and skills pass on through interaction.
 
@@ -6368,7 +6635,7 @@ Indigenous and Hakka cultures, reviving traditional crafts; lets local knowledge
 
 ## Teaching method: Place-based curation: turning an idle space or a locality into a site for work
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/placecuration.html
-- Cases using this method: K78, K70, K71
+- Cases using this method: K78, K70, K71, K102
 
 Not a show in a white cube, but taking ‘a place / an idle space’ as the unit and using curation to string together survey, commissioning or co-creation, and display, so the space itself is seen anew and used. Unlike the method card ‘creating and performing on site, leaving the work in place (site)’, which is about making one work on site, this is about using curation to organise and keep reactivating a whole space or locality.
 
@@ -6385,7 +6652,7 @@ Idle old houses and ‘mosquito halls’, port towns and old streets, heritage a
 
 ## Teaching method: Long-term fieldwork and gathering on site
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/survey.html
-- Cases using this method: K136, K138, K139, K08, K79, K140, K141, K142, K143, K144, K145
+- Cases using this method: K136, K138, K139, K08, K79, K140, K141, K142, K143, K144, K145, K147, K148
 
 The maker returns again and again to the same place, over months or decades, gathering the state of the site and its changes into images or documents that can be taken away. Unlike walking tours, the camera and the notebook are in the maker's hands, not the participants'; unlike creating and performing on site and leaving the work in place, the result does not stay in place but goes back to a gallery or into print. It is one application of fieldwork to issue-based art.
 
