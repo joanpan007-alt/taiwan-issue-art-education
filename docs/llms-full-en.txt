@@ -6,7 +6,7 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-16
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-17
 - Contents: 150 cases, 93 terms, 13 teaching methods
 
 ---
@@ -1304,6 +1304,7 @@ Confirmed as verified after your review (November 2026). On Nov 3, 2026 a GPI re
 - 2019 義家藝館3.0 關於計畫（國立臺北藝術大學×臺北榮譽國民之家，計畫團隊網站）: https://2019824.webnode.tw/%E9%A6%96%E9%A0%81/
 - 《義家藝館》教學暨創作計畫團隊（計畫團隊網站）: https://vm3vm06tjp6.wixsite.com/tnuaedu/blank-5
 - 不合時宜之必要：讀吳岱融《當教學成為形式：一個教育性藝術計畫的生成與反響》（曾怡，GPI 政府出版品資訊網，2022-06-15）: https://gpi.culture.tw/news/16093
+- 《義家藝館 When a Home Becomes a Museum》計畫官方網站（國立臺北藝術大學藝術與人文教育研究所；含典藏、研究、展演、學習、藝術家教師、延伸閱讀等檔案庫分頁，與兩檔線上互動特展）: https://narrativevessel.org/#home/index
 
 ---
 

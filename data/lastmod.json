@@ -1,4 +1,4 @@
-{"version":1,"note":"內容指紋與平台更新日；由 scripts/gen_static.js 維護，勿手動修改。指紋不含 editNote。","updated":"2026-12-16","items":{
+{"version":1,"note":"內容指紋與平台更新日；由 scripts/gen_static.js 維護，勿手動修改。指紋不含 editNote。","updated":"2026-12-17","items":{
 "case:k01":{"h":"be0db4a672231622","d":"2026-12-16"},
 "case:k02":{"h":"6509cd9b805d9992","d":"2026-12-16"},
 "case:k03":{"h":"74e20a5cba6a80cd","d":"2026-12-16"},
@@ -86,7 +86,7 @@
 "case:k34":{"h":"36d99aaf55c9776a","d":"2026-12-15"},
 "case:k35":{"h":"ef8c26cfe5c4dc1f","d":"2026-12-15"},
 "case:k36":{"h":"4670e88c481da164","d":"2026-12-15"},
-"case:k37":{"h":"10451a9b96e455d9","d":"2026-12-16"},
+"case:k37":{"h":"08795a4ac9498088","d":"2026-12-17"},
 "case:k38":{"h":"07884f425854bb44","d":"2026-12-16"},
 "case:k39":{"h":"adaac3a07ff75a04","d":"2026-12-16"},
 "case:k40":{"h":"3109af73e08ede5b","d":"2026-12-15"},
@@ -154,11 +154,11 @@
 "issue:environment":{"h":"ee7d58fcf7608e5b","d":"2026-12-16"},
 "issue:gender":{"h":"e18723a91dad94f3","d":"2026-12-16"},
 "issue:hakka-culture":{"h":"23b214241c224071","d":"2026-12-16"},
-"issue:identity-historical-memory":{"h":"e044dd67d9b408fd","d":"2026-12-16"},
+"issue:identity-historical-memory":{"h":"7f943fba2d35945d","d":"2026-12-17"},
 "issue:indigenous-cultures":{"h":"00a4541e62ca9f2a","d":"2026-12-16"},
 "issue:labor-human-rights":{"h":"e62f2404f590e117","d":"2026-12-16"},
 "issue:life-growth":{"h":"cfee026babbb8c2b","d":"2026-12-16"},
-"issue:local-memory":{"h":"4b547a2fea8cdee8","d":"2026-12-16"},
+"issue:local-memory":{"h":"51957b5f06304f28","d":"2026-12-17"},
 "issue:migration":{"h":"02464315b6feaae6","d":"2026-12-16"},
 "issue:ocean":{"h":"617df0e1f03b1f43","d":"2026-12-16"},
 "issue:social-housing":{"h":"e47fe73f36b77b41","d":"2026-12-16"},

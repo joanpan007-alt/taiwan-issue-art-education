@@ -6,11 +6,11 @@
 - 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
 - 語言：繁體中文為主；英文版另見 llms-full-en.txt。
 - 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
-- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-16
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-17
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：150 筆案例、93 條名詞、13 種教學方法，約 754 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：150 筆案例、93 條名詞、13 種教學方法，約 755 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -57,7 +57,7 @@
 - [交會地方・藝駐共創（臺東藝術駐地共創計畫）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k34.html)：台東・2021 起（2021 復返、2022 復返：海洋的節奏、2023 複複返、2024 怎麼絆、2026 伏流）
 - [「交織・故事」展覽（土坂村 Sadiljapan 老屋）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k35.html)：台東・2026（報導 10/29，稱「即日起」展出，展期起訖未提及）
 - [泛‧南‧島藝術祭（高雄市立美術館 2021 夏季大展）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k36.html)：高雄・2021（7/17–10/31，依高美館官網新聞稿；2022/5/7–6/26 另有美國華府海外展）
-- [義家藝館（系列）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k37.html)：台北・2014 起（團隊 2014 年進入臺北榮譽國民之家；2016 年起以《義家藝館》為名，每年於國際博物館日發表半日展；GPI 2022 年書評稱為長達 8 年的互動；2019 年於 5/18 發表、適逢義士來臺 65 年）
+- [義家藝館（系列）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k37.html)：台北・2014 起（團隊 2014 年進入臺北榮譽國民之家；2016 年起以《義家藝館》為名，每年於國際博物館日發表半日展；GPI 2022 年書評稱為長達 8 年的互動；2019 年於 5/18 發表、適逢義士來臺 65 年；計畫官方網站顯示至 2026 年仍在進行，其研究頁的藝術家教師日誌年份標籤含 2026，並列出 2026 年藝術家教師八人）
 - [逆風計畫（誠正中學）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k38.html)：新竹・2017 起（2018/7/12 起在台北辦影像展，展期依台灣好基金會頁面為 7/12–7/30，該頁未標年份）
 - [「聽見上河的聲音」國立故宮博物院非典型教育展（誠正中學）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k39.html)：新竹・2019（12/20–12/29）
 - [原型樂園（Prototype Paradise）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k40.html)：台北,台東・2012 起（2012 年正式開始運作；本平台讀得到的計畫為 2015、2023、2026）
