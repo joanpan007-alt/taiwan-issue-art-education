@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-19
-- Contents: 150 cases, 93 terms, 13 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-20
+- Contents: 152 cases, 93 terms, 13 teaching methods
 
 ---
 
-# Cases (150)
+# Cases (152)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -621,6 +621,7 @@ Previously confirmed by human review (October 2026). The 2019 year and third-edi
 - Curated Relations: East Asian Collaborative Models in Contemporary Performance（OnCurating）: https://on-curating.org/issues/issue-61/issue-61-reader/curated-relations-east-asian-collaborative-models-in-contemporary-performance.html
 - 北藝中心第9屆亞當計畫登場「關係待確，藝術未滿」串起亞洲藝術網絡（自由時報，董柏廷，2026-10-16）: https://art.ltn.com.tw/article/paper/1774654
 - 北藝中心2026亞當計畫登場！以藝術家為核心（品味風，2026-10-16；與上篇應出自同一主辦資料）: https://www.savorlifestyle.com/20261016-1/
+- 〈第8屆「亞當計畫」揭幕 首度推出表演策展人學院〉（PAR 表演藝術雜誌，吳岸樺，2024-08-23；僅讀到作者列表頁的文章摘要，未讀全文）：第8屆、14 個國家、逾 200 位藝術家與策展人、主題「舞動時態」、首度與國家文化藝術基金會合作推出「表演策展人學院」: https://par.npac-ntch.org/tw/article/photoer/1720665145814000
 
 ---
 
@@ -674,7 +675,7 @@ Previously confirmed by human review (October 2026). The newly added museum page
 
 Nine artist units first lived in the housing to do fieldwork; the works included installation, performance, video, a play-reading workshop and an exploration map. Residents provided old photos and life stories, a theatre workshop invited them to talk about “moving house”, and spaces not usually open, such as the rooftop and mailbox areas, were opened; some residents also recorded daily life with small cameras the artists provided, and the footage was edited into a film.
 
-Workshops during the run included play reading and family crafts. A critical essay by the curator questions measuring community empowerment by KPIs and asks what public art leaves residents after the project ends.
+Workshops during the run included play reading and family crafts. A critical essay by the curator questions measuring community empowerment by KPIs and asks what public art leaves residents after the project ends. The project also includes an “Organic Life Petri Dish” series of talks and workshops planned by the curator Zeng Zhewei, with artists, an architect, a speculative designer and a design theorist among the speakers, for example a workshop led by the artist Lü Zonghan on making materials from organic waste (The News Lens, 6 October 2025; the article gives no dates for the sessions).
 
 ### What the sources say
 This is a critical essay by a curator. The author questions measuring community empowerment by KPIs and asks what the public art will leave residents after the project ends.
@@ -689,6 +690,7 @@ The curator’s own critical essay asks the question an educator should ask: onc
 - At the end of a project ask: setting KPIs aside, what is left for residents?
 - Hand residents small cameras to record daily life, then edit the footage into a film.
 - Use play reading, board games, songs and other forms to give residents’ stories different outlets.
+- Run a series of cross-disciplinary talks and workshops (for example making materials from organic waste) that turn ‘future living’ into topics people can discuss and make with their hands.
 
 ### Verification note
 Confirmed: besides The Reporter's on-site critique, an official Taichung City (Housing Development Engineering Office) news release (2025-10-18) and the Artemperor exhibition page independently corroborate the core facts — organized by the Taichung City Housing Development Engineering Office, curated and run by Haobanshe, shown at Beitun and Wuqi Sanmin social housing, 17-26 Oct 2025, 9 artists/groups, with artists doing prior in-residence fieldwork — matching The Reporter, so it is upgraded to confirmed. The resident-participation details (old photos and life stories, a theater/script-reading workshop on 'moving house', opening rooftops and mailbox areas) still rest mainly on The Reporter alone. (Daily source expansion, 2026-11-14) Added on 6 Dec 2026: the project website and a Watchmedia report support residents’ video recording, their stories and the workshop schedule; the old photos and mailbox area are still only in The Reporter.
@@ -700,6 +702,7 @@ Confirmed: besides The Reporter's on-site critique, an official Taichung City (H
 - For Future_未來學家 計畫網站：居民故事（主辦臺中市住宅發展工程處、執行好伴社計）: https://forfuture.tw/middle-%E2%80%94-story
 - For Future_未來學家 計畫網站：展覽日程: https://forfuture.tw/middle-%E2%80%94-exhibition-schedule
 - 探討藝術串連城市生活 《未來學家》計畫成果展開跑（觀傳媒，廖妙茜，2025-10-18，Yahoo 轉載）: https://tw.news.yahoo.com/%E6%8E%A2%E8%A8%8E%E8%97%9D%E8%A1%93%E4%B8%B2%E9%80%A3%E5%9F%8E%E5%B8%82%E7%94%9F%E6%B4%BB-%E5%8F%B0%E4%B8%AD%E5%B8%82%E7%A4%BE%E6%9C%83%E4%BD%8F%E5%AE%85%E5%85%AC%E5%85%B1%E8%97%9D%E8%A1%93-%E6%9C%AA%E4%BE%86%E5%AD%B8%E5%AE%B6-%E8%A8%88%E7%95%AB%E6%88%90%E6%9E%9C%E5%B1%95%E9%96%8B%E8%B7%91-143748363.html
+- 談「有機生活培養皿」（上）：我們對社會住宅的想像是什麼？（關鍵評論網 TNL 特稿，温語晨，2025-10-06）：寫 2025 年好伴社計以北屯與梧棲社宅為基地啟動《未來學家》，曾哲偉受邀策劃「有機生活培養皿」系列講座與工作坊（含藝術家呂宗翰以廢棄有機物製作自造材料的工作坊）；未寫場次日期與居民參與方式: https://www.thenewslens.com/article/259455
 
 ---
 
@@ -710,11 +713,11 @@ Confirmed: besides The Reporter's on-site critique, an official Taichung City (H
 - Team / organiser: Indigenous Peoples Cultural Foundation (organizer); Taoyuan City Indigenous Peoples Affairs Dept. (partner); KIRI Indigenous Peoples Cultural and Creative Park (co-organizer); artists Ali Istanda (Hu Chia-yu), Siyat Moses (Juan Yuan-min) and maya' a taboeh hayawan (Luo Yuan)
 
 ### Summary
-Bu-Long Project (Open, and next art lab) is a 2026 residency and event series at the KIRI International Indigenous Cultural and Creative Park in Qingpu, Taoyuan. The official page gives 1 July – 31 August, while earlier reports say a June–August residency; the two may refer to different phases and still need confirming with the organiser.
+Bu-Long Project (Open, and next art lab) is a 2026 residency and event series at the KIRI International Indigenous Cultural and Creative Park in Qingpu, Taoyuan. The official page gives 1 July – 31 August, and the organiser’s press release of 29 September 2026 says the three artists were in residence at KIRI for two months, July to August; an earlier June press release instead says the open studios ran June to August, so the wording of the dates differs and still needs confirming with the organiser.
 
-Three young Indigenous artists were in residence in Qingpu and ran free participatory workshops using local materials such as ponds, temple incense ash and fallen leaves, recalling pond memories lost to development; one artist guided elders at a community health station to turn pond-life experiences into printmaking material.
+Three young Indigenous artists were in residence in Qingpu and ran free participatory workshops using local materials such as ponds, temple incense ash and fallen leaves, recalling pond memories lost to development; one artist guided elders at a community health station to turn pond-life experiences into printmaking material. In the organiser’s September release, “Bu-Long Project” refers to the work of the Bunun artist Ali Istanda, developed from the yellow-dragon legend of the Laojie River and set against aerial images and the pond landscape of Taoyuan.
 
-The official programme also includes a “Qingpu Sensing Database” city exploration: participants pick up an Exploration Notebook, visit old settlements, ponds and the Laojie River, collect stamps and file them on the 4th floor.
+The official programme also includes a “Qingpu Sensing Database” city exploration: participants pick up an Exploration Notebook, visit old settlements, ponds and the Laojie River, collect stamps and file them on the 4th floor. The organiser’s release adds that the residency’s results exhibition “Who Says Tana Can’t Grow Here?”, curated by Piling Citey, opened with a tea reception at KIRI on 26 September and ran from 24 September to 1 November in the third-floor preparation room at KIRI; the earlier announced showing at the 2026 Taiwan Design Expo is not mentioned in that release.
 
 ### What the sources say
 The report says visitors could book to create with the artists, and one artist guided elders at a day-care center to turn their pond-side life experiences into printmaking material. The official page frames the programme as re-seeing, sensing and reading Qingpu, covering land memory, urban change and the history of different groups living together; visitors pick up an Exploration Notebook, collect stamps and archive them on the 4th floor, and workshops require registration. Listed workshops are Bu Long Project: Scales Erupting (Hu), Rmdax Memory Developing: Tetra Pak Printmaking (Juan) and ki:ki:im Wasteland Exploration: Body Messages (Luo).
@@ -726,15 +729,18 @@ The artist guiding elders to turn “pond-life experience” into printmaking ma
 - Guide elders to turn pond-life experience into printmaking material.
 - Run workshops with local materials such as ponds, temple incense ash and fallen leaves.
 - Design a walking worksheet from an exploration notebook, stamps and filing.
+- Have the artists work in residence inside shops of the park, so the public can watch the making up close and book to join in.
+- After the residency, hold a results exhibition that brings back the process of the artists meeting the place, the shops and the participants.
 
 ### Verification note
-Previously confirmed by human review (October 2026). Two newly added official pages agree with earlier reports on the organizer, the three artists, the venue and the workshops; the residency/programme dates differ between sources, and the September exhibition is not confirmed by the new sources.
+Previously confirmed by human review (October 2026). Two newly added official pages agree with earlier reports on the organizer, the three artists, the venue and the workshops; the residency/programme dates differ between sources, and the September exhibition is not confirmed by the new sources. (Added 19 December 2026: the foundation’s own release of 29 September (first-party, not counted as independent corroboration) gives a July–August residency and an exhibition at KIRI from 24 September to 1 November, and describes “Bu-Long Project” as Ali Istanda’s work.)
 
 ### Sources (original titles and links)
 - 原文會「補龍計畫」報導（Yahoo 奇摩新聞，2026.6）: https://n.yam.com/Article/20260611732557
 - 「補龍計畫」報導（中央社訊息平台）: https://cna.com.tw/postwrite/chi/436028
 - 2026 Open, and next 藝想實驗場（原住民族文化事業基金會 Pulima）: https://www.pulima.com.tw/Pulima/2026openandnext.aspx
 - 2026 Open, and next 藝想實驗場：城市探索行動—青埔感知資料庫（matsucc.gov.tw 公告）: https://matsucc.gov.tw/2026-open-and-next-%E8%97%9D%E6%83%B3%E5%AF%A6%E9%A9%97%E5%A0%B4%EF%BC%9A%E5%9F%8E%E5%B8%82%E6%8E%A2%E7%B4%A2%E8%A1%8C%E5%8B%95%E9%9D%92%E5%9F%94%E6%84%9F%E7%9F%A5%E8%B3%87%E6%96%99%E5%BA%AB/
+- 「Open, and next 藝想實驗場」成果展《誰說這裡不能種 tana？》開幕（中央社訊息平台，原住民族文化事業基金會新聞稿，2026-09-29；主辦方一手資料）：三位藝術家 7 至 8 月在 KIRI 駐村兩個月；成果展 9/24–11/1 於 KIRI 3 樓備展間，9/26 開幕茶會，策展人 Pilin…: https://www.cna.com.tw/postwrite/chi/445403
 
 ---
 
@@ -788,6 +794,7 @@ In a large festival, having schoolchildren gather and make local crafts passes H
 ### Techniques
 - Have local schoolchildren take part in gathering and making local crafts such as fan-palm fans and blessing brooms, passing Hakka village skills to the next generation.
 - Place a large festival's works along the highway's Hakka villages so visitors can enter from the point nearest home.
+- For the opening, ask more than 2,000 people to lay persimmon-cake-shaped cushions and large bamboo-woven persimmon trays across Ketagalan Boulevard in front of the Presidential Office, together forming a land-art piece.
 
 ### Verification note
 Confirmed: Taiwan News (2019) reports the first edition's opening and the Route 3 scale; NOWnews recaps the first edition's 70-odd artists, 50 works, 100 activities and the 2020 Good Design Award; artist counts differ across sources, both noted.
@@ -795,6 +802,7 @@ Confirmed: Taiwan News (2019) reports the first edition's opening and the Route 
 ### Sources (original titles and links)
 - 2019 浪漫台三線藝術季開幕報導（台灣英文新聞，2019-12-09／圖片中央社）：台三線沿線 10 鄉鎮市、國內外 50 多位藝術家與團隊、客家文藝復興主題: https://www.taiwannews.com.tw/zh/news/3833538
 - 〈台三線藝術季學校〉回顧 2019 首屆逾 70 位藝術家、50 件作品、100 場活動並獲 2020 Good Design Award（NOWnews 今日新聞）: https://www.nownews.com/news/5876868
+- 「台三線浪漫藝術季」150公里跨域開展 這些地方超有看頭！（商業周刊，黃健誠，2019-10-21）：10/19 在凱達格蘭大道以「曬柿海」地景藝術開幕、展期 58 天、橫跨 5 縣市 150 公里、6 國 56 位藝術家、58 件作品: https://www.businesstoday.com.tw/article/category/80730/post/201910210038/
 
 ---
 
@@ -2137,7 +2145,7 @@ Verified: Hakka News (Li Tai-yuan, 2023-12-23) and PeoPo (Wang Zheng-kui, 2023-1
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k62.html
 - Status: Verified
 - Place and year: Luzhunan old courtyard-house settlement (c. 50 sanheyuan), Toufen, Miaoli; Tongtian Temple, 2018 (5th ed., 14 Feb - 2 Mar)
-- Team / organiser: Organised by the Miaoli County Traditional Settlement Culture Association (founder Lin Guang-qing); 2018 chief director Li Xiao-ping, visual director Chu De-i
+- Team / organiser: Organised by the Miaoli County Traditional Settlement Culture Association (founder Lin Guang-qing); 2018 chief director Li Xiao-ping, visual director Chu De-i; Associate Professor Liu Hui-ling of TNUA's Graduate Institute of Arts Administration and Management as marketing director, who also brought her students into the village to start art actions
 
 ### Summary
 Luzhunan is Toufen's only large surviving courtyard-house settlement (about 50 sanheyuan), preserved by accident when a 1968 industrial-zone building ban froze it. Porcelain-brand founder Lin Guang-qing launched the 'Luzhunan Lantern Good-Fortune Festival' in 2014, built each year on Lantern-Festival customs. The 2018 5th edition was expanded (14 Feb - 2 Mar), bringing in National Award for Arts winner Li Xiao-ping as chief director and the Ju Percussion Group for the Lantern Festival, with six artist groups making 12 works in the old houses. Li stressed not upstaging locals: 'the locals and the reviving local tradition are the protagonists.'
@@ -2158,6 +2166,7 @@ Confirmed: two China Times reports (incl. a Yahoo repost) corroborate the 2018 5
 ### Sources (original titles and links)
 - 李小平幫蘆竹湳打造藝術表情（中國時報，2018-02-22）：2018 第 5 屆、六組藝術家 12 件作品、李小平稱村民才是主角: https://www.chinatimes.com/realtimenews/20180222000631-263301
 - 蘆竹湳藝術祭 國家級團隊助陣（中時／Yahoo新聞）：第五年、李小平總導演、朱宗慶打擊樂團、2/14–3/2、林光清 2014 發起: https://tw.news.yahoo.com/%E8%98%86%E7%AB%B9%E6%B9%B3%E8%97%9D%E8%A1%93%E7%A5%AD-%E5%9C%8B%E5%AE%B6%E7%B4%9A%E5%9C%98%E9%9A%8A%E5%8A%A9%E9%99%A3-090200570.html
+- 【地方再現—藝術社會實踐論壇】講座紀錄〈第二場〉藝術人的社會實踐—藝術與社區的交陪：蘆竹湳好采頭藝術祭（國立臺北藝術大學高等教育深耕計畫，藝推中心發布，2021-03-26）：主講人為北藝大藝術行政與管理研究所劉蕙苓副教授；記載其在蘆竹湳蹲點四年、民國107（2018）年擔任行銷總監並帶學生進村發起藝術行動、民國10…: https://hespo.tnua.edu.tw/nss/main/freeze/5a9759adef37531ea27bf1b0/BWyvBDl4326/605cc3a7cc750b502ade086b
 
 ---
 
@@ -3366,10 +3375,10 @@ Turning four railway stations into galleries linked by an art bus treats a rail 
 - Invite transnational artists who have settled locally to create, blurring the line between outsider and local.
 
 ### Verification note
-To be verified: so far only Smile Taiwan reports the 9th edition 'World as Guests', without stating the year (roughly 2023); a second source and the exact year are needed. This run also read Taiwan Panorama (via UDN, 5 Nov 2025): it says the 2024 edition's headline was this theme and that 2025 is the tenth edition, which differs from this page's 'c. 2023' estimate; but it never says '9th edition', and 2019 was the 5th (k54), so edition numbers and years do not reconcile. The year was left unchanged pending human judgement.
+To be verified: so far only Smile Taiwan reports the 9th edition 'World as Guests', without stating the year (roughly 2023); a second source and the exact year are needed. This run also read Taiwan Panorama (via UDN, 5 Nov 2025): it says the 2024 edition's headline was this theme and that 2025 is the tenth edition, which differs from this page's 'c. 2023' estimate; but it never says '9th edition', and 2019 was the 5th (k54), so edition numbers and years do not reconcile. The year was left unchanged pending human judgement. (Added 19 December 2026: the Smile Taiwan piece was published on 25 November 2024 and is marked as an advertorial; it calls “this year” the ninth edition, pointing to 2024, which fits Taiwan Panorama (2024 headline theme; 2025 the tenth edition) but not this page’s “c. 2023”; k54 records 2019 as the 5th edition and the sources do not say whether a year was skipped. The year field is unchanged pending human judgement; an advertorial does not count as an independent source.)
 
 ### Sources (original titles and links)
-- 頭城老街文化藝術季第九屆『藝驛・緣鄉——世界來作客』與台鐵合作車站變藝廊、古巴藝術家雷岱爾（天下微笑台灣）: https://smiletaiwan.cw.com.tw/article/7683
+- 頭城老街文化藝術季第九屆『藝驛・緣鄉——世界來作客』與台鐵合作車站變藝廊、古巴藝術家雷岱爾（天下微笑台灣）（本次讀到：刊登日 2024-11-25，署名秦雅如，標示為天下整合傳播部廣編企劃）: https://smiletaiwan.cw.com.tw/article/7683
 - 古蹟．漁港．藝術季 頭城老街（台灣光華雜誌，聯合新聞網轉載，2025-11-05）：寫 2024 年主打《藝驛．緣鄉──世界來作客》並邀日本宮城互辦、2025 年為第十屆；四個車站作展場的段落未註明年份，未寫第 9 屆字樣: https://udn.com/news/story/6845/9118610
 
 ---
@@ -3712,7 +3721,7 @@ Confirmed: the Yam / Dacheng report and UDN agree on the theme 'Original Heart',
 ### Summary
 Dianguang (Kaadaadaan) in Guanshan, Taitung, was formerly called Leigonghuo. In the 1896 Battle of Leigonghuo the local Amis used bamboo cannon to repel remnant Qing troops who coveted their land. 'The Tale of Leigonghuo' is the tribe's play bringing that history to the stage.
 
-Elders adapted the history into a play performed by the people themselves. A 2013 citizen-journalism report records the drama version, part of a community-regeneration series, being performed for the first time in the harvested Dianguang rice field: it opened with Amis songs and retold the story with home-made props and comic, exaggerated acting.
+Elders adapted the history into a play performed by the people themselves. A 2013 citizen-journalism report records the drama version, part of a community-regeneration series, being performed for the first time in the harvested Dianguang rice field: it opened with Amis songs and retold the story with home-made props and comic, exaggerated acting. Public Television’s “Our Island” feature (2022) tells it slightly differently: the story was oral history among the elders, which the headman Zhang Wansheng collected and wrote down; Pan Baoying and Huang Xunping of the Dianguang Community Development Association then set about adapting it into a play. It began as a community project to keep the elderly company, with the Taipei National University of the Arts helping with rehearsal direction and with costumes, stage and props, while residents took the lead.
 
 The play went on being performed. A 2019 account describes it as performed entirely in the mother tongue with sets built from rice straw, with participation widening from mostly elders in the first year to three generations. 2023 reports call that year's staging the 11th, by then expanded into the 'Leigonghuo Culture and Life Festival'.
 
@@ -3727,15 +3736,17 @@ Elders adapting tribal memory into a play staged in their own rice field is a si
 - Open with Amis songs and use home-made props to restage the historical event.
 - Perform in the mother tongue with rice-straw sets, making language and land part of the play.
 - Over the years, bring three generations onto the stage together.
+- First write down the elders’ oral history, then adapt it into a play, so that spoken memory becomes a script that can be rehearsed.
 
 ### Verification note
-To be verified: details of the 2013 first rice-field staging still rest on a single 2013 PeoPo citizen report. Sources from 2019 and 2023 read this time confirm the play kept being performed (2023 was the 11th time, consistent with a 2013 start), but none states a 2013 premiere outright, and the 2013 report itself mentions 'recent performances', so whether it was the very first staging is unconfirmed.
+To be verified: details of the 2013 first rice-field staging still rest on a single 2013 PeoPo citizen report. Sources from 2019 and 2023 read this time confirm the play kept being performed (2023 was the 11th time, consistent with a 2013 start), but none states a 2013 premiere outright, and the 2013 report itself mentions 'recent performances', so whether it was the very first staging is unconfirmed. (Added 19 December 2026: the 2022 Public Television feature confirms the play grew out of a community project, is led by residents and is staged yearly in the fallow rice fields, but likewise gives no start year; the 2013 premiere still rests on one PeoPo report, so it stays unverified.)
 
 ### Sources (original titles and links)
 - 雷公火之役電光首演（戲劇版）（PeoPo 公民新聞，2013）：1896 雷公火之役、耆老改編、首度在電光稻田演出: https://www.peopo.org/news/226173
 - 『戲說雷公火』電光部落稻香劇場開演（PeoPo 公民新聞，2023-12-18，王政魁）：第 11 次演出: https://www.peopo.org/news/666941
 - 關山電光火生活節 邀民眾認識電光部落（原視新聞網，2023-12-22）：邁入演出第 11 年: https://news.ipcf.org.tw/107386
 - 戲說雷公火×巴歌浪辦桌（台東製造，2019-09-27）：收割後農田舞台、全母語演出、三代參與: https://www.zztaitung.com/16377/1071215
+- 《獨立特派員》台東關山電光部落 農村慶典傳承族群創生文化（公視新聞網，2022-03-21，更新 2022-03-28）：《戲說雷公火》起於陪伴老人的社造計畫，由電光社區發展協會推動，北藝大協助排戲與製作，居民主導參與，每年 12 月在休耕稻田演出；文中未寫從哪一年開始: https://news.pts.org.tw/article/572621
 
 ---
 
@@ -3779,24 +3790,32 @@ Confirmed: besides the earlier 1111 and Epoch Times reports, the NSYSU institute
 - Team / organiser: Fangyuan Township Office; Humanity Theater (director Cai Min-ni)
 
 ### Summary
-The 2026 edition ran 26 July - 1 August, continuing the township-troupe-community collaboration with four programme strands, closing with a 'Universal Gate' performance at Putian Temple.
+The 2026 Chao-Fangyuan: Seeing the Tidal Flats Arts Festival is held in Fangyuan, Changhua, around a tidal flat about 6 kilometres wide, the largest in Taiwan, and its sea oxen and oyster farmers (Taiwan Good News). The official site and Taiwan Good News give the dates as 25 July to 1 August, while UDN reported the festival “getting under way” on 26 July, so the opening day is described differently and awaits confirmation.
+
+It is co-organised by Fangyuan Township Office and Ren Theatre, with the Cultural Influence Platform as co-organiser and Erlin Community College as partner, under the guidance of the Ocean Affairs Council and Changhua County Government. Ren Theatre’s director Tsai Min-ni has commuted to Fangyuan since 2022 and, in 2023, set up a community theatre with the Renai Community Development Association, in which resident amateurs and professional performers act together on the tidal flat (The Reporter, 2025). For 2026, UDN speaks of four programme strands, while Taiwan Good News lists five: Chao Juluo, Chao Banzhuo, Chao Shiji, Chao Yingxiang and Chao Pingtai.
+
+UDN reports that on opening day experts spoke on wetland conservation and local revitalisation at the township arts centre, followed by a guided walk along the mangrove boardwalk, with guided tours by booking from 27 to 31 July and a “Universal Gate” performance at Putian Temple as the finale; the official site instead gives the closing work on 1 August as “My Vow” at the fishermen’s plaza (the Universal Gate sutra chapter interpreted through Nanguan music, performed by community-theatre members).
 
 ### What the sources say
 Reports note the 2026 edition ran 26 Jul - 1 Aug with four programme strands, closing with a 'Universal Gate' performance at Putian Temple.
 
 ### Takeaways for teaching
-Continuing the community-theatre model, it brings the temple courtyard into the performance space.
+The festival continues Fangyuan’s community-theatre approach: resident amateurs and professionals perform together on the tidal flat, and walks, guided tours and local events are strung into a week, which makes it a good case for discussing how an arts festival can put residents at the centre. A caution: the 2026 reports do not say what part residents played in decisions, and the details of amateur participation come from The Reporter’s account of 2025.
 
 ### Techniques
 - Continue the community-theatre model, bringing the temple courtyard (Putian Temple) into the performance space.
+- Follow the idea of ‘local people performing local stories’: have resident amateurs and professional performers act together on the tidal flat (as The Reporter describes 2025).
+- Invite experts to talk about wetland conservation and local revitalisation, then walk the mangrove boardwalk, and offer guided tours by booking.
 
 ### Verification note
-To be verified: the official site and UDN both show the 2026 edition in Fangyuan, Changhua, closing on 1 August. However, the official site gives a 25 July opening and names the closing work 'My Vow', performed at the fishermen's plaza and interpreting the 'Universal Gate' sutra chapter through Nanguan music. This page's wording, based on UDN (from 26 July, closing with 'Universal Gate' at Putian Temple), does not match and awaits editorial correction.
+To be verified: the official site and UDN both show the 2026 edition in Fangyuan, Changhua, closing on 1 August. However, the official site gives a 25 July opening and names the closing work 'My Vow', performed at the fishermen's plaza and interpreting the 'Universal Gate' sutra chapter through Nanguan music. This page's wording, based on UDN (from 26 July, closing with 'Universal Gate' at Putian Temple), does not match and awaits editorial correction. (Added 19 December 2026: Taiwan Good News agrees with the official site on dates and organisers but seems to be written from the organiser’s material, so its independence is doubtful; The Reporter is background on 2025 and does not cover 2026. The opening day (25 or 26 July) and the number of strands (four or five) differ between sources, so it stays unverified.)
 
 ### Sources (original titles and links)
 - 彰化『潮芳苑』四大系列活動開跑 『普門品』壓軸（聯合報，2026-07-26，簡慧珍）：2026 屆 7/26–8/1、四大系列: https://udn.com/news/story/7325/9652179
 - 2026潮芳苑｜看見灘地藝術季官方網站：新聞「彰化灘地成劇場 芳苑立約『十願』」（主辦方一手資料）: https://fyi.artfest.com.tw/newsdetail/70
 - 2026潮芳苑官方網站「潮劇場」節目頁：《我願》8/1、芳苑漁民廣場、社區劇場成員演出: https://fyi.artfest.com.tw/theater
+- 〈潮「戲」起落——在芳苑潮間帶的素人做戲，藝術會帶領社區到哪裡？〉（報導者，洪伃青，2025-08-17）：人劇團蔡旻霓 2022 年起往返芳苑、2023 年與仁愛社區發展協會成立社區劇場、2024 年破豆藝術祭、2025 年舉辦潮芳苑；屬前幾年背景報導，未寫 2026 屆: https://www.twreporter.org/a/fangyuan-sea-buffaloes-humanity-theater
+- 2026 潮芳苑｜看見灘地藝術季 邀請民眾看見芳苑的海牛文化與潮間帶（台灣好新聞，記者張文熹，LINE TODAY 轉載，2026-07-25）：7 月 25 日至 8 月 1 日、芳苑鄉公所與人劇團共同主辦、潮聚落／潮辦桌／潮市集／潮影像／潮平台五項系列；文中未提閉幕演出: https://today.line.me/tw/v3/article/XYRVEYk
 
 ---
 
@@ -5103,7 +5122,7 @@ This work suits a discussion of “how a maker who was not there deals with othe
 - The maker states openly that he was not there in the disaster and should not speak for the victims, putting his position into how the work is explained.
 
 ### Verification note
-Pending verification: newly entered, to be extended. The 2019 review on the Performing Arts Reviews site (Fan Hsiang-chun) and the 2020 Artemperor interview are two independent sources that corroborate the subject, the fieldwork method and the Chou Chin-yuan segment; the 2026 pieces in Newtalk, the Liberty Times and JNEWS are probably from one press release and do not corroborate each other; the NCAF results archive is first-hand material; the OPENTIX programme page is the organiser’s own material and adds the 2026 cast list (including Chou); the official Taishin award page and the Autumn Cedar Facebook and Instagram pages could not be read.
+Pending verification: newly entered, to be extended. The 2019 review on the Performing Arts Reviews site (Fan Hsiang-chun) and the 2020 Artemperor interview are two independent sources that corroborate the subject, the fieldwork method and the Chou Chin-yuan segment; the 2026 pieces in Newtalk, the Liberty Times and JNEWS are probably from one press release and do not corroborate each other; the NCAF results archive is first-hand material; the OPENTIX programme page is the organiser’s own material and adds the 2026 cast list (including Chou); the official Taishin award page and the Autumn Cedar Facebook and Instagram pages could not be read. (Added 19 December 2026: a 2024 PAR Performing Arts Magazine interview mentions Ba Ba in a single line, dated 2018; its year is shown alongside the 2019 performance and whether it was the premiere is still unconfirmed, and the accounts of Chou Chin-yuan’s identity still differ, so it stays unverified.)
 
 ### Sources (original titles and links)
 - 《八八》評論（表演藝術評論台，樊香君，2019-04-01）：2019/03/22 華山烏梅劇院、三位舞者、周金源上台說話、田野訪談與超拔法會: https://pareviews.ncafroc.org.tw/comments/ef56d631-2f1b-4047-b5b6-59921748975e
@@ -5116,6 +5135,7 @@ Pending verification: newly entered, to be extended. The 2019 review on the Perf
 - 2026 KSAF—正港小劇場系列《八 八》（Deluge）節目頁（OPENTIX，主辦：秋杉所在；頁面標示已下架）：藝術監督暨編創林廷緒、舞者趙怡瑩、陳姿帆、巫欣諭、演出者周金源、電子聲響顏晟文、擊樂洪于雯，取材 2009 年甲仙鄉大洪水與拔超科儀；主辦方在售票平台上的節目資料，不算獨立來源: https://www.opentix.life/event/2021148819641479169
 - 秋杉所在 Facebook 粉絲專頁：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.facebook.com/AutumnCedarSooTsai/
 - 秋杉所在 Instagram 貼文：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.instagram.com/p/DfwFk0Xw_9O/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ==
+- 《八八》林廷緒專訪〈透過舞蹈「成為一個人」〉（PAR 表演藝術雜誌，賴柔蒨，2024-06-12，官網限定報導）：只用一句寫《八八》（2018）轉化莫拉克風災拔超法會；未寫首演、田野、小林村與周金源；另寫林廷緒 2019 至 2023 年間兩度入圍台新藝術獎年度作品，未指明是哪部作品: https://par.npac-ntch.org/tw/article/doc/GWVZ35Y02W
 
 ---
 
@@ -5271,6 +5291,77 @@ Verified: upgraded on 16 December 2026 at the user’s instruction (manual revie
 - 現在就提案！一個人也能改變台南──加入2026「台南青年文化行動計畫」（dayseechat，2026-03-13）：內容與聯合報幾乎相同，疑似同一份文化局稿，不算互證: https://dayseechat.com/case-study/case-258/
 - 迴聲社造 Facebook 粉絲專頁：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.facebook.com/Community13uiling/?locale=zh_TW
 - 迴聲社造 Instagram：站方禁止自動讀取，未能讀取內文，僅記連結，不列為佐證: https://www.instagram.com/slwlzg_echo/
+
+---
+
+## K152 Hung Cheng-jen: Melancholy Fields (Youyu Changyu)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k152.html
+- Status: Pending verification
+- Place and year: Hongmaogang settlement, Xiaogang District, Kaohsiung (main shooting site; demolished in 2007, the site was rebuilt as the Kaohsiung Port intercontinental container terminal), Sources disagree, given side by side: from 2003 (Taiwan Contemporary Art Archive, The Reporter) / mostly made between 2005 and 2009 (curatorial essay; seven works first shown under the title Melancholy Fields in 2005, Hongmaogang the main subject from 2006) / a caption reading “Melancholy Fields 2007”
+- Team / organiser: Hung Cheng-jen (born 1960 in Kaohsiung; sources say Fengbitou, Xiaogang; joined CPC Corporation in 1991, position not stated)
+
+### Summary
+Hongmaogang was a fishing village in Xiaogang District, Kaohsiung, that had existed for centuries. To make way for the expansion of Kaohsiung Port, all of its more than 20,000 residents left their homes; the settlement was demolished in 2007 and the site rebuilt as the Kaohsiung Port intercontinental container terminal.
+
+Hung Cheng-jen, born in Kaohsiung in 1960, works at CPC Corporation by day and has long photographed the industrial city he lives in. In the 2000s he turned his camera to Hongmaogang, about to be torn down, and photographed its ruins and rubble. He did not treat the photographs as complete documentary evidence: he crumpled, tore, cut and pasted the photographic paper and layered it into collages, some works further burned, baked or scratched, and he walked into the picture with his face covered, playing the residents.
+
+According to the sources' reading, these distorted images aim not to show “what happened” but to convey the residents' inner gloom, their reluctance to leave home and their dread of the future. The series was first shown under the title Melancholy Fields in 2005, with seven works at the Kaohsiung Museum of Fine Arts exhibition “Images of Kaohsiung: The Unseen History”, and has since been shown at the Maison Européenne de la Photographie in Paris (2016) and Taipei Fine Arts Museum (2018), among other places.
+
+### What the sources say
+Sources quote Hung as saying that the first work in which he cut out an image of his own head was Melancholy Fields 7; a full statement of his motives has not yet been read for this case.
+
+### Takeaways for teaching
+The most borrowable idea is “using damage and role-play to deal with a place about to vanish”: Hung does not treat photographs as plain records but crumples, tears and burns the paper before collaging it, and walks into the frame with his face covered, using the distortion of the image to convey the residents' gloom and reluctance to leave. For courses on local memory and urban development it offers a starting question: must an image prove what happened? A caution: this is the photographer's own work; residents are the people at the heart of the issue, not co-creators, the content is his alone, and he is not a Hongmaogang resident (sources say only that he lives in Fengbitou, Xiaogang), so community art and socially engaged art are not tagged.
+
+### Techniques
+- Crumple, tear, cut and paste photographs and layer them into large collages, some further burned, baked or scratched, so the damage to the image answers to residents' state of mind.
+- The artist appears masked in the picture and plays the residents, so the figures are mostly himself rather than the people photographed.
+- First photograph the ruins and rubble of the soon-to-be-demolished settlement in black and white, then use those images as material for collage.
+
+### Verification note
+Awaiting verification, newly recorded. Three independent sources (The Reporter, ARTouch, Taiwan Contemporary Art Archive) corroborate that Hung Cheng-jen made Melancholy Fields on the Hongmaogang relocation; one near-first-party essay by the curator of his solo show is used only as a supplement and not counted as independent. Caveat: the start and end years of the series have several accounts that are not settled (from 2003 / 2005-2009 / caption 2007).
+
+### Sources (original titles and links)
+- 報導者〈張美陵／荒誕瘋狂的身體敘事〉（2018-06-06，張美陵）: https://www.twreporter.org/a/photo-go-photo-communication-3
+- 典藏ARTouch〈台灣當代攝影四人展〉（2016-03-11，余小蕙）: https://artouch.com/art-views/content-5291.html
+- 臺灣當代藝術資料庫（TCAA，台灣視覺藝術協會 AVAT）洪政任條目: https://tcaaarchive.org/Artist/Detail/1341
+- 〈土步・土語：洪政任的創作歷程及其「野生」性格〉（2021-08-28，吳孟真）：近第一方——作者為 2021 年個展策展人、楊順發為策展顧問，僅列為補充、不計入獨立來源: https://www.mezzoart.net/%E5%B0%88%E6%96%87/%E5%9C%9F%E6%AD%A5%E5%9C%9F%E8%AA%9E%E6%B4%AA%E6%94%BF%E4%BB%BB%E7%9A%84%E5%89%B5%E4%BD%9C%E6%AD%B7%E7%A8%8B%E5%8F%8A%E5%85%B6%E9%87%8E%E7%94%9F%E6%80%A7%E6%A0%BC
+
+---
+
+## K153 Chen Po-i: Hongmaogang Relocation Record - Home
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k153.html
+- Status: Pending verification
+- Place and year: Hongmaogang settlement, Xiaogang District, Kaohsiung, Two accounts of the shooting years, given side by side: 2007-2008 (exhibition entry) / the artist entering Hongmaogang in 2006 (Artemperor 2015 report); shown 2010-2018
+- Team / organiser: Chen Po-i (born 1972 in Chiayi; specialises in photography and ocean engineering, has worked in photography teaching and curating)
+
+### Summary
+Hongmaogang was a fishing village in Xiaogang District, Kaohsiung, that had existed since the 17th century. To make way for the expansion of Kaohsiung Port, more than 20,000 people were moved out of the whole village, and the relocation plan dragged on for three or four decades (sources differ: 38 years, or 42 years from 1967 to 2009).
+
+Photographer Chen Po-i walked into the empty village just before demolition and made three groups of photographs: “Remain” shows objects left in the houses after residents moved out; “The Strata” shows traces of daily life left on the walls after the objects were cleared away by the environmental bureau; and “Out Look” (also written OutLook) looks out from ruined interiors and frames the industrial facilities surrounding Hongmaogang together with the ruins. The photographs are one-metre-square colour prints without frames.
+
+The exhibition does more than hang photographs: he shows objects picked up in Hongmaogang, such as seals, copies of ID papers, door plates, a dressing mirror, a camera and toys, and numbers every household on an aerial map so a photograph can be traced back to one particular home. A table is cut to the outline of the five villages (li) and carries door plates, official documents, old photographs and identity papers, beside the Ministry of Transportation's “Kaohsiung Port development plan” and a master's thesis on resistance to the relocation, so the loss of “home” is read next to national development policy. The work was shown in Tainan, Taipei, Hsinchu, Chiayi and Zhongli between 2010 and 2018 and appears in reporting on the 13th Taishin Arts Award (nominee or winner - sources differ, to be confirmed).
+
+### What the sources say
+No artist statement has been read for this case so far; an interview with him in Artist Magazine could not be read because the site was unreachable and has not been used.
+
+### Takeaways for teaching
+The most borrowable idea is “archival juxtaposition”: Chen Po-i puts door plates, copies of ID papers and old photographs found on site on the same table as the Ministry of Transportation's port development plan and a master's thesis on resistance to the relocation, so the loss of “home” is seen beside national development policy; he also numbers every household on an aerial map so each photograph can be traced to one particular home. It suits an exercise in which students start from one object or official document and ask about the home and the policy behind it. A caution: this is the photographer's own work; the sources do not say residents took part in making it or had a say, and he is not a member of the Hongmaogang community (he is from Chiayi), so community art and socially engaged art are not tagged - issue-based yes, participatory no evidence.
+
+### Techniques
+- Divide the shoot into three groups: objects left in the houses after residents moved out, traces of daily life on the walls after the objects were cleared away, and the industrial facilities seen through broken windows (Remain, The Strata, Out Look).
+- Exhibit objects picked up on site, such as door plates, seals, copies of ID papers, toys and dressing mirrors, together with the photographs.
+- Number every household on an aerial map so each photograph can be traced back to one particular home.
+- Lay door plates, official documents, old photographs and identity papers on a table, and set the Ministry of Transportation's “Kaohsiung Port development plan” and a master's thesis on resistance to the relocation beside them, so the loss of homes sits next to national development policy.
+
+### Verification note
+Awaiting verification, newly recorded. Three independent sources (Artemperor's feature report, Taiwan Contemporary Art Archive, ARTouch - the last only corroborating that the project exists); the exhibition entry is first-party notice supplied by the organiser and is used only as a supplement, not counted as independent. Caveat: the shooting year, the length of the relocation and whether the Taishin Arts Award was a nomination or a win each have two accounts that are not settled.
+
+### Sources (original titles and links)
+- 非池中藝術網〈被國家發展遷走的家 紅毛港遷村實錄【第13屆台新藝術獎系列報導】〉（2015-07-08，王士源）: https://artemperor.tw/focus/1022
+- 臺灣當代藝術資料庫（TCAA，台灣視覺藝術協會 AVAT）陳伯義條目: https://tcaaarchive.org/Artist/Detail/1450
+- 典藏ARTouch〈台灣當代攝影四人展〉（2016-03-11，余小蕙）：佐證其「紅毛港遷村實錄─家」計畫存在，並註明 2016 巴黎該展未展出此系列: https://artouch.com/art-views/content-5291.html
+- 【紅毛港遷村實錄‧家－陳伯義個展】展覽條目（非池中藝術網，中央大學藝文中心）：第一方展訊（主辦單位提供），僅列為補充、不計入獨立來源: https://artemperor.tw/tidbits/7927
 
 ---
 
@@ -5713,7 +5804,7 @@ Among the platform's cases, the Romantic Route 3 Art Festival (K22) is part of t
 
 ## Term: Individual artist's work (藝術家個人創作)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/solo-artist.html
-- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118, K133, K135, K136, K137, K138, K139, K140, K141, K142, K143, K144, K145, K147
+- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118, K133, K135, K136, K137, K138, K139, K140, K141, K142, K143, K144, K145, K147, K152, K153
 
 Definition: Work conceived and made by an artist alone, without resident co-creation (the platform's category, used as a contrast to participatory practice).
 
@@ -5859,7 +5950,7 @@ Among the platform’s cases, Ren Theatre’s Fangyuan community theatre (K41) u
 
 ## Term: Village relocation (遷村)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/relocation.html
-- Related cases: K115, K03, K04, K07, K12
+- Related cases: K115, K03, K04, K07, K12, K152, K153
 
 Residents of a whole settlement move together to another place because of development or policy.
 
@@ -5907,7 +5998,7 @@ The platform has several cases with migrant workers as participants, such as Sun
 
 ## Term: Local memory (地方記憶)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/local-memory.html
-- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125, K137, K146, K149, K150, K151
+- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125, K137, K146, K149, K150, K151, K152, K153
 
 Residents' shared recollections of a place: its scenes, stories and ways of life.
 
@@ -6448,7 +6539,7 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150, K109
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -6482,7 +6573,7 @@ Migrant workers, youth, often-labelled groups; the point is to hand narrative co
 
 ## Teaching method: Community theatre & collective improvisation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/theatre.html
-- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150
+- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150, K111
 
 Don’t teach acting; use theatre games and collective improvisation so residents turn their own lives into a play.
 
@@ -6516,7 +6607,7 @@ Labour, local memory; suits participants who would rather not be seen.
 
 ## Teaching method: Local & found-material making
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html
-- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128, K137
+- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128, K137, K18, K153
 
 Make work from local or discarded materials — fishing nets, driftwood, marine debris, old banners — so the material itself carries the issue.
 
@@ -6533,7 +6624,7 @@ Environment, community; fuses action (a cleanup) with creation.
 
 ## Teaching method: Field walks, maps & perception archives
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/walk.html
-- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126, K81, K122
+- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126, K81, K122, K111
 
 Take participants on a field walk and gather their observations with maps, worksheets or a stamp-and-file system.
 
@@ -6550,7 +6641,7 @@ Getting to know a place, urban change; good for families and students.
 
 ## Teaching method: Found documents & artefacts as provocation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/document.html
-- Cases using this method: K10, K37, K39, K59, K64, K110, K11, K134, K130, K131, K137
+- Cases using this method: K10, K37, K39, K59, K64, K110, K11, K134, K130, K131, K137, K153
 
 Start from a real historical document, collection or artefact, letting the big question grow from a concrete object rather than a teacher-set topic.
 
