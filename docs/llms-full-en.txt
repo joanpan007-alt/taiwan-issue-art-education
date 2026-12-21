@@ -6,7 +6,7 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-20
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-21
 - Contents: 152 cases, 93 terms, 13 teaching methods
 
 ---

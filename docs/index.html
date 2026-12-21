@@ -2059,9 +2059,34 @@ function updateSeriesList(){
 }
 document.addEventListener("input",function(e){if(e.target&&e.target.id==="vq"){VS.q=e.target.value;updateSeriesList();}});
 
+var RELMAP=null;
+function relScore(c,o){
+  var s=o.issue.filter(function(i){return c.issue.indexOf(i)>-1;}).length*10;
+  if(arr(o.city).some(function(v){return arr(c.city).indexOf(v)>-1;}))s+=3;
+  if(arr(o.practice).some(function(v){return arr(c.practice).indexOf(v)>-1;}))s+=2;
+  if(arr(o.form).some(function(v){return arr(c.form).indexOf(v)>-1;}))s+=1;
+  return s;
+}
+function buildRelMap(){
+  var shown={},map={};
+  CASES.forEach(function(c){
+    var sibs={};
+    seriesOf(c.id).forEach(function(sx){if(sx.parent)seriesAll(sx).forEach(function(x){sibs[x]=1;});});
+    (c.series||[]).forEach(function(x){sibs[x]=1;});
+    var pool=CASES.filter(function(o){
+      return o.id!==c.id&&!sibs[o.id]&&o.issue.some(function(i){return c.issue.indexOf(i)>-1;});
+    }).map(function(o){return {o:o,s:relScore(c,o)};});
+    pool.sort(function(a,b){return (b.s-a.s)||((shown[a.o.id]||0)-(shown[b.o.id]||0));});
+    var top=pool.slice(0,6).map(function(x){return x.o;});
+    top.forEach(function(o){shown[o.id]=(shown[o.id]||0)+1;});
+    map[c.id]=top;
+  });
+  return map;
+}
+function relatedOf(c){if(!RELMAP)RELMAP=buildRelMap();return RELMAP[c.id]||[];}
 function viewCase(id){
   var c=BYID[id];if(!c)return viewNotFound();
-  var related=CASES.filter(function(o){return o.id!==c.id&&o.issue.some(function(i){return c.issue.indexOf(i)>-1;});}).slice(0,3);
+  var related=relatedOf(c);
   var relTerms=TERMS.filter(function(t){return t.cases&&t.cases.indexOf(c.id)>-1;});
   var relMethods=METHODS.filter(function(m){return m.cases&&m.cases.indexOf(c.id)>-1;});
   return '<div class="dhead"><div class="crumb"><a href="#directory" data-go="directory">← 回到案例資料庫</a></div>'+
