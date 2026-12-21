@@ -2006,7 +2006,7 @@ function viewSeries(id){
     '<div class="prose" style="max-width:48em">'+
       (rows?'<dl class="dl" style="margin-bottom:18px">'+rows+'</dl>':'')+
       '<p>'+esc(en?s.desc_en:s.desc_zh)+'</p>'+
-      '<p class="pednote" style="margin-top:10px">'+esc(en?s.note_en:s.note_zh)+'</p>'+
+      (/^歸類依據/.test(s.note_zh||'')?'':'<p class="pednote" style="margin-top:10px">'+esc(en?s.note_en:s.note_zh)+'</p>')+
     '</div>'+
     (kids.length?'<h2 class="sub">'+L("下層系列","Sub-series")+'</h2><div class="cards">'+kids.map(seriesCard).join("")+'</div>':'')+
     '<h2 class="sub">'+L("成員案例","Member cases")+'</h2>'+
