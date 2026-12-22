@@ -6,7 +6,7 @@
 - 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
 - 語言：繁體中文為主；英文版另見 llms-full-en.txt。
 - 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
-- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-21
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-22
 
 ## 全部內容（純文字，一次讀完）
 
