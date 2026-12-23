@@ -6,7 +6,7 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-22
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-23
 - Contents: 152 cases, 93 terms, 13 teaching methods
 
 ---
@@ -24,7 +24,7 @@ This is a community art project in Gangshan, Kaohsiung, run by the USR team of t
 
 The team invited Gangshan residents to start from their own memories and each make a “memory box”. It also worked with Shoutian Elementary School, using walks along the old street and box-making so that children could record Gangshan from their own point of view. Supporting partners included the Gangshan military dependents’ village culture association, Taiwan Fu Hsing Industrial Co. and the Gangshan District Office.
 
-The team first held an exhibition at the Gangshan Cultural Center in 2022; besides residents’ memory boxes, artist Cheng Jen-pei led elders from the military dependents’ villages in making ‘food sculptures’ from cooking memories, and another section used lockers to present migrant workers’ memories of moving across borders. The 2.0 exhibition ran from 30 March to 4 June 2023 in the third-floor corridor of the Kaohsiung Museum of History, showing 75 boxes together with footage of the making process.
+The team first held an exhibition at the Gangshan Cultural Center in 2022; besides residents’ memory boxes, artist Cheng Jen-pei led elders from the military dependents’ villages in making ‘food sculptures’ from cooking memories, and another section used lockers to present migrant workers’ memories of moving across borders. The 2.0 exhibition ran from 30 March to 4 June 2023 in the third-floor corridor of the Kaohsiung Museum of History, showing the residents’ boxes together with footage of the making process.
 
 ### What the sources say
 The report says the project team and local residents made the boxes together, students inventoried the cultural resources of the old street, and elementary school teachers and pupils were among the creators. The exhibition also gave background on workshops about exploring the old street and discussing its future.
@@ -42,10 +42,9 @@ This project shows how to turn the abstract theme of ‘local memory’ into a t
 - Use lockers as a display frame for migrant workers’ memories of moving across borders.
 
 ### Verification note
-Verified: besides the 1111 report on the 2.0 opening and the 2022 Yam report on 1.0, a College of Management (NSYSU) opening report, a first-hand university source, was read this time. It supports the co-hosting with the Kaohsiung Museum of History, the dates 30 March to 4 June 2023, the partners and the participation of Shoutian Elementary School. The figure of 75 boxes still rests on the 1111 report. The partners of 1.0 and 2.0 differ.
+Verified: besides the 2022 Yam report on 1.0, a College of Management (NSYSU) opening report, a first-hand university source, was read this time (the 1111 source was removed from the sources on 2026-12-22 at the user’s instruction). It supports the co-hosting with the Kaohsiung Museum of History, the dates 30 March to 4 June 2023, the partners and the participation of Shoutian Elementary School. The earlier figure of 75 boxes appeared only in the removed 1111 report and was deleted from the summary on 2026-12-22. The partners of 1.0 and 2.0 differ.
 
 ### Sources (original titles and links)
-- 中山大學攜高史博「打開岡山．記憶的箱子2.0」開展（1111 產經新聞網）: https://www.1111.com.tw/news/jobns/150742
 - 《打開岡山 記憶的箱子》地方共創展（今傳媒／蕃新聞，2022-06-16）：報導前一屆 1.0 展，佐證居民製作記憶箱子與地方共創，1.0 由中山大學公管所、台灣福興文教基金會、岡山眷村文化協會合辦（未含高史博）: https://n.yam.com/Article/20220616510649
 - 【管院USR】「打開岡山．記憶的箱子2.0」特展開幕 乘載地方文史最柔軟的情思（中山大學管理學院，沈瑜報導；校方一手資料）：展期 2023/3/30–6/4、高史博三樓迴廊、合作單位、壽天國小老街走讀與記憶箱子創作: https://www.cm.nsysu.edu.tw/p/406-1024-306214,r4613.php?Lang=zh-tw
 - 岡山記憶的箱子展出 陸淑美想把小飛機放進去（中時，林瑞益，2022-06-16）：1.0 展在岡山文化中心、居民記憶箱子、程仁珮帶眷村長輩做食物雕塑、移工置物櫃單元: https://www.chinatimes.com/realtimenews/20220616003908-260421
@@ -275,13 +274,12 @@ To get students to know a fishing village through a small art festival, borrow t
 - Take motifs from a card game residents play and apply them to posters, boats and bollards, so the visual language grows from local life.
 
 ### Verification note
-Verified: Sina/Focus Media, 01today and NSYSU's official page corroborate the 2021 first edition, 9 installations plus a hidden spot, advisor Xie Rong-feng, the venues, the refuse-scooping facility and nearly 200 visitors over four days. A 1111 News retrospective (2024-07-26), read this time, supports the 2021 debut and Xie's course (it may derive from a university release). The origin of the name differs: this page says 'jin' means ferry pier and 'yu' refuse, while the 1111 piece says it refers to the lingering aftermath of a wave; to be judged manually. (On 2026-12-10 a 2021 visitor blog was read that matches this page’s explanation of the name, while an NSYSU institute page gives the “aftermath of a wave” explanation; both are recorded.)
+Verified: Sina/Focus Media, 01today and NSYSU's official page corroborate the 2021 first edition, 9 installations plus a hidden spot, advisor Xie Rong-feng, the venues, the refuse-scooping facility and nearly 200 visitors over four days. A 1111 News retrospective (2024-07-26) once supported the 2021 debut and Xie's course (it may derive from a university release); it was removed from the sources on 2026-12-22 at the user’s instruction. The origin of the name differs: this page says 'jin' means ferry pier and 'yu' refuse, while the 1111 piece says it refers to the lingering aftermath of a wave; to be judged manually. (On 2026-12-10 a 2021 visitor blog was read that matches this page’s explanation of the name, while an NSYSU institute page gives the “aftermath of a wave” explanation; both are recorded.)
 
 ### Sources (original titles and links)
 - 『中洲津餘祭』藝術創生 中山師生旗津策展（新浪新聞／焦點傳媒，2021-04-09）：首度、9 項裝置＋1 隱藏點、謝榮峯指導、中洲渡輪站/漁港/葉氏宗祠/永洲大戲院: https://news.sina.com.tw/article/20210409/38166800.html
 - 中山大師生策『中洲津餘祭』藝術創生街頭新風貌（01 today，2021-04-09）：首度、9 項裝置、4 天近 200 人: https://www.01.today/20210409/12860
 - 旗津『撈津餘』中山師生設計撈海廢裝置藝術（中山大學 engage 官方）：USR『城市是一座共事館』、撈津餘結合莊碧飛魚網編織: https://engage.nsysu.edu.tw/news/旗津「撈津餘」　中山師生設計撈海廢裝置藝術/
-- 青年返鄉再造 中山大學藝管所「中洲津餘祭」協力地方創生（1111 產經新聞網，2024-07-26，媒體中心綜合報導）：回顧 2021 年在謝榮峯所長課程帶領下於中洲首辦裝置藝術節: https://www.1111.com.tw/news/jobns/156983
 - [高雄 旗津] 中洲津餘祭（個人部落格 ajay.com.tw，2021-04-03，參觀紀錄）：4/2–4/5、名稱諧音與「津」「餘」解釋、學生導覽、〈海蕊試紙〉〈重返〉等作品: https://ajay.com.tw/jhungjhoujinyu/
 - 青年返鄉再造-藝管所「中洲津餘祭」協力地方創生（中山大學藝管所網頁）：2021 首辦；另一種名稱解釋（津波之後的餘韻）: https://artsmanagement.nsysu.edu.tw/p/406-1312-336311,r4706.php?Lang=zh-tw
 
@@ -353,10 +351,9 @@ The role reversal is worth learning from: village residents teach university stu
 - Use an AR application to keep past works so the results continue.
 
 ### Verification note
-Verified: besides 1111 News and China Times, Focus Times (Tsai Tsung-hsien, 2024-09-05) and Liberty Times Art (same reporter) were read this time. Focus Times supports the camp dates, the three works, Pan Kunlin teaching net-weaving and the 15-plus amateur artists (the last two previously rested on 1111 alone; whether both derive from a university release cannot be confirmed). The 10th-anniversary exhibition appears only in Liberty Times Art, which shows no date.
+Verified: China Times, Focus Times (Tsai Tsung-hsien, 2024-09-05) and Liberty Times Art (same reporter) were read this time. Focus Times supports the camp dates, the three works, Pan Kunlin teaching net-weaving and the 15-plus amateur artists (the last two previously rested on the since-removed 1111 piece alone; whether both derive from a university release cannot be confirmed). The 10th-anniversary exhibition appears only in Liberty Times Art, which shows no date.
 
 ### Sources (original titles and links)
-- 高雄大學藝創系牡丹環境藝術設計營校園新聞（1111 產經新聞網，2024.09）: https://www.1111.com.tw/news/jobns/157512
 - 屏東旭海添新景！結合在地素材創作3漂流木藝術品（中時新聞網，羅琦文，2024-09-02）：獨立報導，佐證2024年第7屆（自2016年起）牡丹森里海環境藝術設計營、於旭海牡丹灣以漂流木與廢棄漁網等海廢創作《緣旭》《旭的傳說》《手護》3件作品、由高雄大學工藝與創意設計系與正修科大學生參與、王政弘指導開發AR APP: https://www.chinatimes.com/realtimenews/20240902001724-260421
 - 高雄大學藝創系海廢藝術營 打造牡丹灣環保新地標（焦點時報，蔡宗憲，2024-09-05）：8/26–31 營期、三件作品、潘昆淋指導編織廢漁網、逾 15 位部落素人藝術家: https://focus.586.com.tw/2024/09/05/p320150/
 - 森里海10年深耕落山風 環境藝術寫下人與自然共生路徑（自由藝文網，蔡宗憲）：後續的營隊 10 年特展: https://art.ltn.com.tw/article/breakingnews/5311705
@@ -1001,7 +998,7 @@ Verified: besides PTS, LiFTED (2024-10-22) corroborates the 2024 Hualien Meeting
 
 ## K29 Damp Palimpsest: Neighborhood Art Action
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k29.html
-- Status: Verified
+- Status: Pending verification
 - Place and year: Public spaces of Zhishan Building, Ren'ai District; First Sight Cafe, 2026 (Aug 22–Sep 20)
 - Team / organiser: Humanities Innovation and Social Practice Program (HISP), National Taiwan Ocean University; Arts Commission at Sunrise First Sight Cafe; young creators
 
@@ -1024,10 +1021,9 @@ The team used the Lumbung (shared rice barn) method to share fieldwork materials
 - Convert the building’s public space into a community gallery and coordinate its use with the management committee.
 
 ### Verification note
-Verified: besides the 1111 report, the China Daily News (Chinese News Cloud, reporter Yang Yao-hua, 2026-08-25, republished on Yahoo) independently covers the 'Damp Palimpsest' action, confirming that NTOU's HISP program and the Sunrise First Sight Cafe's 'Arts Commission' jointly launched it, that young creators gathered material in the Kanzaiding and pawnshop district, and that it ran in the 'community gallery' in Zhishan Building and the cafe through Sep 20 — upgraded to verified. (daily source expansion, 2026-11-15)
+Pending: the case was verified from the 1111 report plus the China Daily News, but the 1111 source was removed on 2026-12-22 at the user’s instruction, so only the China Daily News remains and the case reverts to unverified. The China Daily News (Chinese News Cloud, reporter Yang Yao-hua, 2026-08-25, republished on Yahoo) independently covers the 'Damp Palimpsest' action, confirming that NTOU's HISP program and the Sunrise First Sight Cafe's 'Arts Commission' jointly launched it, that young creators gathered material in the Kanzaiding and pawnshop district, and that it ran in the 'community gallery' in Zhishan Building and the cafe through Sep 20 (daily source expansion, 2026-11-15)
 
 ### Sources (original titles and links)
-- 海大人社計畫攜手青年創作者 潮濕的複寫本點亮基隆舊城（1111 產經新聞網）: https://www.1111.com.tw/news/jobns/167263
 - 海大發起『潮濕的複寫本』街區藝術行動（中華日報／中華新聞雲，楊耀華基隆報導，2026-08-25；Yahoo 新聞轉載）：獨立佐證海大人社計畫與曙・初見咖啡『藝文委託行』共同發起、青年創作者於崁仔頂與委託行街區取材、展於仁愛區至善大樓改造的『社區藝廊』與初見咖啡館、展至 9/20，並點名〈星織〉〈耀手〉〈潮濕的聲音〉…: https://tw.news.yahoo.com/%E6%B5%B7%E5%A4%A7%E7%99%BC%E8%B5%B7-%E6%BD%AE%E6%BF%95%E7%9A%84%E8%A4%87%E5%AF%AB%E6%9C%AC-%E8%A1%97%E5%8D%80%E8%97%9D%E8%A1%93%E8%A1%8C%E5%8B%95-103723854.html
 
 ---
@@ -1819,7 +1815,7 @@ This is part of the university’s social responsibility (USR) work, led by Lai 
 Reports appeared in late November 2024. The general secretary of the community development association described the process as facing several challenges of time and space. The project was supported by the Ministry of Culture, the National Changhua Living Arts Center and the Dacun Township Office, among others. The sources do not give the number of volunteers, the number of workshops or the opening date.
 
 ### What the sources say
-1111 News (from the university) reports that the roughly three-metre work was made from discarded grapevines by teachers and students of Da-Yeh University's design and plastic-arts departments together with Gongqi community volunteers, with support from the Ministry of Culture, the Changhua Living Art Center and the Dacun Township Office.
+A news release from the university reports that the roughly three-metre work was made from discarded grapevines by teachers and students of Da-Yeh University's design and plastic-arts departments together with Gongqi community volunteers, with support from the Ministry of Culture, the Changhua Living Art Center and the Dacun Township Office.
 
 ### Takeaways for teaching
 Turning discarded grapevines into a three-metre rattan ox, made by university staff and students together with community volunteers, models building community with “local waste material + making together” for teachers working with USR or communities. Note that the issue leans toward local cohesion with little social edge, so it suits an example of “material transformation and community collaboration” rather than issue depth.
@@ -1831,10 +1827,9 @@ Turning discarded grapevines into a three-metre rattan ox, made by university st
 - Place the work in the community’s children’s park so it becomes part of everyday community space.
 
 ### Verification note
-Unverified: this time the university’s own news site (26 November 2024) and a CNA message-platform release submitted by Da-Yeh University (16 January 2025) were read. They agree with the original 1111 release, but all three come from the university, so they are not independent corroboration and the case stays unverified. The number of volunteers, the number of workshops and the opening date are still not given.
+Unverified: this time the university’s own news site (26 November 2024) and a CNA message-platform release submitted by Da-Yeh University (16 January 2025) were read. They agree with the original 1111 release (since removed from the sources on 2026-12-22 at the user’s instruction), but all of them come from the university, so they are not independent corroboration and the case stays unverified. The number of volunteers, the number of workshops and the opening date are still not given.
 
 ### Sources (original titles and links)
-- 大葉大學設計系、造藝系攜手貢旗社區 葡萄藤變身藤牛裝置藝術（1111 新聞，校方供稿）: https://www.1111.com.tw/news/jobns/158352
 - 大葉大學設計系、造藝系攜手貢旗社區 葡萄藤變身藤牛裝置藝術（大葉人新聞網，2024-11-26；校方自營媒體）：高 3 公尺、內部可進入並設 LED 燈光、師生與社區志工共作: https://dyuerstv.blogspot.com/2024_11_26_archive.html
 - 大葉大學「大村共創：健康福祉設計融合計畫」獲教育部USR獎助（中央社訊息平台，訊息來源：大葉大學，2025-01-16）：回顧廢棄葡萄藤藤牛裝置: https://www.cna.com.tw/postwrite/chi/392686
 - 大葉大學官網新聞頁（使用者提供連結；本平台未能讀取內文，不作佐證）: https://www.dyu.edu.tw/news.html?goBack=1&isHidden=1&msg_ID=73561&pool_ID=19
@@ -2016,7 +2011,7 @@ From 18 to 31 August the NTOU team set up a booth displaying marine-debris art, 
 The township mayor led the lighting ceremony. The main lantern, themed on the Premier12 baseball tournament, came from the 2025 Taiwan Lantern Festival in Taoyuan and was adopted by the association for reuse, echoing the idea of reusing marine debris. The NTOU team said it would keep working with the community.
 
 ### What the sources say
-1111 News (from NTOU) reports that the festival was run by NTOU's USR team with the Qinku Yajiao Cultural & Creative Association and the Kouhu Township Office, adopting a lantern left from the 2025 Taoyuan Taiwan Lantern Festival, with the township mayor presiding over the lighting, and promoting marine education through marine-debris art displays.
+A news release from NTOU reports that the festival was run by NTOU's USR team with the Qinku Yajiao Cultural & Creative Association and the Kouhu Township Office, adopting a lantern left from the 2025 Taoyuan Taiwan Lantern Festival, with the township mayor presiding over the lighting, and promoting marine education through marine-debris art displays.
 
 ### Takeaways for teaching
 Putting a festival lantern beside marine-debris works invites people to ask “can things be used again?” while enjoying the lights, an approachable form of environmental education. Note: what is reported is a display of results; how residents took part in making and who made the works are not stated.
@@ -2027,10 +2022,9 @@ Putting a festival lantern beside marine-debris works invites people to ask “c
 - Have a lecturer explain at the display booth so visitors understand the debris problem as they look.
 
 ### Verification note
-Pending: an NTOU public relations news item (first-hand university source) was read this time, adding the 4th edition, 18–31 August, the lecturer and the debris materials; but it comes from the same university as the original 1111 release, so the two are not independent. The text gives no year; 2025 is inferred.
+Pending: an NTOU public relations news item (first-hand university source) was read this time, adding the 4th edition, 18–31 August, the lecturer and the debris materials; but it comes from the same university as the original 1111 release (since removed from the sources on 2026-12-22 at the user’s instruction), so they are not independent; only the first-hand page remains. The text gives no year; 2025 is inferred.
 
 ### Sources (original titles and links)
-- 海大USR團隊進駐口湖濱海藝術季 創意展現海廢再利用、推廣海洋教育（1111 新聞，校方供稿）: https://www.1111.com.tw/news/jobns/162015
 - 海大USR團隊進駐口湖濱海藝術季 創意展現海廢再利用、推廣海洋教育（國立臺灣海洋大學媒體公關暨出版中心，頁面更新 2025-08-20）：第四屆、8/18–31、曾煥昇解說、漁網浮球蚵殼再造: https://mprp.ntou.edu.tw/p/404-1017-115841.php?Lang=zh-tw
 
 ---
@@ -2713,7 +2707,6 @@ The studio’s existence, its location at Zhengbin Fishing Port and its nature (
 ### Sources (original titles and links)
 - 星濱山共創工作室官網「關於我們」（工作室自述）：團隊組成、體驗經濟／文創產品／設計服務主軸、藝術共創 CIR 經營理念、地址位於基隆正濱漁港: https://www.zhengbinart.com/about-us
 - 星濱山共創工作室官網部落格〈地方創生・講座側記〉（工作室自述）: https://www.zhengbinart.com/post/%E5%9C%B0%E6%96%B9%E5%89%B5%E7%94%9F-%E8%AC%9B%E5%BA%A7%E5%81%B4%E8%A8%98-%E4%B8%80%E8%B5%B7%E8%81%8A%E8%81%8A%E6%88%91%E5%80%91%E6%98%AF%E5%A6%82%E4%BD%95%E8%A2%AB%E8%97%9D%E8%A1%93%E6%84%9F%E6%9F%93%E7%9A%84
-- 104 人力銀行・星濱山共創工作室公司介紹（工作室自述）: https://www.104.com.tw/company/1a2x6bmcvz
 - 星濱山共創工作室報導（canopi）：載 2017 年成立、創辦人林書豪（建築背景）、2018『苔客上岸』藝術節、2019『大魚來了』插畫節並集結成繪本、2019 年底成立星濱海港學校: https://canopi.tw/culture-and-lifestyle/zhengbinart/
 - 〈正濱港町藝術共創〉眼底城事（eyesonplace，2018-01-26）：記錄『星濱山』2018 年起的正濱港町藝術共創、CIR 媒合職人與創作者、影像／音樂／空間工作坊: https://eyesonplace.net/2018/01/26/7363/
 - 〈漁港藝術共創「星濱山」〉遠見城市學（2025-06-09）：串連居民、吸引藝術家進駐、與店家和學校合作、訪談耆老: https://city.gvm.com.tw/article/121888
@@ -3752,7 +3745,7 @@ To be verified: details of the 2013 first rice-field staging still rest on a sin
 
 ## K110 2024 Zhongzhou Jin-Yu Festival 2.0
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k110.html
-- Status: Verified
+- Status: Pending verification
 - Place and year: Zhongzhou, Qijin, Kaohsiung, 2024 (supported by the Kaohsiung community-building programme)
 - Team / organiser: Institute of Arts Management and Entrepreneurship, NSYSU (project lead Xie Feng-yi; advisor Xie Rong-feng); in collaboration with Tu Yi-wen (NYCU)
 
@@ -3774,10 +3767,9 @@ The second edition extends from showing installations to leaving a record: worki
 - Pair installations with history-and-art tours that walk people through the community.
 
 ### Verification note
-Confirmed: besides the earlier 1111 and Epoch Times reports, the NSYSU institute's own news page (first-hand) was read this time. The three share similar headlines and appear to come from one university release, so independence is limited. That page says 2.0 was funded under the 2023 programme year, which differs from the 2024 shown here and needs checking.
+Pending: the 1111, Epoch Times and NSYSU institute pages (the last first-hand) share similar headlines; the 1111 source was removed on 2026-12-22 at the user’s instruction, leaving one independent report plus one first-hand page, so the case reverts to unverified. The three share similar headlines and appear to come from one university release, so independence is limited. That page says 2.0 was funded under the 2023 programme year, which differs from the 2024 shown here and needs checking.
 
 ### Sources (original titles and links)
-- 青年返鄉再造 中山大學藝管所『中洲津餘祭』協力地方創生（1111 產經新聞網，2024）: https://www.1111.com.tw/news/jobns/156983
 - 青年返鄉再造『中洲津餘祭』協力地方創生（大紀元，2024-07-22）：津餘祭 2.0、謝鳳儀、高市文化局社造計畫、涂懿文（陽明交大）、遷村中興國宅、《津洲刊》: https://www.epochtimes.com/b5/24/7/22/n14296032.htm
 - 青年返鄉再造－藝管所「中洲津餘祭」協力地方創生（中山大學藝管所；一手資料）：2021 首屆、2.0 作品與《津州刊》、112 年計畫、導覽 130 人次: https://artsmanagement.nsysu.edu.tw/p/406-1312-336311,r4706.php?Lang=zh-tw
 
@@ -3852,7 +3844,6 @@ Confirmed: the theme, locations and dates are corroborated by two Liberty Times 
 - 桃園地景藝術節國際論壇（聯合新聞網，2026-07-05）：展區串連漁港沙丘藻礁石滬、日本藝術家作品參考在地石滬工法、企業認養淨灘: https://udn.com/news/story/7324/9608200
 - 桃園地景藝術節 72 件、13 國（Shopping Design）：策展團隊以田野踏查、地方訪談與社區協作發展作品: https://www.shoppingdesign.com.tw/post/view/13563
 - 桃園地景藝術節 58 天逾 245 萬人次（中天新聞網，2026-09-04，賴韻如）：40 場校園工作營與社區共創工作坊、22 場走讀小旅行與工作坊、約 40 件原地或移地保存: https://ctinews.com/news/items/bKxrXzk7W9
-- 元智大學師生參與策展與創作、《重生：拾光者》以淨灘志工為意象（1111 新聞／元智相關稿）: https://www.1111.com.tw/news/jobns/166951
 - 2026桃園地景藝術節圓滿落幕 58天吸引逾245萬人次（桃園新聞網，2026-09-03；出處為市府文化局）：72 件、40 場工作營與工作坊、約 40 件保存: https://tnews.cc/03/News/View/1102384
 - 2026桃園地景藝術節7/4登場 打造地景藝術品牌（TMNU，2026-07-04；來源桃園市政府）：改為雙年展、13 國藝術團隊: https://www.tmnu.org.tw/news/3303
 
@@ -5676,7 +5667,7 @@ Among the platform's cases, the Yijia Art Museum project envisions turning the v
 
 ## Term: Installation art (裝置（裝置藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/installation.html
-- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125, K132, K134, K136
+- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125, K132, K134, K136, K153
 
 Large-scale, mixed-media work, often made for a specific place or time, in which the whole space is the work.
 
@@ -5767,9 +5758,7 @@ Health workers refer people to community resources such as arts, gardening, exer
 
 A 2025 Business Today report says social prescribing "aims, through community activities, life support and resource linking, to meet the real needs of personalised care and thereby promote public health and wellbeing," and describes Britain's more than 30 years of practice; it also notes that under Taiwan's National Health Insurance, doctors are not authorised to write social prescriptions.
 
-A report on a Chung Cheng University USR seminar (1111 News, 2025) describes the idea as "emphasising non-drug, social support resources to promote physical and mental health," with referrals to resources such as arts activities, gardening, exercise, volunteering or shared-meal sites, and says it originated in Britain.
-
-Among the platform's cases, the workshop list of the Guangci social housing project (K13) includes "social prescription notes." The report does not say whether it is the concept described here, so they cannot simply be equated; both sources above are also news reports rather than official definitions.
+Among the platform's cases, the workshop list of the Guangci social housing project (K13) includes "social prescription notes." The report does not say whether it is the concept described here, so they cannot simply be equated; the source above is also a news report rather than an official definition.
 
 ---
 
@@ -5864,7 +5853,7 @@ It is often used alongside "arts education" but the scope differs: the policy sp
 
 ## Term: Indigenous peoples (including tribes/communities) (原住民族（含部落）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/indigenous.html
-- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125, K144, K145
+- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125, K144, K145, K148
 
 A legal term defined by Taiwan's Indigenous Peoples Basic Law; the platform's "Indigenous culture" issue marks related cases.
 
