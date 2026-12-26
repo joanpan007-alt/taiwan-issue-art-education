@@ -2196,10 +2196,10 @@ function bindStories(){
   function track(e){
     var t=now(),d=(t-(ptr.t||0))/1000;
     if(d>.004){var k=d>.12?0:.6;ptr.vx=clamp((ptr.vx||0)*(1-k)+(e.clientX-ptr.x)/d*k,1500);ptr.vy=clamp((ptr.vy||0)*(1-k)+(e.clientY-ptr.y)/d*k,1500);ptr.t=t;}
-    ptr.x=e.clientX;ptr.y=e.clientY;ptr.seen=true;ptr.touch=e.pointerType==="touch";ptr.on=true;
-    if(e.type==="pointerdown")poke={x:ptr.x,y:ptr.y};
+    ptr.x=e.clientX;ptr.y=e.clientY;ptr.seen=true;ptr.touch=e.pointerType==="touch";ptr.on=true;ptr.down=(e.buttons&1)===1;
+    if(e.type==="pointerdown"&&ptr.touch)poke={x:ptr.x,y:ptr.y};
   }
-  function untrack(e){if(e.type==="mouseleave"||e.pointerType==="touch")ptr.on=false;}
+  function untrack(e){ptr.down=false;if(e.type==="mouseleave"||e.pointerType==="touch")ptr.on=false;}
   window.addEventListener("pointerup",untrack,true);window.addEventListener("pointercancel",untrack,true);
   document.documentElement.addEventListener("mouseleave",untrack);
   window.addEventListener("pointermove",track,true);window.addEventListener("pointerdown",track,true);
@@ -2300,7 +2300,7 @@ function bindStories(){
   function wake(){if(live)return;live=true;wall.forEach(function(b){fx.appendChild(b.el);b.rest=0;});}
   function free(){wall.forEach(function(b){fx.appendChild(b.el);b.age=0;b.rest=0;b.rub=true;loose.push(b);});wall=[];live=false;}
   function physics(dt,ts,r,W){
-    var x=ptr.x-r.left,y=ptr.y-r.top,R=drag&&drag.started?13:8,on=ptr.seen&&ptr.on,p=cur&&on?cur:{x:x,y:y},i;
+    var x=ptr.x-r.left,y=ptr.y-r.top,R=drag&&drag.started?13:8,hov=ptr.seen&&ptr.on,on=hov&&ptr.down,p=cur&&on?cur:{x:x,y:y},i;
     var mx=x-p.x,my=y-p.y,len=Math.hypot(mx,my);cur=on?{x:x,y:y}:null;
     if(wall.length&&!live){
       var n0=Math.max(1,Math.ceil(len/8)),hit=false;
@@ -2335,7 +2335,7 @@ function bindStories(){
       if(!l.out&&(l.rest>2.5||l.age>12)){l.out=l.age;l.el.classList.add("fade");}
       if(gone||(l.out&&l.age-l.out>.65)){if(l.el.parentNode)l.el.parentNode.removeChild(l.el);loose.splice(i,1);}
     }
-    if(on&&wall.length&&!strike&&ts>warnAt){
+    if(hov&&wall.length&&!strike&&ts>warnAt){
       var a=wall[0].x0-BW/2,top=wall[wall.length-1].y0-BH/2,ex=Math.max(a-x,0,x-a-2*BW-1),ey=Math.max(top-y,0,y-GY);
       if(Math.hypot(ex,ey)<95){warnAt=ts+2300;warn(a);}
     }
@@ -2350,11 +2350,14 @@ function bindStories(){
     if(strike||!wall.length)return;
     strike=true;emptyAt=0;free();
     workers.slice().sort(function(a,b){return a.x-b.x;}).forEach(function(w,i){
-      if(w.brick){var b=w.brick;w.brick=null;b._w=null;b.classList.add("fly");b.style.opacity="";toss(b,w.face*(20+Math.random()*60),-40-Math.random()*80,0,true,(Math.random()-.5)*8);}
-      w.st="leave";w.throwAt=0;w.t=0;
-      say(w,(en?(i%2?"I quit!":"Strike!"):(i%2?"不幹了！":"罷工！"))+" "+cuss(),2200);
-      w.bub.style.top=i%2?"-48px":"-20px";
+      w.st="aim";w.t=0;w.throwAt=0;w.qi=i;w.wait=w.brick?.25+Math.random()*.9:1.5;
+      say(w,en?"Hey!":"喂！",1200);
     });
+  }
+  function quit(w){
+    w.st="leave";w.t=0;w.throwAt=0;
+    say(w,(en?(w.qi%2?"I quit!":"Strike!"):(w.qi%2?"不幹了！":"罷工！"))+" "+cuss(),2200);
+    w.bub.style.top=w.qi%2?"-48px":"-20px";
   }
   function frame(ts){
     if(dead)return;
@@ -2386,11 +2389,15 @@ function bindStories(){
       }else if(w.st==="back"||w.st==="leave"){
         w.face=-1;w.x-=spd*dt*(w.st==="leave"?1.4:1.15);walking=true;
         if(w.x<-46){if(w.brick&&w.brick.parentNode)w.brick.parentNode.removeChild(w.brick);if(w.wrap.parentNode)w.wrap.parentNode.removeChild(w.wrap);workers.splice(i,1);continue;}
+      }else if(w.st==="aim"){
+        w.face=(ptr.seen?ptr.x:window.innerWidth/2)<r.left+w.x+18?-1:1;
+        if(w.t>=w.wait){if(w.brick){startThrow(w);w.prev="quit";}else quit(w);}
       }else if(w.st==="windup"){
         var px=(ptr.seen?ptr.x:window.innerWidth/2),sx=r.left+w.x+18;w.face=px<sx?-1:1;
         if(w.t>=.3){shoot(w);w.st="cool";w.t=0;}
       }else if(w.st==="cool"){
-        if(w.t>=.7){w.st=w.prev;w.t=0;if(w.st==="carry")w.face=1;}
+        if(w.t>=.7&&w.prev==="quit")quit(w);
+        else if(w.t>=.7){w.st=w.prev;w.t=0;if(w.st==="carry")w.face=1;}
       }
       if(walking)w.ph+=dt*spd/8;
       var a=walking?Math.sin(w.ph)*30:0;w.bob=walking?-Math.abs(Math.sin(w.ph))*1.6:0;
