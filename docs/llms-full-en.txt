@@ -810,7 +810,11 @@ Confirmed: Taiwan News (2019) reports the first edition's opening and the Route 
 - Team / organiser: Chenglong Community Development Association, Kouhu, Yunlin (2025 organiser); resident artists incl. Li Kuei-chih, Tung Yu-hao, Chang Kuo-yao
 
 ### Summary
-The 2025 Chenglong Wetlands Environmental Art Festival, themed 'The Land is Like a Flower', was held after a five-year break. The Chenglong Wetlands in Kouhu, Yunlin, formed through land subsidence and seawater intrusion. Organised by a team from the Chenglong Community Development Association, artists were in residence for three weeks (7-27 Apr 2025); residents, volunteers and resident artists completed four works together from local materials such as woven bamboo and driftwood, with performances and a market.
+The 2025 Chenglong Wetlands Environmental Art Festival, themed “The Land is Like a Flower”, was held after a five-year break (art activities at Chenglong Wetlands began in 2010 and were suspended during the pandemic). The Chenglong Wetlands in Kouhu, Yunlin, formed through land subsidence and seawater intrusion.
+
+A team from the Chenglong Community Development Association organised it; in 2025 it was co-run with the Pan-Tian Migratory Bird Cultural Studio and supported by the National Development Council, the Soil and Water Conservation Bureau's Nantou Branch and Yunlin County Government. On 7-27 April, four groups of artists from Taiwan, Malaysia, Türkiye and Germany lived in the village with volunteers for three weeks and, with residents, completed four works from local clam shells, woven bamboo, plant aerial roots and driftwood: “Luodi Shenghua” (Wang Yen-chen), “Flowers Remain” (Chang Kuo-yao), “Ring of Earth Colours” (Sehriban Köksal Kurt) and “Fortune” (Tung Yu-hao and Katharina Eckert).
+
+The opening on 26-27 April combined performances, a market, picture-book stories and documentary sharing, and guided tours of the works.
 
 ### What the sources say
 Reports note the festival returned after a two-year break; a three-week residency (7-27 Apr 2025) completed four works with volunteers.
@@ -821,13 +825,15 @@ Residents, volunteers and resident artists making installations together from ba
 ### Techniques
 - Residents, volunteers and resident artists create together with woven bamboo and driftwood.
 - Create at the place where the issue occurs (a wetland affected by subsidence and seawater intrusion) so the issue is underfoot.
+- Use local clam shells, plant aerial roots, bamboo and driftwood as the materials.
 
 ### Verification note
-Confirmed: Yam News (2025) and PTS 'Our Island' independently corroborate the 2025 'Land is Like a Flower' edition returning after five years, organised by the community association, with residents and resident artists co-creating.
+Confirmed: Yam News (2025) and PTS 'Our Island' independently corroborate the 2025 'Land is Like a Flower' edition returning after five years, organised by the community association, with residents and resident artists co-creating. (Expansion 2026-12-26: Liberty Times (Huang Shu-li and Cheng Hsu-kai, 2025-04-26) added as a further independent report that agrees with the existing sources and adds the co-organiser, supporters, the four works and the 2010 start. It gives the fourth work's artists as "Sehriban Köksal Kurt of Germany and Tung Yu-hao", repeating the previous work's artist, which looks like a slip; this case follows PTS Our Island.)
 
 ### Sources (original titles and links)
 - 成龍濕地 2025「土地親像花」社區藝術行動報導（Yahoo 奇摩新聞／蕃新聞）: https://n.yam.com/Article/20250425276611
 - 〈成龍濕地國際藝術季再出發〉睽違五年、以「土地親像花」為主題、社區發展協會籌辦（公視新聞網／我們的島）: https://news.pts.org.tw/article/752846
+- 自由時報〈口湖成龍濕地 文蛤殼裝置藝術驚豔〉（黃淑莉、鄭旭凱，2025-04-26）：寫 4 月 26 日開幕、成龍社區與坔田渡鳥文化工作室共同承辦、國發會與農村水保署南投分署及縣府支持、四件作品名稱與媒材、藝術活動 2010 年起因疫情停辦: https://news.ltn.com.tw/news/Yunlin/paper/1703712
 
 ---
 
@@ -842,7 +848,7 @@ Again: Chiayi Rural Art Action has run since 2022; the report calls this year it
 
 Artists made repeated visits to rural Chiayi and co-created 13 works with residents aged 6 to 90, responding to local culture; most works respond to “ethnic groups and migration”, with mentions of Shanglin’s sugar-making memory and migrant workers.
 
-The works will be shown at the 2026 Taiwan Lantern Festival.
+The 13 works were lit on 28 February 2026 in the “Again, Chiayi” zone of the 2026 Taiwan Lantern Festival in Chiayi County and shown with the festival.
 
 ### What the sources say
 The report says most works respond to "ethnicity and migration," and mentions Shanglin's sugar-making memories and foreign migrant workers. The works will be shown at the 2026 Taiwan Lantern Festival.
@@ -856,11 +862,12 @@ Creating with residents aged 6 to 90 and responding to local memories of ethnic 
 - Take “ethnic groups and migration” as the theme, linking local sugar-making memory and migrant workers.
 
 ### Verification note
-Verified: the original Global Views piece was an advertorial and not independent; PTS 'Our Island' (2025-03-19) independently corroborates that the action was curated by Hsiang Chia-hung, with artists visiting Chiayi rural communities and co-creating with elders. The number of works varies by source (Global Views 13, PTS 17), as noted.
+Verified: the original Global Views piece was an advertorial and not independent; PTS 'Our Island' (2025-03-19) independently corroborates that the action was curated by Hsiang Chia-hung, with artists visiting Chiayi rural communities and co-creating with elders. The number of works varies by source (Global Views 13, PTS 17), as noted. (Expansion 2026-12-26: a TVBS News report (2026-03-02) added, confirming that 13 works were shown in the "Again, Chiayi" zone of the 2026 Taiwan Lantern Festival. It describes them as 13 works co-created with residents over the past 4 years across 18 townships, while the Global Views advertorial says 13 works this year in 5 townships of the Beigang River basin; the scope of the 13 differs, so this case keeps its original wording and asks for a judgement.)
 
 ### Sources (original titles and links)
 - 《遠見》廣編報導（嘉義縣政府）: https://www.gvm.com.tw/article/124507
 - 《再。嘉義鄉村藝術行動》（公視新聞『我們的島』，2025-03-19，郭志榮）：獨立報導，佐證向家弘策劃、藝術家走訪鹿草松竹／水上南靖／義竹後鎮等社區、與長輩共同創作（貼圖、裝飾、彩繪賽鴿笭）: https://news.pts.org.tw/article/742396
+- TVBS 新聞網〈睽違8年再主辦！2026台灣燈會在嘉義 2大燈區率先點亮〉（徐郁惇，2026-03-02）：報導「再。嘉義鄉村藝術行動」燈區展出巡迴嘉義 18 鄉鎮市、與居民共同創作的 13 件作品；稿件未標示廣告，但活動由縣府主辦、內文引述縣長談話: https://news.tvbs.com.tw/life/3139617
 
 ---
 
@@ -875,7 +882,7 @@ Penghu Drifting Art Museum is the “Drifting Art Museum” at the Houliao Visit
 
 Beach cleaning has gradually become a way for residents to show love for their home, and the team has done environmental education for about 10 years; after cleanups, the youth patrol turns marine debris into installations.
 
-The works are placed in the Houliao Visitor Centre to make visitors think about ocean waste. The report does not say whether residents took part in making the works.
+The works are placed in the Houliao Visitor Centre to make visitors think about ocean waste. The report does not say whether residents took part in making the works. The Sea-Drift Lab (O2 lab) page lists works made inside and outside the centre from floats, bottle caps and fishing gear picked up on beach cleanups (first-party material); the Commercial Times says the artist Tang Tsai-ling (called Tang Tang in the article) ran the Drifting Art Museum with the Penghu National Scenic Area Administration.
 
 ### What the sources say
 The report says beach cleaning has gradually become a way residents show love for their home, and the team has done environmental education for about 10 years. It does not say whether residents took part in making the works.
@@ -889,11 +896,12 @@ Turning marine debris picked up on beach cleanups directly into exhibits merges 
 - Place the works in the visitor centre so travellers think about ocean waste during their trip.
 
 ### Verification note
-Verified: besides PTS, the Commercial Times (2025-08-25) corroborates the Houliao 'Drift Museum', kayak beach-cleaning collecting marine debris, and the debris remade into art; however it centres on the artist Tang Tang (Sea Drift Lab) with the Penghu scenic-area administration, not the 'youth patrol', so the two may be different participants or editions of the same 'Drift Museum', and which group did the cleanup is unresolved.
+Verified: besides PTS, the Commercial Times (2025-08-25) corroborates the Houliao 'Drift Museum', kayak beach-cleaning collecting marine debris, and the debris remade into art; however it centres on the artist Tang Tang (Sea Drift Lab) with the Penghu scenic-area administration, not the 'youth patrol', so the two may be different participants or editions of the same 'Drift Museum', and which group did the cleanup is unresolved. (Expansion 2026-12-26: the Sea-Drift Lab page added (first-party, not counted as independent). The Commercial Times says Tang Tsai-ling (Tang Tang) founded the Sea-Drift Lab and PTS says she set up a studio in Penghu; they most likely mean the same person, but PTS does not name the studio, so whether the youth patrol are members of the Lab is still unclear.)
 
 ### Sources (original titles and links)
 - 澎湖青年組巡守隊淨灘 海廢再製成裝置藝術（公視新聞網，2025.12）: https://news.pts.org.tw/article/786623
 - 澎湖後寮『漂流美術館』與海廢再製（工商時報／行遍天下，2025-08-25）：佐證後寮遊客中心漂流美術館、獨木舟淨灘撿海廢、海廢再製為藝術品；該文以藝術家唐唐（海漂實驗室）與澎管處合作為主，未提『青年巡守隊』: https://www.ctee.com.tw/news/20250825700006-430902
+- 海漂實驗室｜O2 lab〈漂流美術館：海廢裝置藝術〉（第一方）：列出後寮遊客中心館內外展出的多件以淨灘拾起的浮球、瓶蓋、漁具等創作的作品與創作者；頁面未提青年巡守隊或居民參與，僅列補充、不計入獨立來源: https://o2lab.me/OBfe68
 
 ---
 
@@ -906,7 +914,7 @@ Verified: besides PTS, the Commercial Times (2025-08-25) corroborates the Houlia
 ### Summary
 Art Turning Communities is a 2025 (ROC year 114) programme in which artists took up residence in communities in Kinmen (Gugang, Hudong) and Penghu (Dachi, Houliao, Dingwan, Hudong, Jiangjun and others). The report says the programme emphasises the community as its main body and has run in seven southern counties and cities for five years.
 
-Artists worked with residents: planning a performance with a paper-craft master, firing pottery with residents, and interviewing elders to preserve folk songs.
+Artists worked with residents: planning a performance with a paper-craft master, firing pottery with residents, and interviewing elders to preserve folk songs; in Jiangjun Village on Wang-an, Penghu, the potter Kuo Chun-cheng studied the local soil and made everyday ceramics with residents and schoolchildren.
 
 The exact residency sites and dates of each artist are not reported.
 
@@ -922,11 +930,12 @@ Working with local practitioners such as a paper-craft master, potters and folk-
 - Interview elders to preserve oral traditions such as folk songs.
 
 ### Verification note
-Confirmed (core): besides the Ministry of Culture advertorial, an independent CNA staff report (2025-06-03, news/acul) corroborates this case's core — the 'Art Moving Communities' program run by the Ministry of Culture's National Tainan Living Art Center, a 2025 (ROC 114) residency at the county-designated historic 'Dong Yun-yao Mansion' in Gugang, Kinmen, with artists (Lin Huang-di and Chen Hsin-cheng) working with residents (collecting and illustrating residents' life stories, borrowing household objects such as electric fans) — agreeing with the advertorial on the program, organizer, year, and Kinmen community residency with resident collaboration, so it is upgraded to confirmed. However, the specific examples listed here (co-planning a performance with a paper-craft master, firing pottery with residents, interviewing elders to preserve folk songs), the Penghu communities and project lead Wu Mali still rest on the single advertorial source. (Daily source expansion, 2026-11-14)
+Confirmed (core): besides the Ministry of Culture advertorial, an independent CNA staff report (2025-06-03, news/acul) corroborates this case's core — the 'Art Moving Communities' program run by the Ministry of Culture's National Tainan Living Art Center, a 2025 (ROC 114) residency at the county-designated historic 'Dong Yun-yao Mansion' in Gugang, Kinmen, with artists (Lin Huang-di and Chen Hsin-cheng) working with residents (collecting and illustrating residents' life stories, borrowing household objects such as electric fans) — agreeing with the advertorial on the program, organizer, year, and Kinmen community residency with resident collaboration, so it is upgraded to confirmed. However, the specific examples listed here (co-planning a performance with a paper-craft master, firing pottery with residents, interviewing elders to preserve folk songs), the Penghu communities and project lead Wu Mali still rest on the single advertorial source. (Daily source expansion, 2026-11-14) (Expansion 2026-12-26: a Jing Bao report (2025-04-30) added, confirming the potter Kuo Chun-cheng's work with residents and children in Jiangjun Village, Penghu, and Wu Mali as project lead; it reads like the organiser's press release, so it is not counted as independent. The paper-craft master, folk-song elders and the Dachi, Houliao, Dingwan and Hudong communities still rest on the advertorial. A report on 8 artists in residence in Gugang, Kinmen, in 2026 (ROC 115) belongs to a different year and was not used.)
 
 ### Sources (original titles and links)
 - 114 年「藝術轉動社區」計畫（中央社訊息平台，文化部廣告）: https://www.cna.com.tw/postwrite/chi/392661
 - 藝術家進駐金門古蹟洋樓 不同方式打開傳統建築（中央社，記者報導，2025-06-03）：獨立新聞，佐證文化部所屬國立臺南生活美學館主辦『藝術轉動社區計畫』於2025年（114）進駐金門古崗縣定古蹟『董允耀洋樓』、藝術家林煌迪與陳信成與居民合作（收集居民生活故事並圖像化、向居民商借電風扇等物件）；未提及吳瑪悧、澎湖與糊…: https://www.cna.com.tw/news/acul/202506030204.aspx
+- 勁報〈國立臺南生活美學館辦理藝術轉動社區〉（杜忠聰，2025-04-30；嚷嚷社轉載）：陶藝家郭俊成進駐澎湖望安鄉將軍村，研究在地土壤並與居民、學童共創生活陶藝、辦理 3 場工作坊；列出計畫主持人吳瑪悧、美學館館長與澎湖縣文化局、望安鄉公所；稿件近主辦單位新聞稿，視為同一來源脈絡、不計入獨立佐證: https://anncr.co/Article/202504308528822
 
 ---
 
@@ -937,9 +946,9 @@ Confirmed (core): besides the Ministry of Culture advertorial, an independent CN
 - Team / organiser: Organizer not stated in the report; artists include Iyo Kacaw, Chang Pu-teng, Tu Wei-cheng and Chen Cheng-tao
 
 ### Summary
-Hualien Jump Wave Art Festival “Planet Burst” is a 2024 exhibition at the Hualien Stone Sculpture Museum and Tongli Village, themed on the Hualien earthquake and exploring how people live with earthquakes and heal.
+Hualien Jump Wave Art Festival “Planet Burst” is an exhibition running from 2 November 2024 to 5 January 2025 (the third edition, “Planet Burst Observatory”), with its main venues at the Hualien Stone Sculpture Museum and the Hualien Art Museum and some works made in Tongli Village; it takes as its theme the Hualien earthquake and exploring how people live with earthquakes and heal.
 
-Tu Wei-cheng invited residents to bring post-quake objects for rubbing, and Chen Cheng-tao worked with adults and children of the village to assemble post-quake mountain views from Lego.
+Tu Wei-cheng's “Earthquake Museum” has three parts — earthquake myths, objects collected at quake sites, and a workshop in which he invited residents to bring post-quake objects for rubbing; Chen Cheng-tao worked with adults and children of the village to assemble post-quake mountain views from Lego.
 
 Income from showing the Lego works will be donated to rebuild the local church.
 
@@ -956,11 +965,12 @@ The report says the exhibition explores how people live with earthquakes and hea
 - Donate exhibition income to rebuild the local church, linking making with rebuilding.
 
 ### Verification note
-Verified: besides PTS, CNA (2024-10-22) reported the 3rd PALAFANG Hualien Jumping Wave Art Festival 'Planet Burst Observatory', corroborating the Hualien County Cultural Affairs Bureau as host, the 0403-earthquake theme and Tu Wei-cheng's 'Earthquake Museum'; the details 'Tu having residents make rubbings from post-quake objects' and 'Chen Cheng-tao building a Lego post-quake landscape' rest on PTS (CNA does not mention them).
+Verified: besides PTS, CNA (2024-10-22) reported the 3rd PALAFANG Hualien Jumping Wave Art Festival 'Planet Burst Observatory', corroborating the Hualien County Cultural Affairs Bureau as host, the 0403-earthquake theme and Tu Wei-cheng's 'Earthquake Museum'; the details 'Tu having residents make rubbings from post-quake objects' and 'Chen Cheng-tao building a Lego post-quake landscape' rest on PTS (CNA does not mention them). (Expansion 2026-12-26: a MOT TIMES report added as a further independent source, giving the dates, main venues and the structure of Tu Wei-cheng's work. It places Chen Cheng-tao's work at a church in "Datong Village" and says donated "building blocks" were used, whereas PTS says "Tongli Village" and Lego; this case still follows PTS, to be judged.)
 
 ### Sources (original titles and links)
 - 花蓮跳浪藝術節「星球爆裂」報導（公視新聞網，2024.12）: https://news.pts.org.tw/article/730017
 - 2024 PALAFANG 花蓮跳浪藝術節『星球爆裂觀測站』（中央社，2024-10-22，王寶兒）：佐證第 3 屆、花蓮縣文化局主辦、馬國鳳等策展、0403 地震主題、涂維政『地震博物館』、石雕博物館與花蓮美術館展出: https://www.cna.com.tw/news/acul/202410220327.aspx
+- MOT TIMES 明日誌〈以鷹架構件連結城市氛圍！「2024 PALAFANG花蓮跳浪藝術節」主展館11件作品、展場設計亮點整理〉（沈佩臻，2024-11-18）：寫展期 2024-11-02 至 2025-01-05、主展場花蓮縣石雕博物館與花蓮美術館；涂維政《地震博物館》分三部分（地震神話、現場採集物件翻模、居…: https://www.mottimes.com/article/detail/6027
 
 ---
 
@@ -975,24 +985,26 @@ Meeting of Styles is a two-day graffiti event starting on 19 October 2024 in the
 
 Hundreds of graffiti artists painted about 50 wall works; the township office coordinated residents to provide old walls and roller shutters, and many works took the walls that collapsed in the earthquake as their subject.
 
-The organiser hopes the works will help people remember the earthquake and restore confidence, and the mayor hopes the old quarter will become a street-culture landmark for young people.
+The organiser hopes the works will help people remember the earthquake and restore confidence, and the mayor hopes the old quarter will become a street-culture landmark for young people. According to the reports, Gouziwei has many elderly residents who at first resisted graffiti and accepted it after discussion, and some residents even spread the word to neighbours; the organisers say every wall used had its owner's consent and the works will not be painted over when the event ends.
 
 ### What the sources say
 The report says the lead hopes the works help people remember the earthquake and restore confidence, and the mayor hopes the old district will become a landmark of youth street culture.
 
 ### Takeaways for teaching
-Residents mainly lent their walls rather than co-creating, so participation is shallow; but “taking the walls that collapsed in the quake as subject” turns traces of disaster directly into a place for making — an example of landscape combined with trauma. Its direct reference value for educators is limited; it is closer to a city-regeneration or tourism case.
+Residents mainly lent their walls rather than co-creating, so participation is shallow (the reports say residents first resisted and accepted it after discussion); but “taking the walls that collapsed in the quake as subject” turns traces of disaster directly into a place for making — an example of landscape combined with trauma. Its direct reference value for educators is limited; it is closer to a city-regeneration or tourism case.
 
 ### Techniques
 - Take the walls collapsed in the earthquake as the subject, turning traces of disaster directly into a place for making.
 - Have the township office coordinate residents to lend old walls and shutters so graffiti enters community space.
 
 ### Verification note
-Verified: besides PTS, LiFTED (2024-10-22) corroborates the 2024 Hualien Meeting of Styles, over 50 walls turned into graffiti, and the magnitude-7.2 Hualien earthquake as backdrop; the details 'Goujhaiwei old district', 'the district office arranging residents' walls and shutters' and 'using collapsed post-quake walls as subject' rest on PTS (LiFTED gives no location detail).
+Verified: besides PTS, LiFTED (2024-10-22) corroborates the 2024 Hualien Meeting of Styles, over 50 walls turned into graffiti, and the magnitude-7.2 Hualien earthquake as backdrop; the details 'Goujhaiwei old district', 'the district office arranging residents' walls and shutters' and 'using collapsed post-quake walls as subject' rest on PTS (LiFTED gives no location detail). (Expansion 2026-12-26: Liberty Times and China Times reports (both 2024-10-21) added as independent sources, corroborating the 2024 Hualien Meeting of Styles in Gouziwei, about 50 walls, and the post-earthquake backdrop. To judge: this case says "two days from 19 October", whereas China Times says 18-20 October (three days) and Liberty Times says three days of painting; this case says the district office coordinated residents' walls, whereas China Times says only that every wall owner consented. Left as is.)
 
 ### Sources (original titles and links)
 - 花蓮溝仔尾塗鴉活動報導（公視新聞網，2024.10）: https://news.pts.org.tw/article/720221
 - Meeting of Styles 花蓮 2024 塗鴉（LiFTED，2024-10-22）：佐證 2024 年花蓮 Meeting of Styles、逾 50 面牆化為塗鴉、花蓮 7.2 地震為背景、市長出席盼帶動觀光: https://liftedasia.com/article/meeting-of-styles-taiwan
+- 自由時報〈老街區新活力 花蓮街頭現50面塗鴉〉（王錦義，2024-10-21）：寫 MOS 在花蓮市溝仔尾街區登場、南京街周邊近 50 面塗鴉、黃弘舜說街區長輩多需多溝通、有人詢問可否來畫: https://news.ltn.com.tw/news/Hualien/paper/1672969
+- 中國時報〈MOS移師花蓮 盼用藝術助重生〉（羅亦晽，2024-10-21）：寫 10 月 18 至 20 日於溝仔尾街區創作、牆面皆取得所有人同意、居民起初較排斥後逐漸接受、作品不因活動結束塗掉: https://chinatimes.com/realtimenews/20241021000445-263201?chdtv=
 
 ---
 
@@ -3767,11 +3779,13 @@ The second edition extends from showing installations to leaving a record: worki
 - Pair installations with history-and-art tours that walk people through the community.
 
 ### Verification note
-Pending: the 1111, Epoch Times and NSYSU institute pages (the last first-hand) share similar headlines; the 1111 source was removed on 2026-12-22 at the user’s instruction, leaving one independent report plus one first-hand page, so the case reverts to unverified. The three share similar headlines and appear to come from one university release, so independence is limited. That page says 2.0 was funded under the 2023 programme year, which differs from the 2024 shown here and needs checking.
+Pending: the 1111, Epoch Times and NSYSU institute pages (the last first-hand) share similar headlines; the 1111 source was removed on 2026-12-22 at the user’s instruction, leaving one independent report plus one first-hand page, so the case reverts to unverified. The three share similar headlines and appear to come from one university release, so independence is limited. That page says 2.0 was funded under the 2023 programme year, which differs from the 2024 shown here and needs checking. (Expansion 2026-12-26: two university pages added; first-party, not counted as independent, so the basis is unchanged. The Open House item says Hsieh Feng-yi was selected "this April" for the Kaohsiung Bureau of Cultural Affairs' ROC year 112 (2023) community-building programme, which still needs reconciling with the 2024 shown on this page. Several outlets carry text almost identical to the university release, so whether the Epoch Times piece is independent is also in doubt; the status stays awaiting verification.)
 
 ### Sources (original titles and links)
 - 青年返鄉再造『中洲津餘祭』協力地方創生（大紀元，2024-07-22）：津餘祭 2.0、謝鳳儀、高市文化局社造計畫、涂懿文（陽明交大）、遷村中興國宅、《津洲刊》: https://www.epochtimes.com/b5/24/7/22/n14296032.htm
 - 青年返鄉再造－藝管所「中洲津餘祭」協力地方創生（中山大學藝管所；一手資料）：2021 首屆、2.0 作品與《津州刊》、112 年計畫、導覽 130 人次: https://artsmanagement.nsysu.edu.tw/p/406-1312-336311,r4706.php?Lang=zh-tw
+- 中山新聞網〈中山大學藝管所學生謝鳳儀「中洲‧津餘祭2.0」裝置藝術節 獲高市文化局審核通過（鮮週報）〉：校方網站轉載媒體報導，屬校方自家管道，僅列補充、不計入獨立來源；內文寫計畫通過高雄市文化局社區營造及村落文化發展計畫審核，未寫年度與 2.0 的舉辦時間: https://news.nsysu.edu.tw/p/404-1120-337196.php?Lang=zh-tw
+- 中山大學藝管所〈建構跨域學習藍圖-Open House探索藝術管理養成〉：校方頁面，寫謝鳳儀「於今年4月獲選」高雄市政府文化局「112年度推動社區營造及村落文化發展計畫」；與既有藝管所頁面同屬一機構，僅列補充、不計入獨立來源: https://artsmanagement.nsysu.edu.tw/p/406-1312-318178,r4706.php?Lang=zh-tw
 
 ---
 
@@ -5287,8 +5301,8 @@ Verified: upgraded on 16 December 2026 at the user’s instruction (manual revie
 
 ## K152 Hung Cheng-jen: Melancholy Fields (Youyu Changyu)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k152.html
-- Status: Pending verification
-- Place and year: Hongmaogang settlement, Xiaogang District, Kaohsiung (main shooting site; demolished in 2007, the site was rebuilt as the Kaohsiung Port intercontinental container terminal), Sources disagree, given side by side: from 2003 (Taiwan Contemporary Art Archive, The Reporter) / mostly made between 2005 and 2009 (curatorial essay; seven works first shown under the title Melancholy Fields in 2005, Hongmaogang the main subject from 2006) / a caption reading “Melancholy Fields 2007”
+- Status: Verified
+- Place and year: Hongmaogang settlement, Xiaogang District, Kaohsiung (main shooting site; demolished in 2007, the site was rebuilt as the Kaohsiung Port intercontinental container terminal), Sources disagree, given side by side: from 2003 (Taiwan Contemporary Art Archive, The Reporter) / mostly made between 2005 and 2009 (curatorial essay; seven works first shown under the title Melancholy Fields in 2005, Hongmaogang the main subject from 2006) / a caption reading “Melancholy Fields 2007” / KMFA collection record 2004; TFAM catalogue says he returned to Hongmaogang in 2000 and dates the series 2003-2013 (works acquired 2008)
 - Team / organiser: Hung Cheng-jen (born 1960 in Kaohsiung; sources say Fengbitou, Xiaogang; joined CPC Corporation in 1991, position not stated)
 
 ### Summary
@@ -5296,7 +5310,7 @@ Hongmaogang was a fishing village in Xiaogang District, Kaohsiung, that had exis
 
 Hung Cheng-jen, born in Kaohsiung in 1960, works at CPC Corporation by day and has long photographed the industrial city he lives in. In the 2000s he turned his camera to Hongmaogang, about to be torn down, and photographed its ruins and rubble. He did not treat the photographs as complete documentary evidence: he crumpled, tore, cut and pasted the photographic paper and layered it into collages, some works further burned, baked or scratched, and he walked into the picture with his face covered, playing the residents.
 
-According to the sources' reading, these distorted images aim not to show “what happened” but to convey the residents' inner gloom, their reluctance to leave home and their dread of the future. The series was first shown under the title Melancholy Fields in 2005, with seven works at the Kaohsiung Museum of Fine Arts exhibition “Images of Kaohsiung: The Unseen History”, and has since been shown at the Maison Européenne de la Photographie in Paris (2016) and Taipei Fine Arts Museum (2018), among other places.
+According to the sources' reading, these distorted images aim not to show “what happened” but to convey the residents' inner gloom, their reluctance to leave home and their dread of the future. The series was first shown under the title Melancholy Fields in 2005, with seven works at the Kaohsiung Museum of Fine Arts exhibition “Images of Kaohsiung: The Unseen History”, and has since been shown at the Maison Européenne de la Photographie in Paris (2016) and Taipei Fine Arts Museum (2018), among other places; both the Kaohsiung Museum of Fine Arts and the Taipei Fine Arts Museum also hold Melancholy Fields works in their collections.
 
 ### What the sources say
 Sources quote Hung as saying that the first work in which he cut out an image of his own head was Melancholy Fields 7; a full statement of his motives has not yet been read for this case.
@@ -5310,12 +5324,14 @@ The most borrowable idea is “using damage and role-play to deal with a place a
 - First photograph the ruins and rubble of the soon-to-be-demolished settlement in black and white, then use those images as material for collage.
 
 ### Verification note
-Awaiting verification, newly recorded. Three independent sources (The Reporter, ARTouch, Taiwan Contemporary Art Archive) corroborate that Hung Cheng-jen made Melancholy Fields on the Hongmaogang relocation; one near-first-party essay by the curator of his solo show is used only as a supplement and not counted as independent. Caveat: the start and end years of the series have several accounts that are not settled (from 2003 / 2005-2009 / caption 2007).
+Confirmed (upgraded 2026-12-26): independent sources — Kaohsiung Museum of Fine Arts (collection essay), Taipei Fine Arts Museum (collection catalogue), ARTouch, The Reporter and the Taiwan Contemporary Art Archive — agree that Hung Cheng-jen made Melancholy Fields on the Hongmaogang relocation, using crumpled, torn and collaged photographic paper and his own staged body in the picture; one near-first-party essay by the curator of his solo show is used only as a supplement and not counted as independent. Caveats kept: the start and end years of the series have several accounts (returned to shoot in 2000 / from 2003 / KMFA collection record 2004 / first shown under this title in 2005 / TFAM catalogue 2003-2013, works acquired 2008 / caption 2007), and his birth year appears as both 1960 and 1966 (the TFAM entry contradicts itself); they are given side by side.
 
 ### Sources (original titles and links)
 - 報導者〈張美陵／荒誕瘋狂的身體敘事〉（2018-06-06，張美陵）: https://www.twreporter.org/a/photo-go-photo-communication-3
 - 典藏ARTouch〈台灣當代攝影四人展〉（2016-03-11，余小蕙）: https://artouch.com/art-views/content-5291.html
 - 臺灣當代藝術資料庫（TCAA，台灣視覺藝術協會 AVAT）洪政任條目: https://tcaaarchive.org/Artist/Detail/1341
+- 高雄市立美術館〈「實存」在「虛構」之中，方能行舟輕渡於眾生之外｜擺盪在洪政任影像裡的撲朔迷離……〉（周益弘專文導賞，原刊《典藏目錄2008~2009》）：寫洪政任自 2003 年起拍攝《憂鬱場域》、以紅毛港為背景、撕裂拼貼自身頭像；館藏〈憂鬱場域〉標 2004 年、相紙 350×295 公分: https://www.kmfa.gov.tw/ArtActivityInfo/ArtActivityInfoArticlesDetail.aspx?Cond=ea81524b-753e-49aa-9d83-4ddaf0dc78cc
+- 臺北市立美術館《典藏目錄 2017》洪政任條目（PDF）：寫他 2000 年重返紅毛港拍攝、以自導自演與切割摺疊拼貼處理照片；典藏《憂鬱場域 No.1、No.2》（2008）；條目正文寫 1966 年出生、頁首寫 1960，二者不一致: https://www.tfam.museum/File/files/05research/03collection/CollectionCatalogue2017/%E5%85%B8%E8%97%8F%E7%9B%AE%E9%8C%84_2017_%E6%B4%AA%E6%94%BF%E4%BB%BB.pdf
 - 〈土步・土語：洪政任的創作歷程及其「野生」性格〉（2021-08-28，吳孟真）：近第一方——作者為 2021 年個展策展人、楊順發為策展顧問，僅列為補充、不計入獨立來源: https://www.mezzoart.net/%E5%B0%88%E6%96%87/%E5%9C%9F%E6%AD%A5%E5%9C%9F%E8%AA%9E%E6%B4%AA%E6%94%BF%E4%BB%BB%E7%9A%84%E5%89%B5%E4%BD%9C%E6%AD%B7%E7%A8%8B%E5%8F%8A%E5%85%B6%E9%87%8E%E7%94%9F%E6%80%A7%E6%A0%BC
 
 ---
@@ -5346,13 +5362,14 @@ The most borrowable idea is “archival juxtaposition”: Chen Po-i puts door pl
 - Lay door plates, official documents, old photographs and identity papers on a table, and set the Ministry of Transportation's “Kaohsiung Port development plan” and a master's thesis on resistance to the relocation beside them, so the loss of homes sits next to national development policy.
 
 ### Verification note
-Awaiting verification, newly recorded. Three independent sources (Artemperor's feature report, Taiwan Contemporary Art Archive, ARTouch - the last only corroborating that the project exists); the exhibition entry is first-party notice supplied by the organiser and is used only as a supplement, not counted as independent. Caveat: the shooting year, the length of the relocation and whether the Taishin Arts Award was a nomination or a win each have two accounts that are not settled.
+Awaiting verification, newly recorded. Three independent sources (Artemperor's feature report, Taiwan Contemporary Art Archive, ARTouch - the last only corroborating that the project exists); the exhibition entry is first-party notice supplied by the organiser and is used only as a supplement, not counted as independent. Caveat: the shooting year, the length of the relocation and whether the Taishin Arts Award was a nomination or a win each have two accounts that are not settled. (Expansion 2026-12-26: the artist's CV added; first-party, not counted as independent, so the basis is unchanged. The CV gives the 2015 Taishin Arts Award as a nomination, which still needs reconciling with the other sources. Details such as the three photo groups, the found objects and the table display still come mainly from the single Artemperor report, so the status stays awaiting verification.)
 
 ### Sources (original titles and links)
 - 非池中藝術網〈被國家發展遷走的家 紅毛港遷村實錄【第13屆台新藝術獎系列報導】〉（2015-07-08，王士源）: https://artemperor.tw/focus/1022
 - 臺灣當代藝術資料庫（TCAA，台灣視覺藝術協會 AVAT）陳伯義條目: https://tcaaarchive.org/Artist/Detail/1450
 - 典藏ARTouch〈台灣當代攝影四人展〉（2016-03-11，余小蕙）：佐證其「紅毛港遷村實錄─家」計畫存在，並註明 2016 巴黎該展未展出此系列: https://artouch.com/art-views/content-5291.html
 - 【紅毛港遷村實錄‧家－陳伯義個展】展覽條目（非池中藝術網，中央大學藝文中心）：第一方展訊（主辦單位提供），僅列為補充、不計入獨立來源: https://artemperor.tw/tidbits/7927
+- 成大藝術中心展覽文宣所附〈陳伯義〉藝術家簡歷（PDF；藝術家第一方簡歷）：列「紅毛港遷村實錄－家」2013 關渡美術館、2015 竹師藝術空間與中正大學藝文中心個展、2018 中央大學藝文中心個展，2015 台新藝術獎入圍，2018 高雄市立美術館永久收藏；僅列補充、不計入獨立來源: https://artcenter.ncku.edu.tw/var/file/5/1005/img/798203564.pdf
 
 ---
 

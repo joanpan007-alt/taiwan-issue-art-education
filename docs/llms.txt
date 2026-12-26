@@ -10,7 +10,7 @@
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：152 筆案例、93 條名詞、13 種教學方法，約 772 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：152 筆案例、93 條名詞、13 種教學方法，約 782 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -172,7 +172,7 @@
 - [雲林縣社區劇場（縣級長期計畫）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k149.html)：雲林・縣府稱自 2011 年起推動；本案依 2025 年報導（觀傳媒 2025-04-02；計畫為 113–114 年度）
 - [板頭千歲團說演故事劇場（嘉義新港）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k150.html)：嘉義・2020 年獲國藝會補助，2021 年辦工作坊與巡迴，2021-10-30 成果發表與論壇
 - [倒風共學／蚵車行動展覽（迴聲社造，北門三寮灣與蘆竹溝）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k151.html)：台南・2021–2023（2023 年提案資料頁寫 2021 年起田野調查、2023 年蚵車展覽共作；2023 年 10 月蚵車行動）
-- [洪政任《憂鬱場域》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k152.html)：高雄・各來源說法不一，並陳：2003 起（臺灣當代藝術資料庫、報導者）／多於 2005–2009 年間完成（策展專文；2005 年首次以《憂鬱場域》之名發表七件，2006 年起紅毛港成為系列主體）／圖說寫「憂鬱場域 2007」
+- [洪政任《憂鬱場域》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k152.html)：高雄・各來源說法不一，並陳：2003 起（臺灣當代藝術資料庫、報導者）／多於 2005–2009 年間完成（策展專文；2005 年首次以《憂鬱場域》之名發表七件，2006 年起紅毛港成為系列主體）／圖說寫「憂鬱場域 2007」／高美館館藏登錄 2004、北美館典藏目錄寫 2000 年重返紅毛港拍攝且系列標 2003–2013（典藏作品 2008）
 - [陳伯義《紅毛港遷村實錄－家》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k153.html)：高雄・拍攝年份兩說並陳：2007–2008（展覽條目）／2006 年藝術家進入紅毛港（非池中 2015 報導）；展出 2010–2018
 
 ## 社會議題
