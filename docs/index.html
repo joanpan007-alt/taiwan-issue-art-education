@@ -2211,6 +2211,7 @@ function bindStories(){
     s.el.style.left=tx+"px";s.el.style.top=ty+"px";s.el.classList.add("splat");
     setTimeout(function(){if(s.el.parentNode)s.el.parentNode.removeChild(s.el);},750);
   }
+  function cuss(){var c="#@%&$!*",o="",n=4+Math.floor(Math.random()*3);for(var q=0;q<n;q++)o+=c.charAt(Math.floor(Math.random()*c.length));return o;}
   function topple(){
     if(strike||!wall.length)return;
     strike=true;emptyAt=0;
@@ -2226,7 +2227,7 @@ function bindStories(){
     workers.forEach(function(w,i){
       if(w.brick){var b=w.brick;w.brick=null;b._w=null;loose.push({el:b,x:parseFloat(b.style.left)||0,y:parseFloat(b.style.top)||0,vy:0,rest:0});}
       w.st="leave";w.throwAt=0;w.t=0;
-      say(w,en?(i%2?"I quit!":"Strike!"):(i%2?"不幹了！":"罷工！"),1800);
+      say(w,(en?(i%2?"I quit!":"Strike!"):(i%2?"不幹了！":"罷工！"))+" "+cuss(),2200);
     });
   }
   function frame(ts){
