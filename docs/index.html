@@ -2210,7 +2210,7 @@ function bindStories(){
   }
   function startDrag(e){
     var b=drag.el,w=b._w;drag.started=true;
-    if(w){w.brick=null;w.st="chase";w.t=0;w.throwAt=0;w.chase=b;w.until=0;w.yell=now()+1500;say(w,en?"Give it back!":"還我！",1300);}
+    if(w){w.brick=null;w.st="chase";w.t=0;w.throwAt=0;w.chase=b;w.yell=now()+1500;say(w,en?"Give it back!":"還我！",1300);}
     b._w=null;b.classList.add("drag");
   }
   function onMove(e){
@@ -2564,11 +2564,11 @@ function bindStories(){
         if(w.x<-46){if(w.brick&&w.brick.parentNode)w.brick.parentNode.removeChild(w.brick);if(w.wrap.parentNode)w.wrap.parentNode.removeChild(w.wrap);workers.splice(i,1);continue;}
       }else if(w.st==="chase"){
         var mine=loose.filter(function(l){return l.el===w.chase&&!l.out&&l.x>-5&&l.x<W+5&&l.y<GY+4;})[0];
-        if(mine){mine.rest=0;w.until=ts+1200;}
+        if(mine)mine.rest=0;
         var gap=(mine?mine.x:ptr.x-r.left)-18-w.x,to=Math.max(-10,Math.min(W-28,w.x+gap));gap=to-w.x;
         if(Math.abs(gap)>5){w.face=gap<0?-1:1;w.x+=w.face*Math.min(Math.abs(gap),Math.max(170,spd*2.6)*dt);walking=true;}
         if(ts>w.yell){w.yell=ts+1600;say(w,en?(Math.random()<.5?"Stop!":"Give it back!"):(Math.random()<.5?"別跑！":"還我！"),1200);}
-        if(!(drag&&drag.el===w.chase)){if(!w.until)w.until=ts+2500;else if(ts>w.until){w.st="back";w.chase=null;}}
+        if(!mine&&!(drag&&drag.el===w.chase)){w.st="back";w.chase=null;}
         if(mine&&reach(w,mine))take(w,mine);
       }else if(w.st==="aim"){
         w.face=(ptr.seen?ptr.x:window.innerWidth/2)<r.left+w.x+18?-1:1;
@@ -2577,8 +2577,8 @@ function bindStories(){
         var px=(ptr.seen?ptr.x:window.innerWidth/2),sx=r.left+w.x+18;w.face=px<sx?-1:1;
         if(w.t>=.3){shoot(w);w.st="cool";w.t=0;}
       }else if(w.st==="cool"){
-        if(w.t>=.7&&w.prev==="quit")quit(w);
-        else if(w.t>=.7){w.st=w.prev;w.t=0;if(w.st==="carry")w.face=1;}
+        if(w.t>=.35&&w.prev==="quit")quit(w);
+        else if(w.t>=.35){w.st=w.brick?w.prev:"back";w.t=0;if(w.st==="carry")w.face=1;}
       }
       if(walking)w.ph+=Math.abs(w.x-w.lx);w.lx=w.x;
       var k8=Math.floor(w.ph/5)%8,back=w.st==="back"||w.st==="leave",hop=w.st==="chase"&&!walking?-Math.round(Math.abs(Math.sin(w.t*7))*8)*2:0;
