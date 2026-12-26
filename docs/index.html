@@ -487,6 +487,38 @@ nav #nav > li:not(:last-child):has(> a[aria-current="page"]){background:#167068}
 .termcases{max-height:min(60vh,30em);overflow-y:auto;padding:10px;border:1px solid var(--line);overscroll-behavior:contain}
 @media (max-width:640px){.termcases{max-height:none;overflow:visible;padding:0;border:0}}
 @media (max-width:640px){.ibar{grid-template-columns:minmax(5.5em,8.5em) minmax(0,1fr) 2.2em;gap:8px}}
+</style><style>
+/* 案例資料庫：關鍵字搜尋區、進階搜尋收合、年份滑軌 */
+.xs{border:1px solid var(--line);padding:20px 22px;margin-top:8px}
+.xl{display:block;font-weight:700;margin-bottom:8px}
+.xrow{display:flex;gap:10px;flex-wrap:wrap}
+.xrow input{flex:1 1 260px;min-width:0;font:inherit;padding:10px 14px;border:1.5px solid var(--accent);background:var(--surface);color:var(--fg);min-height:48px}
+#adv{font:inherit;font-weight:700;min-height:48px;padding:0 20px;border:1.5px solid var(--accent);background:var(--surface);color:var(--accent-text);cursor:pointer;white-space:nowrap}
+#xgo{font:inherit;font-weight:700;min-height:48px;padding:0 24px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+#xyr .fgroup{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.yrt{position:absolute;top:-16px;transform:translateX(-50%);font-size:.95rem;line-height:1.5;white-space:nowrap;color:var(--accent-text);pointer-events:none}
+#xyr .yrs{margin-top:26px}
+.yrs{position:relative;height:44px;--a:0;--b:1}
+.yrs::before,.yrbar{content:"";position:absolute;top:20px;height:4px;background:var(--line);left:11px;right:11px}
+.yrbar{background:var(--accent);left:calc(11px + (100% - 22px)*var(--a));right:calc(11px + (100% - 22px)*(1 - var(--b)))}
+.yrs input{position:absolute;inset:0;width:100%;height:44px;margin:0;background:none;-webkit-appearance:none;appearance:none;pointer-events:none}
+.yrs input::-webkit-slider-runnable-track{background:none;height:22px}
+.yrs input::-moz-range-track{background:none}
+.yrs input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid var(--accent);cursor:grab}
+.yrs input::-moz-range-thumb{pointer-events:auto;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--accent);cursor:grab}
+.yrs input:focus-visible{outline:none}
+.yrs input:focus-visible::-webkit-slider-thumb{outline:3px solid var(--accent);outline-offset:2px}
+.yrs input:focus-visible::-moz-range-thumb{outline:3px solid var(--accent);outline-offset:2px}
+.yrends{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted)}
+#adv:hover,#adv[aria-expanded="true"]{background:var(--accent-soft)}
+.xq{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:center;margin-top:10px;font-size:.9rem;color:var(--muted)}
+#xact:not(:empty){display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+#xact button{font:inherit;min-height:32px;padding:2px 12px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+.xs+.dir{padding-top:20px}
+.dir.xclosed{grid-template-columns:minmax(0,1fr)}
+.dir.xclosed .filters{display:none}
+.xh{font-size:1.1rem;margin-top:10px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
+.xh span{font:400 .9rem var(--sans);color:var(--muted)}
 </style>
 
 <div class="demo-bar"><div class="wrap"><b>PROTOTYPE</b><span>原型版本</span></div></div>
@@ -1073,6 +1105,7 @@ var BYID={};CASES.forEach(function(c){BYID[c.id]=c;});
 
 var PRACTICE_ALIAS={"社會參與式藝術":["Socially Engaged Art"],"社區藝術":["Community Art"],"公共藝術":["Public Art"],"藝術教育":["Arts Education"]};
 var SYN=[
+ ["眷村","榮民","外省"],
  ["參與式藝術","社會參與式藝術","社區藝術","Socially Engaged Art","Community Art"],
  ["都市發展","都更","城市更新","舊城","拆遷"],
  ["地方記憶","口述歷史","在地記憶","老照片"],
@@ -1632,9 +1665,41 @@ function relatedTerms(q){
   });
   return out;
 }
+
+function nz(s){return String(s||"").toLowerCase().replace(/臺/g,"台");}
+var FEST=["藝術節","藝術祭","藝術季"];
+var XCITY=DIMS.filter(function(d){return d.key==="city";})[0].opts;
+var IDX=null;
+function buildIdx(){IDX={};CASES.forEach(function(c){
+  var sn=SERIES.filter(function(s){return seriesAll(s).indexOf(c.id)>-1;}).map(function(s){return s.zh+" "+s.en;}).join(" ");
+  var e=CASE_EN[c.id],tg=[].concat(arr(c.city),c.issue,c.form,c.audience,arr(c.practice));
+  IDX[c.id]={city:arr(c.city).map(nz),fest:/藝術節|藝術祭|藝術季/.test(c.name)||sn.indexOf("藝術節／祭／季")>-1,
+   key:nz([c.id,c.name,c.en,c.creator,c.place,sn].concat(tg,tg.map(function(x){return D[x]||"";}),e?[e.name,e.creator,e.place]:[]).join(" ")),all:nz(HAY[c.id]+" "+sn)};
+});}
+var XD=null;
+function dictWords(){if(XD)return XD;var o=[].concat(XCITY,FEST,["學校","國小","國中","高中","大學","眷村","漁村","部落","劇場","舞蹈"]);
+  DIMS.forEach(function(d){if(!d.series&&d.key!=="status")o=o.concat(d.opts);});SYN.forEach(function(g){o=o.concat(g);});
+  XD=o.map(nz).filter(function(x,i,a){return x.length>1&&a.indexOf(x)===i;}).sort(function(a,b){return b.length-a.length;});return XD;}
+function splitQ(t){var D=dictWords();if(D.indexOf(t)>-1)return [t];var out=[],p=0;
+  while(p<t.length){var w=null;for(var i=0;i<D.length;i++)if(t.substr(p,D[i].length)===D[i]){w=D[i];break;}if(!w)return [t];out.push(w);p+=w.length;}
+  return out;}
+/* 英文地名與「festival」換成對應的中文詞再比對 */
+var ENQ=null;
+function enq(s){
+  if(!ENQ){ENQ=XCITY.map(function(k){return [nz(D[k]).replace(/\s*\(.*$/,""),k];}).filter(function(x){return x[0];}).sort(function(a,b){return b[0].length-a[0].length;});
+    ENQ.push(["matsu","連江"]);ENQ.push(["arts? festivals?","藝術節"]);ENQ.push(["festivals?","藝術節"]);
+    ENQ=ENQ.map(function(x){return [new RegExp("\\b"+x[0]+"( city| county)?\\b","g"),x[1]];});}
+  ENQ.forEach(function(x){s=s.replace(x[0]," "+x[1]+" ");});return s;}
+function qTokens(){var o=[];enq(nz(state.q)).trim().split(/[\s,，、]+/).forEach(function(t){if(t)splitQ(t).forEach(function(x){if(o.indexOf(x)<0)o.push(x);});});return o;}
+function tier(c,t){var x=IDX[c.id];
+  if(XCITY.indexOf(t)>-1)return x.city.indexOf(t)>-1?1:(x.all.indexOf(t)>-1?2:0);
+  if(FEST.indexOf(t)>-1)return x.fest?1:(FEST.some(function(f){return x.all.indexOf(f)>-1;})?2:0);
+  if(x.key.indexOf(t)>-1)return 1;
+  if(x.all.indexOf(t)>-1)return 2;
+  return relatedTerms(t).some(function(r){return x.all.indexOf(nz(r))>-1;})?3:0;}
 function filterCases(){
-  var q=state.q.trim().toLowerCase();var rel=q?relatedTerms(state.q.trim()):[];
-  var res=[];
+  if(!IDX)buildIdx();
+  var ts=qTokens(),res=[],part=[];
   CASES.forEach(function(c){
     for(var i=0;i<DIMS.length;i++){
       var d=DIMS[i],s=state.sel[d.key];
@@ -1642,17 +1707,16 @@ function filterCases(){
       if(d.series){var ok=false;s.forEach(function(sid){var sx=SERIES_BY[sid];if(sx&&seriesAll(sx).indexOf(c.id)>-1)ok=true;});if(!ok)return;}
       else{var vals=arr(c[d.key]);if(!vals.some(function(v){return s.has(v);}))return;}
     }
-    if(state.yr.size){var _a1=c.yk||0,_a0=c.yk0||_a1,_yok=false;if(_a1){state.yr.forEach(function(y){if(y>=_a0&&y<=_a1)_yok=true;});}if(!_yok)return;}
-    var type="all";
-    if(q){
-      if(HAY[c.id].indexOf(q)>-1)type="direct";
-      else if(rel.some(function(t){return HAY[c.id].indexOf(t.toLowerCase())>-1;}))type="related";
-      else return;
-    }
-    res.push({c:c,type:type});
+    if(state.yr.size){var a1=c.yk||0,a0=c.yk0||a1,yok=false;if(a1)state.yr.forEach(function(y){if(y>=a0&&y<=a1)yok=true;});if(!yok)return;}
+    if(!ts.length){res.push({c:c,type:"all",t:1});return;}
+    var tt=ts.map(function(t){return tier(c,t);}),hit=tt.filter(function(v){return v===1;}).length;
+    if(tt.indexOf(0)<0){var m=Math.max.apply(null,tt);res.push({c:c,t:m,type:m===3?"related":"direct"});}
+    else if(hit)part.push({c:c,t:9,type:"direct",hit:hit});
   });
-  res.sort(function(a,b){var o={direct:0,all:0,related:1};return o[a.type]-o[b.type]||ycmp(a.c,b.c,state.ydir);});
-  return {list:res,rel:rel};
+  var isPart=!res.length&&ts.length>1&&part.length>0;
+  var L0=isPart?part:res;
+  L0.sort(function(a,b){return (b.hit||0)-(a.hit||0)||a.t-b.t||ycmp(a.c,b.c,state.ydir);});
+  return {list:L0,rel:[],ts:ts,part:isPart};
 }
 
 /* ---------- views ---------- */
@@ -1927,10 +1991,15 @@ function viewDirectory(){
     return '<div class="fgroup"><h4>'+d.label+'</h4>'+(d.key==="form"?chipsHtml:'<div class="fchips">'+chipsHtml+'</div>')+'</div>';
   }).join("");
   return '<div class="page-title"><h1>案例資料庫</h1><p>以議題為主要入口，也可以依地區、藝術形式、實踐方式、對象與系列交叉篩選。同一類條件內任選，不同類條件之間同時成立。資料狀態：「已查證」是有兩個以上獨立來源互相印證，或已經人工審核確認；「待查證」是新收錄、尚待擴充查證，或目前只有一個來源。</p></div>'+
+  '<div class="xs" data-notr>'+
+   '<label class="xl" for="q">'+L("用關鍵字找案例","Search cases by keyword")+'</label>'+
+   '<div class="xrow"><input id="q" type="search" autocomplete="off">'+
+   '<button type="button" id="xgo">'+L("搜尋","Search")+'</button><button type="button" id="adv" aria-expanded="false" aria-controls="filters"></button></div>'+
+   '<div class="xq"><span>'+L("試試看","Try")+'</span>'+(lang==="en"?["Kaohsiung festival","Tainan","workshop ocean","Taitung Indigenous"]:["高雄 藝術節","眷村","海洋 工作坊","學校 屏東","原住民族 台東"]).map(function(x){return '<button type="button" class="linkbtn" data-try="'+x+'">'+x+'</button>';}).join("")+'</div>'+
+   '<div id="xyr">'+yearFilterHtml()+'</div><div id="xact"></div></div>'+
   '<div class="dir">'+
-   '<details class="filters" id="filters"><summary>篩選條件</summary>'+
-     '<div class="fgroup" style="margin-top:0"><h4>關鍵字</h4><div class="search"><input id="q" type="search" placeholder="例如：參與式藝術、都更、長者" autocomplete="off" aria-label="關鍵字"></div></div>'+
-     yearFilterHtml()+filters+
+   '<details class="filters" id="filters"><summary>'+L("進階搜尋","Advanced search")+'</summary>'+
+     filters+
      '<div class="fgroup"><button type="button" class="linkbtn" id="clear">清除全部條件</button></div>'+
      '<button type="button" class="seebtn" id="seeresults"></button>'+
    '</details>'+
@@ -1939,12 +2008,39 @@ function viewDirectory(){
 }
 
 /* 年份篩選：依目前案例的最早到最晚年份，新到舊，可捲動、可複選；案例的時間範圍涵蓋所選年份即符合 */
+function yearSpan(){
+  var y1=0,y0=9999;CASES.forEach(function(c){var e=c.yk||0,s=c.yk0||e;if(e>y1)y1=e;if(s&&s<y0)y0=s;});
+  if(!y1){y1=new Date().getFullYear();y0=y1;}return [y0,y1];}
 function yearFilterHtml(){
-  var y1=0,y0=9999,h="";
-  CASES.forEach(function(c){var e=c.yk||0,s=c.yk0||e;if(e>y1)y1=e;if(s&&s<y0)y0=s;});
-  if(!y1){y1=new Date().getFullYear();y0=y1;}
-  for(var y=y1;y>=y0;y--)h+='<button type="button" class="chip" data-yr="'+y+'" aria-pressed="false">'+y+'</button>';
-  return '<div class="fgroup"><h4>年份</h4><div class="fchips yrlist" role="group" aria-label="'+L("年份","Year")+'">'+h+'</div><p class="yrnote">'+L("可複選；案例的時間範圍涵蓋所選年份即符合。","Multiple allowed; a case matches if its date range includes a selected year.")+'</p></div>';
+  var s=yearSpan(),a=' min="'+s[0]+'" max="'+s[1]+'" step="1"';
+  return '<div class="fgroup"><h4>'+L("年份","Year")+'</h4>'+
+   '<div class="yrs" id="yrs"><div class="yrbar"></div><b class="yrt" id="yrtA" aria-hidden="true"></b><b class="yrt" id="yrtB" aria-hidden="true"></b><input type="range" id="yrA"'+a+' value="'+s[0]+'" aria-label="'+L("起始年份","From year")+'"><input type="range" id="yrB"'+a+' value="'+s[1]+'" aria-label="'+L("結束年份","To year")+'"></div>'+
+   '<div class="yrends" id="yrends"><span>'+s[0]+'</span><span>'+s[1]+'</span></div>'+
+   '<p class="yrnote">'+L("拖動兩端圓點調整區間；案例的時間範圍與區間有重疊即符合。","Drag the two handles to set a range; a case matches if its dates overlap it.")+'</p></div>';
+}
+function yrPaint(){
+  var s=yearSpan(),A=document.getElementById("yrA"),B=document.getElementById("yrB"),a=Math.min(+A.value,+B.value),b=Math.max(+A.value,+B.value),w=s[1]-s[0]||1;
+  var el=document.getElementById("yrs");el.style.setProperty("--a",(a-s[0])/w);el.style.setProperty("--b",(b-s[0])/w);
+  var ta=document.getElementById("yrtA"),tb=document.getElementById("yrtB"),W=(el.clientWidth||300)-22,pa=(a-s[0])/w*W+11,pb=(b-s[0])/w*W+11;
+  var near=pb-pa<46;tb.hidden=near;
+  ta.textContent=near&&a!==b?a+"–"+b:a;tb.textContent=b;
+  function put(t,x){var h2=t.offsetWidth/2;t.style.left=Math.max(h2-8,Math.min(W+30-h2,x))+"px";}
+  put(ta,near?(pa+pb)/2:pa);if(!near)put(tb,pb);
+  var en=document.getElementById("yrends").children;en[0].style.visibility=a===s[0]?"hidden":"";en[1].style.visibility=b===s[1]?"hidden":"";
+}
+function yrSync(){
+  var s=yearSpan(),v=Array.from(state.yr);
+  document.getElementById("yrA").value=v.length?Math.min.apply(null,v):s[0];
+  document.getElementById("yrB").value=v.length?Math.max.apply(null,v):s[1];yrPaint();
+}
+window.addEventListener('resize',function(){if(document.getElementById('yrA'))yrPaint();});
+function bindYears(){
+  var A=document.getElementById("yrA"),B=document.getElementById("yrB");
+  A.addEventListener("input",yrPaint);
+  B.addEventListener("input",yrPaint);
+  function done(){var s=yearSpan(),a=Math.min(+A.value,+B.value),b=Math.max(+A.value,+B.value);state.yr.clear();
+    if(a!==s[0]||b!==s[1])for(var y=a;y<=b;y++)state.yr.add(y);updateDirectory();}
+  A.addEventListener("change",done);B.addEventListener("change",done);
 }
 function updateDirectory(){
   var r=filterCases();
@@ -1958,7 +2054,8 @@ function updateDirectory(){
     if(_s)seriesNote='<div class="synonote" data-notr><b>'+esc(lang==="en"?_s.en:_s.zh)+'</b>'+(_s.org_zh?' · '+esc(lang==="en"?_s.org_en:_s.org_zh):'')+' — '+esc(lang==="en"?_s.desc_en:_s.desc_zh)+'<br><small>'+esc(lang==="en"?_s.note_en:_s.note_zh)+'</small></div>';}
   var synoHtml=(state.q.trim()&&r.rel.length)?'<div class="synonote">'+(lang==="en"?'Searching "'+esc(state.q.trim())+'" also lists related concepts: '+r.rel.map(esc).join(", ")+'. Direct matches: '+directN+'; related concepts: '+relN+'. They are labeled separately because they are not the same kind of practice.':'搜尋「'+esc(state.q.trim())+'」時，也一併列出相近概念：'+r.rel.map(esc).join("、")+'。直接符合 '+directN+' 筆，相近概念 '+relN+' 筆，兩者標示分開，因為它們不是同一種實踐方式。')+'</div>':"";
   syn.innerHTML=seriesNote+synoHtml;
-  document.getElementById("results").innerHTML=r.list.length?r.list.map(cardHtml).join(""):'<div class="empty">沒有符合的案例。可以放寬條件，或清除篩選再試一次。</div>';
+  xUpdate(r);
+  document.getElementById("results").innerHTML=r.list.length?xSections(r):'<div class="empty">沒有符合的案例。可以放寬條件，或清除篩選再試一次。</div>';
   var yb=document.getElementById("ysort");
   if(yb)yb.textContent=lang==="en"?(state.ydir==="desc"?"Year: newest first":"Year: oldest first"):(state.ydir==="desc"?"年份：新到舊":"年份：舊到新");
   var chips=app.querySelectorAll(".chip");
@@ -1967,6 +2064,25 @@ function updateDirectory(){
   applyLang();
 }
 
+function xSections(r){
+  if(!r.ts.length)return r.list.map(cardHtml).join("");
+  if(r.part)return '<h2 class="xh" data-notr>'+L("沒有案例同時符合「"+r.ts.map(esc).join("」「")+"」，以下只符合其中一部分","No case matches all of: "+r.ts.map(function(t){return esc(D[t]||t);}).join(", ")+". These match only some")+'</h2>'+r.list.map(cardHtml).join("");
+  var T={1:L("最符合","Best matches"),2:L("內容有提到","Mentioned in the text"),3:L("相近概念（用詞相近，但不是同一個概念）","Related concepts (similar terms, not the same concept)")},o="";
+  [1,2,3].forEach(function(k){var g=r.list.filter(function(x){return x.t===k;});if(g.length)o+='<h2 class="xh" data-notr>'+T[k]+' <span>'+g.length+L(" 筆","")+'</span></h2>'+g.map(cardHtml).join("");});
+  return o;}
+function xUpdate(r){
+  if(r.part)document.getElementById("count").innerHTML=L('同時符合 <b>0</b> 筆，部分符合 '+r.list.length+' 筆','<b>0</b> full matches, '+r.list.length+' partial');
+  var n=0,o="";
+  if(state.q)o+='<button type="button" data-xrm="q">'+L("關鍵字：","Keyword: ")+esc(state.q)+' ✕</button>';
+  if(state.yr.size){n++;var yv=Array.from(state.yr),ya=Math.min.apply(null,yv),yb=Math.max.apply(null,yv);o+='<button type="button" data-xrm="yr">'+(ya===yb?ya:ya+"–"+yb)+L(" 年","")+' ✕</button>';}
+  DIMS.forEach(function(d){state.sel[d.key].forEach(function(v){n++;o+='<button type="button" data-xrm="'+d.key+'" data-v="'+esc(v)+'">'+esc(d.series?(SERIES_BY[v]?L(SERIES_BY[v].zh,SERIES_BY[v].en):v):L(v,D[v]||v))+' ✕</button>';});});
+  document.getElementById("xact").innerHTML=o?'<span>'+L("已選條件","Selected")+'</span>'+o:"";
+  var f=document.getElementById("filters"),a=document.getElementById("adv");
+  a.textContent=(f.open?L("收起進階搜尋","Hide advanced search"):L("進階搜尋","Advanced search"))+(n?L("（"+n+"）"," ("+n+")"):"")+(f.open?" ▴":" ▾");
+  a.setAttribute("aria-expanded",f.open?"true":"false");
+  document.getElementById("xyr").hidden=!f.open;yrSync();
+  document.querySelector(".dir").classList.toggle("xclosed",!f.open);
+}
 function row(dt,dd){return '<dt>'+dt+'</dt><dd>'+dd+'</dd>';}
 function srcLists(c){
   function li(x){return '<li><a href="'+esc(x[1])+'" target="_blank" rel="noopener noreferrer">'+esc(x[0])+'</a></li>';}
@@ -2394,10 +2510,22 @@ function bindHome(){
 }
 function bindDirectory(){
   var f=document.getElementById("filters");
-  try{if(window.matchMedia("(min-width:861px)").matches)f.setAttribute("open","");}catch(e){}
+  document.getElementById("adv").addEventListener("click",function(){f.open=!f.open;});
+  f.open=!!state.adv;
+  f.addEventListener("toggle",function(){if(!f.isConnected)return;state.adv=f.open;updateDirectory();});
+  document.querySelector(".xs").addEventListener("click",function(e){
+    var t=e.target.closest("[data-try]"),x=e.target.closest("[data-xrm]");
+    if(t){state.q=q.value=t.getAttribute("data-try");updateDirectory();}
+    if(x){var k=x.getAttribute("data-xrm"),v=x.getAttribute("data-v");if(k==="yr")state.yr.clear();else if(k==="q"){state.q="";q.value="";}else state.sel[k].delete(v);updateDirectory();}
+  });
   var q=document.getElementById("q");q.value=state.q;
-  q.addEventListener("input",function(){state.q=q.value;updateDirectory();});
-  q.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();jumpToResults();}});
+  function runQ(){state.q=q.value.trim();updateDirectory();}
+  q.addEventListener("keydown",function(e){
+    if(e.key!=="Enter"||e.isComposing||e.keyCode===229)return;
+    e.preventDefault();runQ();
+  });
+  document.getElementById("xgo").addEventListener("click",runQ);
+  bindYears();
   var see=document.getElementById("seeresults");if(see)see.addEventListener("click",jumpToResults);
   document.getElementById("clear").addEventListener("click",function(){
     DIMS.forEach(function(d){state.sel[d.key].clear();});state.yr.clear();state.q="";q.value="";updateDirectory();
