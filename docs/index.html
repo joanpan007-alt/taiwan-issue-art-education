@@ -2184,7 +2184,17 @@ function bindStories(){
     d.el.classList.remove("drag");
     d.el.classList.add("fly");
     var idle=now()-ptr.t>90;
-    toss(d.el,idle?0:ptr.vx,idle?0:ptr.vy,-.17,true).mine=true;
+    var l=toss(d.el,idle?0:ptr.vx,idle?0:ptr.vy,-.17,true);l.mine=true;
+    if(!strike){var to=workers.filter(function(w){return !w.brick&&(w.st==="chase"||w.st==="back")&&reach(w,l);})[0];if(to)take(to,l);}
+
+  }
+  /* 把磚還給工人：放在他身上，或丟在地上讓他自己撿 */
+  function reach(w,l){return Math.abs(l.x-w.x-18)<20&&l.y>GY-78&&l.y<GY+4;}
+  function take(w,l){
+    loose.splice(loose.indexOf(l),1);
+    var b=l.el;b.classList.remove("fly","fade","drag");b.style.transform="";b.style.opacity="";
+    b._w=w;w.brick=b;w.chase=null;w.st="carry";w.t=0;w.throwAt=Infinity;
+    say(w,en?"Thank you!":"謝謝！",1500);
   }
   function lost(){
     if(!drag)return;
@@ -2404,10 +2414,13 @@ function bindStories(){
         w.face=-1;w.x-=spd*dt*(w.st==="leave"?1.4:1.15);walking=true;
         if(w.x<-46){if(w.brick&&w.brick.parentNode)w.brick.parentNode.removeChild(w.brick);if(w.wrap.parentNode)w.wrap.parentNode.removeChild(w.wrap);workers.splice(i,1);continue;}
       }else if(w.st==="chase"){
-        var gap=ptr.x-r.left-18-w.x,to=Math.max(-10,Math.min(W-28,w.x+gap));gap=to-w.x;
+        var mine=loose.filter(function(l){return l.el===w.chase&&!l.out&&l.x>-5&&l.x<W+5&&l.y<GY+4;})[0];
+        if(mine){mine.rest=0;w.until=ts+1200;}
+        var gap=(mine?mine.x:ptr.x-r.left)-18-w.x,to=Math.max(-10,Math.min(W-28,w.x+gap));gap=to-w.x;
         if(Math.abs(gap)>5){w.face=gap<0?-1:1;w.x+=w.face*Math.min(Math.abs(gap),Math.max(170,spd*2.6)*dt);walking=true;w.ph+=dt*spd/8;}
         if(ts>w.yell){w.yell=ts+1600;say(w,en?(Math.random()<.5?"Stop!":"Give it back!"):(Math.random()<.5?"別跑！":"還我！"),1200);}
         if(!(drag&&drag.el===w.chase)){if(!w.until)w.until=ts+2500;else if(ts>w.until){w.st="back";w.chase=null;}}
+        if(mine&&reach(w,mine))take(w,mine);
       }else if(w.st==="aim"){
         w.face=(ptr.seen?ptr.x:window.innerWidth/2)<r.left+w.x+18?-1:1;
         if(w.t>=w.wait){if(w.brick){startThrow(w);w.prev="quit";}else quit(w);}
@@ -2438,8 +2451,9 @@ function bindStories(){
       }
     }
     if(wall.length>=MAXW&&ts-wallFullAt>1500){
-      var side=Math.random()<.5?-1:1;
-      wall.forEach(function(b){var up=(GY-b.y)/(MAXW/2*BH);b.vx=side*230*up*up;b.w=side*2*up;});free();
+      var old=wall;wall=[];live=false;
+      old.forEach(function(b){b.el.style.opacity="0";});
+      setTimeout(function(){old.forEach(function(b){if(b.el.parentNode)b.el.parentNode.removeChild(b.el);});},700);
     }
     physics(dt,ts,r,W);
     /* 丟出的磚不追蹤游標：瞄準出手當下的位置，移開就閃得過，閃過一塊加一分 */
