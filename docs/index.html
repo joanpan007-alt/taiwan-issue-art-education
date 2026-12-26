@@ -2239,7 +2239,7 @@ function bindStories(){
     loose.splice(loose.indexOf(l),1);
     var b=l.el;b.classList.remove("fly","fade","drag");b.style.transform="";b.style.opacity="";
     b._w=w;w.brick=b;w.chase=null;w.st="carry";w.t=0;w.throwAt=Infinity;
-    say(w,Math.random()<.35?(en?"Damn idiot!":"馬的白痴！"):(en?"Thank you!":"謝謝！"),1500);
+    var m=Math.random();say(w,m<.18?(en?"You dummy!":"白痴喔！"):m<.36?(en?"About time!":"還知道要還喔！"):(en?"Thank you!":"謝謝！"),1500);
   }
   function lost(){
     if(!drag)return;
