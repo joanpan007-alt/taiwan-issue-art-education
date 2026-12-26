@@ -2170,16 +2170,16 @@ function bindStories(){
     if(w.pa!==a){w.A.forEach(function(e,i){e.style.display=i===a?"":"none";});w.pa=a;}
   }
   function mk(tag,cls,parent){var e=document.createElement(tag);if(cls)e.className=cls;if(parent)parent.appendChild(e);return e;}
-  function slot(i,W){var wx=Math.max(120,W-68);return {x:wx+(i%2)*BW,y:GY-(Math.floor(i/2)+1)*BH};}
+  function slot(i,W){var wx=Math.max(120,W-2*BW);return {x:wx+(i%2)*BW,y:GY-(Math.floor(i/2)+1)*BH};}
   if(reduce){
     var W0=stage.clientWidth;
-    for(var s=0;s<6;s++){var sp=slot(s,W0),wb=mk("div","bwall",stage);wb.style.left=sp.x+"px";wb.style.top=sp.y+"px";}
-    [0.18,0.42,0.66].forEach(function(f){var wr=mk("div","bw",stage),fl=mk("div","bfl",wr);fl.innerHTML=WSVG;wr.style.transform="translate("+Math.round(W0*f)+"px,"+(GY-62)+"px)";var b=mk("div","bwall",stage);b.style.left=Math.round(W0*f+22)+"px";b.style.top=(GY-62+24)+"px";});
+    for(var s=0;s<6;s++){var sp=slot(s,W0),wb=mk("div","bwall",stage);wb.style.left="calc(100% - "+(W0-sp.x)+"px)";wb.style.top=sp.y+"px";}
+    [0.18,0.42,0.66].forEach(function(f){var wr=mk("div","bw",stage),fl=mk("div","bfl",wr);fl.innerHTML=WSVG;wr.style.left=f*100+"%";wr.style.top=(GY-62)+"px";var b=mk("div","bwall",stage);b.style.left="calc("+f*100+"% + 22px)";b.style.top=(GY-62+24)+"px";});
     return;
   }
   stage.classList.add("live");
   var fx=mk("div","bfx",document.body);
-  var workers=[],loose=[],shots=[],wall=[],strike=false,emptyAt=0,live=false,cur=null,warnAt=0,wallFullAt=0,ptr={x:0,y:0,seen:false},angryUntil=0,angryMax=0,aimPrev=null,lastSpawn=0,last=0,raf=0,dead=false,drag=null;
+  var workers=[],loose=[],shots=[],wall=[],strike=false,emptyAt=0,live=false,cur=null,warnAt=0,wallFullAt=0,ptr={x:0,y:0,seen:false},angryUntil=0,angryMax=0,aimPrev=null,lastW=0,lastSpawn=0,last=0,raf=0,dead=false,drag=null;
   function now(){return performance.now();}
   function say(w,txt,ms){if(!w.bub){w.bub=mk("div","bbub",w.wrap);}w.bub.textContent=txt;w.bubT=now()+ms;}
   function mkWorker(x,withBrick){
@@ -2527,7 +2527,15 @@ function bindStories(){
     if(dead)return;
     if(!document.body.contains(stage)){stop();return;}
     var dt=last?Math.min(.05,(ts-last)/1000):0;last=ts;
-    var r=stage.getBoundingClientRect(),W=stage.clientWidth,wx=Math.max(120,W-68),spd=Math.max(44,W/13);
+    var r=stage.getBoundingClientRect(),W=stage.clientWidth,wx=Math.max(120,W-2*BW),spd=Math.max(44,W/13);
+    if(lastW&&W!==lastW){
+      /* 視窗縮放時，磚牆跟著灰線右端移動 */
+      var mv=wx-Math.max(120,lastW-2*BW);
+      wall.forEach(function(b){b.x+=mv;b.x0+=mv;if(!live)draw(b,0,0);});
+      loose.forEach(function(b){if(b.rub)b.x+=mv;});
+      workers.forEach(function(w){if(w.st==="place"||w.x>wx-38)w.x=w.lx=Math.min(w.st==="place"?wx-38:w.x,wx-38);});
+    }
+    lastW=W;
     if(ts-lastSpawn>Math.max(1900,1000*W/spd/4)&&workers.length<7&&!strike){lastSpawn=ts;spawn();}
     if(strike&&!workers.length&&!truck){if(!emptyAt)emptyAt=ts;else if(ts-emptyAt>6000){strike=false;emptyAt=0;lastSpawn=0;}}
     var angry=ts<angryUntil;
