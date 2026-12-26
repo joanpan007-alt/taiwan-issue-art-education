@@ -139,6 +139,26 @@ section.block{padding-block:40px;border-top:1px solid var(--line)}
 .page-title,.dhead{background:var(--band-teal);box-shadow:0 0 0 100vmax var(--band-teal);clip-path:inset(-1px -100vmax 0);color:#FFFFFF}
 .page-title{padding:40px 0 34px;margin-bottom:32px}
 .dhead{padding-bottom:26px;margin-bottom:32px}
+.build{display:flex;flex-direction:column;align-items:center;gap:10px;padding:40px 16px 72px}
+.build svg{width:min(320px,80vw);height:auto;overflow:visible;color:var(--accent-text)}
+.build svg *{transform-box:fill-box}
+.build-t{font-size:1.6rem;font-weight:800;letter-spacing:.24em;padding-left:.24em}
+.b-all{animation:b-all 7s linear infinite}
+.b-found{transform-origin:50% 50%;animation:b-found 7s ease-out infinite}
+.b-wall{transform-origin:50% 100%;animation:b-wall 7s ease-out infinite}
+.b-roof{animation:b-roof 7s ease-in infinite}
+.b-win,.b-door{transform-origin:50% 100%;animation:b-pop 7s ease-out infinite}
+.b-chim{transform-origin:50% 100%;animation:b-chim 7s ease-out infinite}
+.b-smoke{animation:b-smoke 7s ease-out infinite}
+.b-smoke.s2{animation-delay:.5s}
+@keyframes b-all{0%,92%{opacity:1}100%{opacity:0}}
+@keyframes b-found{0%{transform:scaleX(0)}8%,100%{transform:scaleX(1)}}
+@keyframes b-wall{0%,8%{transform:scaleY(0)}30%,100%{transform:scaleY(1)}}
+@keyframes b-roof{0%,32%{transform:translateY(-70px);opacity:0}40%{transform:translateY(4px);opacity:1}44%,100%{transform:translateY(0);opacity:1}}
+@keyframes b-pop{0%,48%{transform:scale(0)}56%,100%{transform:scale(1)}}
+@keyframes b-chim{0%,58%{transform:scaleY(0)}64%,100%{transform:scaleY(1)}}
+@keyframes b-smoke{0%,64%{opacity:0;transform:translateY(0)}70%{opacity:.4}92%,100%{opacity:0;transform:translateY(-28px)}}
+@media (prefers-reduced-motion:reduce){.build *{animation:none!important}}
 .story-head{max-width:42em;padding-block:12px 4px}
 .story-head .sim{font-family:var(--mono);font-size:.76rem;letter-spacing:.08em;margin-top:8px}
 .story-head h1{font-size:clamp(1.7rem,4.2vw,2.5rem);font-weight:800}
@@ -1059,81 +1079,7 @@ var DIMS=[
  {key:"status",label:"資料狀態",opts:["已查證","待查證"]}
 ];
 
-var STORIES=[
-{id:"s1",title:"誰來決定哪些記憶被放進影片",dek:"一群長輩在社區據點學拍片，把搬遷前的街區留在手機裡。",tags:["地方記憶","都市發展"],
- story:[
-  "街屋一戶一戶搬走之後，據點的社工發現，長輩聊起舊事時總是說得很熱鬧，可是講完就散了，沒有地方留下來。影像小組在據點借了一間小教室，每週三下午開課，第一堂課只有一個要求：帶一張舊照片來。",
-  "阿霞帶來一張碼頭邊的合照。照片裡的雜貨店早就拆了，她叫不出店名，卻記得每個人站的位置。小組把照片掃描後投在牆上，請她一個一個講。講到第三個人，她停了一下，說這個人後來搬去外地，再也沒有聯絡。",
-  "課程後半段，每位學員用手機拍一段短片，剪接由自己決定，小組只示範軟體怎麼用。六支片子在據點放映那天，有人看到一半走出去，說需要一點時間。回來的時候，他問可不可以再放一次。"],
- interviews:[
-  {who:"影像小組召集人",items:[
-   ["為什麼從照片開始？","照片是最不需要解釋的東西。長輩不用先學會『創作』這個詞，只要說這是誰、站在哪裡，故事自己就會出來。"],
-   ["剪接的時候意見不同怎麼辦？","有一支片子，我覺得某段太長，建議剪掉。作者說不要，那段是他太太的聲音。我就閉嘴了。後來放映時，那一段是全場最安靜的。"]]},
-  {who:"參與者阿霞",items:[
-   ["一開始為什麼願意來？","社工說有地方可以聊天，我就來了。聽說要學拍片，我以為很難，結果第一天只是看照片。"],
-   ["看到自己的片子在牆上放，是什麼感覺？","很怪。我平常不會看自己，那天看了好幾次。有人說拍得好，我說不是我拍得好，是那個地方本來就很好。"]]},
-  {who:"參與者老陳",items:[
-   ["你有什麼擔心嗎？","我怕片子放到網路上，鄰居會知道補償的事。所以我只同意在據點放。他們有再問我一次，我才放心。"]]}
- ]},
-{id:"s2",title:"週日，他們把一週的話說給觀眾聽",dek:"週日休假的移工與劇場工作者，把工作與生活經驗編成短劇。",tags:["移民","勞動與人權"],
- story:[
-  "每個週日下午，車站旁的一間排練室會坐滿人。有人剛下夜班，有人從很遠的縣市搭車過來。他們脫了外套，圍成一圈，先玩二十分鐘的遊戲，再開始講這一週發生的事。",
-  "劇團的導演不寫劇本。她請大家把想講的事寫成三句話，再從裡面挑一句，變成一場戲。有一場戲只有一個動作：一個人不停地把雨傘撐開、收起，旁邊的人輪流問他『還要再等嗎』。",
-  "演出在廣場邊的空地。台下有路過的人，有朋友，也有雇主派來的司機。最後一場謝幕時，沒有人鞠躬，他們只是站著，看著觀眾，直到有人先鼓掌。"],
- interviews:[
-  {who:"劇團導演",items:[
-   ["你怎麼決定演什麼？","我不決定。我只負責問問題，例如『這句話如果是一個動作，會是什麼』。答案都在他們身上。"],
-   ["有沒有遇過不想公開的事？","有。有些事他們說完就想收回去。我們的規則是，說在排練室裡的話，沒有人同意就不會演出來。"]]},
-  {who:"參與者小安",items:[
-   ["為什麼週日還要花時間來排練？","週日是我唯一可以說話說很久的日子。平常說的都是工作上的句子。"],
-   ["演出之後有什麼改變？","有一個路人跟我說，他以前以為我們都不太說話。我說我們很會說，只是你沒有聽到。"]]}
- ]},
-{id:"s3",title:"沿著一條看不見的水走",dek:"一條被加蓋的舊水圳，成了孩子與居民一起行走的路線。",tags:["環境","都市發展"],
- story:[
-  "水圳在六十年前被蓋住了，現在上面是停車格和騎樓。要找到它，得看地圖，也得看房子的方向。老一輩的人說，下雨的時候，某幾個轉角的地面會先濕。",
-  "行走團第一次帶小學生走這條路線，沒有講解，只發一張空白地圖。孩子們沿路用腳步、粉筆和聲音標記他們覺得水應該經過的地方。走到一半，有個孩子蹲下來，把耳朵貼在地上，說聽到了。",
-  "後來學校把這些地圖貼在走廊上，居民路過時會停下來看。有位阿公指著其中一張，說他小時候在這裡抓過魚，只是這次，他終於知道孩子畫的轉彎是對的。"],
- interviews:[
-  {who:"行走團成員",items:[
-   ["為什麼不先告訴孩子水圳在哪裡？","答案先給了，他們就只是在確認。我們想要的是他們自己找，找錯也沒關係。"],
-   ["最難的地方是什麼？","馬路。很多路段要穿越車流，我們得拜託家長志工一起顧。這比藝術本身還花時間。"]]},
-  {who:"小學老師",items:[
-   ["孩子有什麼反應？","他們開始注意地上的東西，排水孔、地磚的縫。回家還會問爸媽『這裡以前是不是有水』。"]]},
-  {who:"社區阿公",items:[
-   ["看到孩子畫的地圖，你想到什麼？","想到以前。我說不出來，就指給他們看。他們聽得很認真，我就講了很久。"]]}
- ]},
-{id:"s4",title:"把一輩子的路線縫成一塊布",dek:"長者用針線記下年輕時的工作與搬家路線，拼成共同的布地圖。",tags:["性別","地方記憶"],
- story:[
-  "據點的角落有一張大長桌，桌上永遠有幾團線。每週二上午，十來位阿嬤會到這裡，不是來學刺繡，而是來『補東西』。老師說，補東西是她們最熟的事，所以那就從補開始。",
-  "有一天，老師請大家用線畫出自己年輕時走過的路。有人從工廠走到宿舍，有人從娘家走到夫家，有人一輩子只在三條街之間來回。針腳一歪，大家就笑，說這條路本來就不直。",
-  "六十幾塊小布被縫在一起，成了一張大地圖。展出那天，一位阿嬤站在自己那一塊前面，沒有說話。旁邊的人問她在看什麼，她說，我在看我走過的路，原來這麼小，又這麼長。"],
- interviews:[
-  {who:"課程老師",items:[
-   ["為什麼從『補』開始？","她們不覺得自己會創作，但補東西做了五十年。我只是請她們把同樣的手，用在另一件事上。"],
-   ["有沒有遇到不想講的事？","有。有人縫到一半，線就停了。我們不問，等她自己想繼續。"]]},
-  {who:"參與者阿嬤",items:[
-   ["你縫的是哪一段路？","從工廠走回宿舍的那條。每天天黑才走，很怕。我縫得很細，因為走了很多次。"],
-   ["看到自己的布被掛起來，你覺得呢？","我以前做的東西都是別人在用，這次是第一次，是給別人看的。"]]}
- ]}
-];
-
-var SMETA={
- s1:{form:["影像","工作坊"],audience:["長者","地方居民"],roles:["創作者／帶領者","參與者"]},
- s2:{form:["表演","工作坊"],audience:["移工"],roles:["創作者／帶領者","參與者"]},
- s3:{form:["表演","工作坊"],audience:["兒童","地方居民"],roles:["創作者／帶領者","教師","社區居民"]},
- s4:{form:["工作坊"],audience:["長者"],roles:["創作者／帶領者","參與者"]}
-};
-STORIES.forEach(function(t){var m=SMETA[t.id];t.form=m.form;t.audience=m.audience;t.roles=m.roles;});
-var SDIMS=[
- {key:"tags",label:"社會議題",opts:["地方記憶","都市發展","移民","勞動與人權","環境","性別"]},
- {key:"form",label:"藝術形式",opts:["影像","表演","工作坊"]},
- {key:"audience",label:"對象",opts:["兒童","長者","地方居民","移工"]},
- {key:"roles",label:"受訪者身份",opts:["創作者／帶領者","參與者","教師","社區居民"]}
-];
-/* 深度報導的篩選選項與案例資料庫同源：議題、藝術形式、對象直接取自 DIMS（順序、內容一致）；受訪者身份是報導專有，維持原樣 */
-SDIMS.forEach(function(d){var src=d.key==="tags"?"issue":d.key;DIMS.forEach(function(x){if(x.key===src&&x.opts&&x.opts.length)d.opts=x.opts.slice();});});
-var sstate={q:"",sel:{}};
-SDIMS.forEach(function(d){sstate.sel[d.key]=new Set();});
+var STORIES=[],SDIMS=[],sstate={q:"",sel:{}};
 
 /* ---------- i18n (UI strings; case texts live in CASE_EN) ---------- */
 var lang="zh";
@@ -2160,72 +2106,23 @@ function viewCase(id){
 }
 
 function viewStories(){
-  var filters=SDIMS.map(function(d){
-    if(d.key==="form")return '<div class="fgroup"><h4>'+d.label+'</h4>'+formGroupsHtml(d,"data-sdim")+'</div>';
-    return '<div class="fgroup"><h4>'+d.label+'</h4><div class="fchips">'+d.opts.map(function(o){
-      return '<button type="button" class="chip" data-sdim="'+d.key+'" data-val="'+esc(o)+'" aria-pressed="false">'+esc(o)+'</button>';
-    }).join("")+'</div></div>';
-  }).join("");
-  return '<div class="page-title"><h1>深度報導 <span class="planbadge">規劃中</span></h1><p>每篇報導由一段故事和幾段訪談組成。可以依議題、藝術形式、對象與受訪者身份篩選。以下內容為模擬，人物與情節皆為虛構。</p></div>'+
-  '<div class="dir">'+
-   '<details class="filters" id="sfilters"><summary>篩選條件</summary>'+
-    '<div class="fgroup" style="margin-top:0"><h4>關鍵字</h4><div class="search"><input id="sq" type="search" placeholder="搜尋故事與訪談內容" autocomplete="off" aria-label="關鍵字"></div></div>'+
-    filters+
-    '<div class="fgroup"><button type="button" class="linkbtn" id="sclear">清除全部條件</button></div>'+
-   '</details>'+
-   '<div><div class="resbar"><span id="scount"></span></div><div class="cards" id="sresults" style="margin-top:14px"></div></div>'+
-  '</div>';
+  return '<div class="page-title"><h1>'+L('深度報導','Feature Stories')+'</h1></div>'+
+  '<div class="build" role="status"><svg viewBox="0 -10 240 140" role="img" aria-label="'+L('蓋房子的動畫','Animation of a house being built')+'"><g class="b-all">'+
+   '<line x1="20" y1="124" x2="220" y2="124" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"/>'+
+   '<rect class="b-found" x="52" y="118" width="136" height="6" fill="currentColor"/>'+
+   '<rect class="b-wall" x="60" y="66" width="120" height="52" fill="var(--note-bg)" stroke="currentColor" stroke-width="3"/>'+
+   '<rect class="b-chim" x="154" y="28" width="12" height="26" fill="currentColor"/>'+
+   '<g class="b-roof"><polygon points="48,68 120,22 192,68" fill="currentColor"/></g>'+
+   '<rect class="b-door" x="108" y="90" width="24" height="28" fill="currentColor"/>'+
+   '<rect class="b-win" x="72" y="80" width="20" height="18" fill="none" stroke="currentColor" stroke-width="3"/>'+
+   '<rect class="b-win" x="148" y="80" width="20" height="18" fill="none" stroke="currentColor" stroke-width="3"/>'+
+   '<circle class="b-smoke" cx="160" cy="20" r="5" fill="currentColor"/><circle class="b-smoke s2" cx="165" cy="20" r="4" fill="currentColor"/>'+
+  '</g></svg><p class="build-t">'+L('建構中','Under construction')+'</p></div>';
 }
-function storyText(t){
-  var parts=[t.title,t.dek].concat(t.story);
-  t.interviews.forEach(function(v){parts.push(v.who);v.items.forEach(function(q){parts.push(q[0],q[1]);});});
-  return parts.join(" ").toLowerCase();
-}
-function updateStories(){
-  var q=sstate.q.trim().toLowerCase();
-  var list=STORIES.filter(function(t){
-    for(var i=0;i<SDIMS.length;i++){
-      var d=SDIMS[i],sel=sstate.sel[d.key];
-      if(sel.size&&!arr(t[d.key]).some(function(v){return sel.has(v);}))return false;
-    }
-    if(q&&storyText(t).indexOf(q)===-1)return false;
-    return true;
-  });
-  document.getElementById("scount").innerHTML=lang==="en"?'Showing <b>'+list.length+'</b> of '+STORIES.length+' simulated stories':'符合 <b>'+list.length+'</b> 篇，共 '+STORIES.length+' 篇模擬報導';
-  document.getElementById("sresults").innerHTML=list.length?list.map(function(t){
-    return '<a class="card" href="#story-'+t.id+'" data-go="story-'+t.id+'"><div class="top"><span class="pill s-warn">模擬案例</span></div><h3>'+esc(t.title)+'</h3><p class="sum">'+esc(t.dek)+'</p><div class="chips">'+
-      t.tags.map(function(x){return '<span class="tagc issue">'+esc(x)+'</span>';}).join("")+
-      t.form.map(function(x){return '<span class="tagc">'+esc(x)+'</span>';}).join("")+
-      t.audience.map(function(x){return '<span class="tagc">'+esc(x)+'</span>';}).join("")+'</div></a>';
-  }).join(""):'<div class="empty">沒有符合的報導。可以放寬條件，或清除篩選再試一次。</div>';
-  var chips=app.querySelectorAll(".chip[data-sdim]");
-  for(var i=0;i<chips.length;i++){var ch=chips[i];ch.setAttribute("aria-pressed",sstate.sel[ch.dataset.sdim].has(ch.dataset.val)?"true":"false");}
-  applyLang();
-}
-function bindStories(){
-  var f=document.getElementById("sfilters");
-  try{if(window.matchMedia("(min-width:861px)").matches)f.setAttribute("open","");}catch(e){}
-  var q=document.getElementById("sq");q.value=sstate.q;
-  q.addEventListener("input",function(){sstate.q=q.value;updateStories();});
-  document.getElementById("sclear").addEventListener("click",function(){
-    SDIMS.forEach(function(d){sstate.sel[d.key].clear();});sstate.q="";q.value="";updateStories();
-  });
-  updateStories();
-}
-function viewStory(id){
-  var t=null;STORIES.forEach(function(x){if(x.id===id)t=x;});
-  if(!t)return viewNotFound();
-  return '<div class="dhead"><div class="crumb"><a href="#stories" data-go="stories">← 回到深度報導</a></div>'+
-  '<div class="story-head"><div class="top" style="margin-bottom:10px"><span class="pill s-warn">模擬案例</span></div><h1>'+esc(t.title)+'</h1><p class="sim">模擬內容，人物與情節皆為虛構</p></div></div>'+
-  '<article class="story">'+
-  '<div class="story-text">'+t.story.map(function(p){return '<p>'+esc(p)+'</p>';}).join("")+'</div>'+
-  '<h2 class="itv-h">訪談</h2>'+
-  t.interviews.map(function(v){
-    return '<section class="itv"><div class="who">'+esc(v.who)+'</div>'+v.items.map(function(q){
-      return '<div class="qa"><p class="qq">'+esc(q[0])+'</p><p class="aa">'+esc(q[1])+'</p></div>';
-    }).join("")+'</section>';
-  }).join("")+'</article>';
-}
+function storyText(){return "";}
+function updateStories(){}
+function bindStories(){}
+function viewStory(){return viewStories();}
 function viewAbout(){
   return '<div class="page-title aboutband"><h1>'+L('關於本計畫','About this project')+'</h1><p>'+L('讓分散在各團體官網、社群媒體、展覽紀錄與新聞報導中的議題本位藝術資料，可以跨領域、跨地區被搜尋。','Make issue-based art — scattered across groups’ own websites, social media, exhibition records and news reports — searchable across fields and regions.')+'</p></div>'+
   '<section class="block" style="margin-top:28px" data-notr><div class="sec-head"><h2>'+L('一圖總覽：平台怎麼運作','At a glance: how the platform works')+'</h2><p>'+L('左：AI 怎麼抓取資料；中：案例資料庫（核心）；右：各分頁如何呈現同一批案例。','Left: how the AI gathers data; middle: the Case Directory (core); right: how the pages present the same cases.')+'</p></div>'+  '<figure style="margin:0">'+'<svg class="abd" viewBox="0 0 920 540" role="img" aria-label="'+L('平台架構總覽圖','Platform architecture overview')+'">'+'<defs><marker id="abar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" class="abx-mka"/></marker><marker id="abart" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" class="abx-mkt"/></marker></defs>'+'<line x1="185" y1="78" x2="185" y2="103" class="abx-t" marker-end="url(#abart)"/>'+'<text x="208" y="95" font-size="11" class="abx-mut">'+L('抓取','scrape')+'</text>'+'<line x1="185" y1="162" x2="185" y2="187" class="abx-t" marker-end="url(#abart)"/>'+'<text x="208" y="179" font-size="11" class="abx-mut">'+L('候選','candidates')+'</text>'+'<line x1="185" y1="238" x2="185" y2="263" class="abx-t" marker-end="url(#abart)"/>'+'<text x="208" y="255" font-size="11" class="abx-mut">'+L('核可','approve')+'</text>'+'<line x1="160" y1="356" x2="160" y2="394" class="abx-loop" marker-end="url(#abar)"/>'+'<line x1="212" y1="394" x2="212" y2="356" class="abx-loop" marker-end="url(#abar)"/>'+'<text x="246" y="379" font-size="10.5" class="abx-acc">'+L('每週自動','weekly auto')+'</text>'+'<line x1="600" y1="54" x2="292" y2="286" class="abx-t" marker-end="url(#abart)"/>'+'<text x="430" y="150" font-size="11" class="abx-mut">'+L('進入案例','enter cases')+'</text>'+'<line x1="296" y1="300" x2="600" y2="132" class="abx-a" marker-end="url(#abar)" marker-start="url(#abar)"/>'+'<text x="428" y="212" font-size="11.5" class="abx-mut">'+L('名詞 ⇄ 案例','terms ⇄ cases')+'</text>'+'<line x1="296" y1="322" x2="600" y2="214" class="abx-a" marker-end="url(#abar)" marker-start="url(#abar)"/>'+'<text x="428" y="285" font-size="11.5" class="abx-mut">'+L('方法 ⇄ 案例','methods ⇄ cases')+'</text>'+'<line x1="292" y1="342" x2="600" y2="292" class="abx-d" marker-end="url(#abar)"/>'+'<text x="430" y="332" font-size="11" class="abx-mut">'+L('補上人的聲音','the human voice')+'</text>'+'<line x1="300" y1="350" x2="600" y2="372" class="abx-nav"/>'+'<rect x="90" y="28" width="190" height="50" rx="12" class="abx-bf"/><rect x="90" y="28" width="190" height="50" rx="12" class="abx-bs"/>'+'<text x="185" y="50" text-anchor="middle" font-size="15" class="abx-ttl">'+L('公開網頁','Public web')+'</text>'+'<text x="185" y="68" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('報導・官方頁・展覽資訊','news · official · exhibition')+'</text>'+'<rect x="85" y="104" width="200" height="58" rx="12" class="abx-bf"/><rect x="85" y="104" width="200" height="58" rx="12" class="abx-bs"/>'+'<text x="185" y="127" text-anchor="middle" font-size="14.5" class="abx-ttl">'+L('AI 上網搜尋・整理','AI search &amp; organise')+'</text>'+'<text x="185" y="146" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('改寫摘要・附來源','rewrite summary · cite sources')+'</text>'+'<text x="185" y="159" text-anchor="middle" font-size="10" class="abx-mut">'+L('每週自動找新候選','weekly auto candidate scan')+'</text>'+'<rect x="100" y="188" width="170" height="50" rx="12" class="abx-gf"/><rect x="100" y="188" width="170" height="50" rx="12" class="abx-g"/>'+'<text x="185" y="210" text-anchor="middle" font-size="15" class="abx-ttla">'+L('人工審核','Human review')+'</text>'+'<text x="185" y="228" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('決定是否收錄','decides inclusion')+'</text>'+'<rect x="78" y="264" width="214" height="92" rx="15" class="abx-hub"/>'+'<text x="185" y="296" text-anchor="middle" font-size="18" class="abx-onh">'+L('案例資料庫','Case Directory')+'</text>'+'<text x="185" y="316" text-anchor="middle" font-size="10" class="abx-onhs" font-family="var(--mono)">'+L('核心・唯一真實來源','core · single source of truth')+'</text>'+'<text x="185" y="336" text-anchor="middle" font-size="10.5" class="abx-onhs" font-family="var(--sans)" font-weight="400">'+L('每筆附查證狀態＋來源','each with status + sources')+'</text>'+'<rect x="72" y="394" width="226" height="72" rx="12" class="abx-bf"/><rect x="72" y="394" width="226" height="72" rx="12" class="abx-g" stroke-dasharray="5 4"/>'+'<text x="185" y="418" text-anchor="middle" font-size="13" class="abx-ttla">'+L('每週來源擴充','Weekly expansion')+'</text>'+'<text x="185" y="437" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('AI 自動找獨立的第二來源','AI finds a 2nd independent source')+'</text>'+'<text x="185" y="455" text-anchor="middle" font-size="10.5" class="abx-acc">'+L('待查證 → 已查證','to-verify → verified')+'</text>'+'<rect x="600" y="26" width="210" height="56" rx="12" class="abx-bf"/><rect x="600" y="26" width="210" height="56" rx="12" class="abx-bs"/>'+'<text x="705" y="50" text-anchor="middle" font-size="15" class="abx-ttl">'+L('首頁','Home')+'</text>'+'<text x="705" y="69" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('點網站名稱・論點・填空搜尋','site name · thesis · search')+'</text>'+'<rect x="600" y="104" width="210" height="60" rx="12" class="abx-bf"/><rect x="600" y="104" width="210" height="60" rx="12" class="abx-bs"/>'+'<text x="705" y="127" text-anchor="middle" font-size="15" class="abx-ttl">'+L('名詞解釋','Glossary')+'</text>'+'<text x="705" y="145" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('案例裡的概念是什麼','the concepts in cases')+'</text>'+'<text x="705" y="158" text-anchor="middle" font-size="10" class="abx-mut">'+L('A・B・C・D 四群','four groups A–D')+'</text>'+'<rect x="600" y="186" width="210" height="60" rx="12" class="abx-bf"/><rect x="600" y="186" width="210" height="60" rx="12" class="abx-bs"/>'+'<text x="705" y="209" text-anchor="middle" font-size="15" class="abx-ttl">'+L('教學方法','Teaching Methods')+'</text>'+'<text x="705" y="227" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('案例裡「怎麼做」','the “how” of cases')+'</text>'+'<text x="705" y="240" text-anchor="middle" font-size="10" class="abx-mut">'+L('口述・影像・劇場・走讀','oral · photo · theatre · walks')+'</text>'+'<rect x="600" y="268" width="210" height="54" rx="12" class="abx-bf"/><rect x="600" y="268" width="210" height="54" rx="12" class="abx-bs" stroke="var(--muted)" stroke-dasharray="6 5"/>'+'<text x="705" y="291" text-anchor="middle" font-size="14.5" class="abx-ttld">'+L('深度報導','Feature Stories')+'</text>'+'<text x="705" y="309" text-anchor="middle" font-size="10.5" class="abx-acc">'+L('規劃中・模擬內容','in planning · simulated')+'</text>'+'<rect x="600" y="344" width="210" height="56" rx="12" class="abx-bf"/><rect x="600" y="344" width="210" height="56" rx="12" class="abx-bs"/>'+'<text x="705" y="368" text-anchor="middle" font-size="14.5" class="abx-ttl">'+L('關於本計畫','About')+'</text>'+'<text x="705" y="387" text-anchor="middle" font-size="10.5" class="abx-mut">'+L('宗旨・收錄標準・查證制度','aims · criteria · verification')+'</text>'+'<text x="40" y="312" text-anchor="middle" font-size="13" class="abx-acc" font-family="var(--mono)">②</text>'+'<text x="40" y="330" text-anchor="middle" font-size="9.5" class="abx-mut">'+L('核心','core')+'</text>'+'<text x="185" y="16" text-anchor="middle" font-size="11" class="abx-acc">'+L('① AI 資料抓取','① AI gathering')+'</text>'+'<text x="705" y="16" text-anchor="middle" font-size="11" class="abx-mut">'+L('③ 各分頁呈現','③ The pages')+'</text>'+'</svg>'+'<div class="abd-legend">'+'<span class="lg"><svg viewBox="0 0 28 12"><line x1="2" y1="6" x2="25" y2="6" class="abx-t"/></svg>'+L('資料流向／進入案例','Data flow / enter')+'</span>'+'<span class="lg"><svg viewBox="0 0 28 12"><line x1="2" y1="6" x2="25" y2="6" class="abx-a"/></svg>'+L('內容雙向連動','Two-way link')+'</span>'+'<span class="lg"><svg viewBox="0 0 28 12"><line x1="2" y1="6" x2="25" y2="6" class="abx-d"/></svg>'+L('規劃中','Planned')+'</span>'+'<span class="lg"><svg viewBox="0 0 28 12"><line x1="2" y1="6" x2="25" y2="6" class="abx-loop"/></svg>'+L('每週自動擴充','Weekly auto')+'</span>'+'<span class="lg"><svg viewBox="0 0 28 12"><rect x="3" y="2" width="22" height="8" class="abx-g"/></svg>'+L('人工把關','Human gate')+'</span>'+'</div>'+'</figure></section>'+
