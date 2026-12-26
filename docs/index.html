@@ -374,6 +374,7 @@ details.filters summary{cursor:pointer;font-weight:700;padding:14px 0;min-height
 /* 首頁左上角站名左側的標誌（議藝＋屋形） */
 .brandlogo{flex:none;height:52px;width:auto;display:block}
 .brandtxt{min-width:0;text-wrap:balance}
+.site-head .brand{pointer-events:none}.brand .hit{pointer-events:auto}
 @media (max-width:480px){.brandlogo{height:44px}.site-head .brand{font-size:1.02rem;gap:10px}}
 .maphint{border:1px dashed var(--line,#E6E1DA);border-radius:12px;padding:28px 20px;color:var(--muted);text-align:center}
 .maphead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:14px}
@@ -559,7 +560,7 @@ nav #nav > li:not(:last-child):has(> a[aria-current="page"]){background:#167068}
 <div class="demo-bar"><div class="wrap"><b>PROTOTYPE</b><span>原型版本</span></div></div>
 <div class="wrap">
   <header class="site-head">
-    <a class="brand" href="#home" data-go="home"><img class="brandlogo" src="logo.png" width="52" height="52" alt=""><span class="brandtxt">台灣議題本位藝術與教育平台<small>Issue-based art and education in Taiwan</small></span></a>
+    <a class="brand" href="#home" data-go="home"><img class="brandlogo" src="logo.png" width="52" height="52" alt=""><span class="brandtxt"><span class="hit">台灣議題本位藝術與教育平台</span><small><span class="hit">Issue-based art and education in Taiwan</span></small></span></a>
     <nav aria-label="主選單"><ul id="nav"></ul></nav>
     <button type="button" class="lang" id="lang">EN</button>
   </header>
