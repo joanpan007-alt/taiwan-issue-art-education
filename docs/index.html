@@ -151,6 +151,15 @@ section.block{padding-block:40px;border-top:1px solid var(--line)}
 .bwall.fall{opacity:0;transform:translateY(24px) rotate(25deg)}
 .bfx .bwall,.bbrick.fly{transition:opacity .6s}
 .bfx .fade{opacity:0}
+.btruck{position:absolute;left:0;top:0;width:124px;height:66px;pointer-events:none}
+.btruck svg{display:block;overflow:visible}
+.btruck .bbub{left:78px}
+.bgun{position:absolute;left:44px;top:4px;width:34px;height:8px;margin-top:-4px;transform-origin:0 50%;background:linear-gradient(#8b9a9f 2px,#5d6b70 2px 6px,#3c474b 6px);box-shadow:inset -4px 0 0 #2b2420}
+.bcem{position:fixed;inset:0;z-index:9990;pointer-events:none}
+.bcem canvas{position:absolute;left:0;top:0;width:100%;height:100%;image-rendering:pixelated}
+.bcem.full{pointer-events:auto;cursor:pointer}
+.bcem div{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#33332f;font-size:1.5rem;font-weight:800;padding:0 20px}
+.bcem button{display:block;margin:16px auto 0;font:inherit;font-size:1.05rem;padding:10px 22px;color:#fff;background:#33332f;border:0;border-radius:0;cursor:pointer}
 .bhit.plus{color:#c2410c;font-size:1.25rem;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fff}
 .bscore{position:absolute;right:0;top:-18px;font-weight:800;font-size:1rem;font-variant-numeric:tabular-nums}
 .bfx{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:50}
@@ -2115,7 +2124,7 @@ function viewStories(){
 }
 function storyText(){return "";}
 function updateStories(){}
-var bScene=null,bScore=0;
+var bScene=null,bScore=0,bFall=0;
 function bindStories(){
   if(bScene){bScene.stop();bScene=null;}
   var stage=document.getElementById("bstage");if(!stage)return;
@@ -2230,7 +2239,7 @@ function bindStories(){
     loose.splice(loose.indexOf(l),1);
     var b=l.el;b.classList.remove("fly","fade","drag");b.style.transform="";b.style.opacity="";
     b._w=w;w.brick=b;w.chase=null;w.st="carry";w.t=0;w.throwAt=Infinity;
-    say(w,en?"Thank you!":"謝謝！",1500);
+    say(w,Math.random()<.35?(en?"Damn idiot!":"馬的白痴！"):(en?"Thank you!":"謝謝！"),1500);
   }
   function lost(){
     if(!drag)return;
@@ -2394,6 +2403,105 @@ function bindStories(){
       if(Math.hypot(ex,ey)<95){warnAt=ts+2300;warn(a);}
     }
   }
+  /* 推倒磚牆超過三次：水泥車開進來對游標噴水泥，淹滿整頁；按一下敲開，15 秒後也會自己裂開 */
+  var truck=null,CP=4;
+  function truckSVG(){
+    var o="";
+    PC.C="#D9DEDC";PC.c="#AEB8B6";PC.A="#BFE3EA";PC.D="#8b9a9f";
+    function base(){var g=[];for(var i=0;i<33;i++){g.push([]);for(var j=0;j<62;j++)g[i].push(".");}return g;}
+    function box(g,x,y,w,h,c){for(var i=y;i<y+h;i++)for(var j=x;j<x+w;j++)g[i][j]=c;}
+    function disc(g,x,y,r,c){for(var i=-r;i<=r;i++)for(var j=-r;j<=r;j++)if(i*i+j*j<=r*r+1)g[y+i][x+j]=c;}
+    for(var k=0;k<4;k++){
+      var d=base();
+      for(var y=2;y<25;y++)for(var x=3;x<42;x++){var u=(x-22)/18,v=(y-13.5+(x-22)*.12)/10.5;if(u*u*u*u+v*v<=1)d[y][x]=((x+y+k*3)%12)<4?(v>.45?"o":"O"):(v>.45?"c":"C");}
+      o+=px("d"+k,0,d.map(function(r){return r.join("");}),k===0);
+    }
+    var g=base();
+    box(g,3,24,56,3,"K");box(g,42,7,15,17,"O");box(g,42,20,17,4,"o");box(g,57,14,2,6,"O");
+    box(g,48,9,9,8,"A");box(g,50,9,5,2,"o");box(g,50,11,5,5,"S");box(g,53,12,1,2,"K");box(g,57,17,2,2,"W");box(g,59,23,2,3,"D");
+    [11,21,50].forEach(function(x){disc(g,x,28,4,"K");disc(g,x,28,1,"D");});
+    return '<svg viewBox="0 0 62 33" width="124" height="66" shape-rendering="crispEdges" aria-hidden="true">'+o+px("",0,g.map(function(r){return r.join("");}),true)+'</svg>';
+  }
+  function callTruck(){
+    if(truck)return;
+    var el=mk("div","btruck",stage),t={el:el,x:null,st:"wait",t:0,drops:[],lvl:0,roll:0};
+    el.innerHTML=truckSVG();t.gun=mk("i","bgun",el);t.D=[0,1,2,3].map(function(i){return el.querySelector(".d"+i);});el.style.visibility="hidden";
+    truck=t;
+  }
+  function endCement(){
+    var t=truck;truck=null;
+    if(t.el.parentNode)t.el.parentNode.removeChild(t.el);
+    if(t.box&&t.box.parentNode)t.box.parentNode.removeChild(t.box);
+    if(t.key)window.removeEventListener("keydown",t.key);
+  }
+  function pour(t){
+    t.box=mk("div","bcem",document.body);t.cv=mk("canvas","",t.box);
+    t.w=t.cv.width=Math.ceil(window.innerWidth/CP);t.h=t.cv.height=Math.ceil(window.innerHeight/CP);
+    t.c=t.cv.getContext("2d");t.sp=document.createElement("canvas");t.sp.width=t.w;t.sp.height=t.h;t.sc=t.sp.getContext("2d");
+    var p=document.createElement("canvas");p.width=p.height=64;var q=p.getContext("2d");q.fillStyle="#9C9B94";q.fillRect(0,0,64,64);
+    for(var i=0;i<420;i++){q.fillStyle=["#8D8C85","#AAA9A1","#838279","#B4B3AB"][i%4];q.fillRect(Math.random()*64|0,Math.random()*64|0,i%9?1:2,1);}
+    t.pat=t.c.createPattern(p,"repeat");
+  }
+  function blob(t,x,y,R){
+    var c=t.sc;c.fillStyle=t.pat;
+    for(var i=-R;i<=R;i++){var w=Math.round(Math.sqrt(R*R-i*i)+Math.random()*1.5);c.fillRect(Math.round(x)-w,Math.round(y)+i,w*2+1,1);}
+    if(Math.random()<.4)c.fillRect(Math.round(x+(Math.random()-.5)*R),Math.round(y),2,R+3+Math.random()*9|0);
+  }
+  function crack(e){
+    var t=truck;if(!t||t.st!=="full")return;
+    var cx=e&&e.clientX?e.clientX/CP:t.w/2,cy=e&&e.clientY?e.clientY/CP:t.h/2,S=11;
+    t.st="break";t.t=0;t.el.style.visibility="hidden";t.box.classList.remove("full");t.box.removeChild(t.msg);t.sc.fillStyle=t.pat;t.sc.fillRect(0,0,t.w,t.h);
+    t.bits=[];for(var y=0;y<t.h;y+=S)for(var x=0;x<t.w;x+=S)t.bits.push({x:x,y:y,d:Math.hypot(x-cx,y-cy)/260+Math.random()*.18,vx:(x-cx)*.35+(Math.random()-.5)*30});
+    t.S=S;
+  }
+  function cement(dt,r,W){
+    var t=truck,c=t.c,i;t.t+=dt;
+    if(t.st==="wait"){if(t.t>1.6){t.st="drive";t.t=0;t.x=-r.left-130;t.el.style.visibility="";say({wrap:t.el},en?"Eat cement!":"吃水泥啦！",0);}return;}
+    if(t.st==="drive"||t.st==="spray"){
+      var to=Math.max(0,W*.3-62);
+      if(t.st==="drive"){t.x=Math.min(to,t.x+280*dt);if(t.x>=to){t.st="spray";t.t=0;pour(t);}}
+      t.roll+=dt*8;var k=Math.floor(t.roll)%4;t.D.forEach(function(e,j){e.style.display=j===k?"":"none";});
+      t.el.style.transform="translate("+Math.round(t.x/2)*2+"px,"+(GY-66+(t.st==="spray"?(k%2?-2:0):0))+"px)";
+      var gx=r.left+t.x+44,gy=r.top+GY-62,px0=ptr.seen?ptr.x:window.innerWidth/2,py0=ptr.seen?ptr.y:window.innerHeight/3,T=.5;
+      var vx=(px0-gx)/T,vy=(py0-gy)/T-.5*G*T,a=Math.atan2(vy,vx);
+      t.gun.style.transform="rotate("+a+"rad)";
+    }
+    if(t.st==="spray"){
+      c=t.c;
+      var ox=gx+Math.cos(a)*34,oy=gy+Math.sin(a)*34;
+      for(i=0;i<5;i++)t.drops.push({x:ox,y:oy,vx:(px0-ox)/T+(Math.random()-.5)*150,vy:(py0-oy)/T-.5*G*T+(Math.random()-.5)*150,t:-Math.random()*dt,T:T*(.9+Math.random()*.25),R:1+Math.random()*2|0});
+      t.lvl=Math.min(1,Math.max(0,(t.t-.8)/5.5));
+      c.clearRect(0,0,t.w,t.h);
+      for(i=t.drops.length-1;i>=0;i--){
+        var d=t.drops[i];d.t+=dt;d.x+=d.vx*dt;d.y+=d.vy*dt+.5*G*dt*dt;d.vy+=G*dt;
+        if(d.t>=d.T){blob(t,d.x/CP,d.y/CP,2+Math.random()*(3+t.lvl*7)|0);t.drops.splice(i,1);}
+      }
+      c.drawImage(t.sp,0,0);
+      var e=t.lvl*t.lvl*(3-2*t.lvl)*(t.h+14);
+      if(e>0){
+        var tops=[];c.fillStyle=t.pat;
+        for(i=0;i<t.w;i++){var y=Math.round(t.h-e+Math.sin(i*.07+t.t*2.2)*3+Math.sin(i*.19-t.t*3.1)*2);tops.push(y);c.fillRect(i,y,1,t.h-y+1);}
+        c.fillStyle="#C9C8C0";for(i=0;i<t.w;i++)c.fillRect(i,tops[i],1,1);
+        c.fillStyle="#7B7A72";for(i=0;i<t.w;i++)c.fillRect(i,tops[i]+2,1,1);
+      }
+      c.fillStyle="#8D8C85";t.drops.forEach(function(d){c.fillRect(d.x/CP-d.R/2|0,d.y/CP-d.R/2|0,d.R+1,d.R+1);});
+      if(t.lvl>=1){
+        t.st="full";t.t=0;t.drops=[];c.fillStyle=t.pat;c.fillRect(0,0,t.w,t.h);t.box.classList.add("full");
+        t.msg=mk("div","",t.box);t.msg.textContent=en?"Buried in cement.":"整頁都被水泥封住了";
+        var bt=mk("button","",t.msg);bt.type="button";bt.textContent=en?"Break it open":"敲開水泥";
+        t.box.addEventListener("click",crack);t.key=function(e){if(e.key==="Escape")crack();};window.addEventListener("keydown",t.key);
+        try{bt.focus({preventScroll:true});}catch(x){}
+      }
+    }else if(t.st==="full"){if(t.t>15)crack();}
+    else if(t.st==="break"){
+      c.clearRect(0,0,t.w,t.h);var left=0;
+      t.bits.forEach(function(b){
+        var u=t.t-b.d,y=b.y,x=b.x;if(u>0){y+=190*u*u;x+=b.vx*u;}
+        if(y<t.h){left++;c.drawImage(t.sp,b.x,b.y,t.S,t.S,Math.round(x),Math.round(y),t.S-(t.t>.05?1:0),t.S-(t.t>.05?1:0));}
+      });
+      if(!left)endCement();
+    }
+  }
   function warn(wx){
     var said=[],T=en?["Don't touch!","Hey, hands off!"]:["不要碰！","你不要碰喔！"],k=Math.floor(Math.random()*2);
     workers.slice().sort(function(a,b){return Math.abs(a.x-wx)-Math.abs(b.x-wx);}).forEach(function(w){
@@ -2403,6 +2511,7 @@ function bindStories(){
   function topple(){
     if(strike||!wall.length)return;
     strike=true;emptyAt=0;free();
+    if(++bFall>3){bFall=0;callTruck();}
     workers.slice().sort(function(a,b){return a.x-b.x;}).forEach(function(w,i){
       w.st="aim";w.t=0;w.throwAt=0;w.qi=i;w.wait=w.brick?.25+Math.random()*.9:1.5;
       say(w,en?"Hey!":"喂！",1200);
@@ -2419,7 +2528,7 @@ function bindStories(){
     var dt=last?Math.min(.05,(ts-last)/1000):0;last=ts;
     var r=stage.getBoundingClientRect(),W=stage.clientWidth,wx=Math.max(120,W-68),spd=Math.max(44,W/13);
     if(ts-lastSpawn>Math.max(1900,1000*W/spd/4)&&workers.length<7&&!strike){lastSpawn=ts;spawn();}
-    if(strike&&!workers.length){if(!emptyAt)emptyAt=ts;else if(ts-emptyAt>6000){strike=false;emptyAt=0;lastSpawn=0;}}
+    if(strike&&!workers.length&&!truck){if(!emptyAt)emptyAt=ts;else if(ts-emptyAt>6000){strike=false;emptyAt=0;lastSpawn=0;}}
     var angry=ts<angryUntil;
     if(angry&&!inWin())angryUntil=Math.min(angryUntil+dt*1000,angryMax);
     for(var i=workers.length-1;i>=0;i--){
@@ -2484,6 +2593,7 @@ function bindStories(){
       setTimeout(function(){old.forEach(function(b){if(b.el.parentNode)b.el.parentNode.removeChild(b.el);});},700);
     }
     physics(dt,ts,r,W);
+    if(truck)cement(dt,r,W);
     /* 丟出的磚不追蹤游標：瞄準出手當下的位置，移開就閃得過，閃過一塊加一分 */
     var cx=ptr.x-BW/2,cy=ptr.y-BH/2,ok=inWin(),pc=aimPrev||{x:cx,y:cy};aimPrev={x:cx,y:cy};
     for(var k2=shots.length-1;k2>=0;k2--){
@@ -2508,6 +2618,7 @@ function bindStories(){
     window.removeEventListener("pointermove",track,true);window.removeEventListener("pointerdown",track,true);
     document.documentElement.removeEventListener("mouseleave",onLeave);
     if(fx.parentNode)fx.parentNode.removeChild(fx);
+    if(truck)endCement();
     if(bScene&&bScene.stop===stop)bScene=null;
   }
   [0.08,0.3,0.52].forEach(function(f){var w=mkWorker(Math.round(Math.max(300,stage.clientWidth)*f),true);w.fade=1;});
