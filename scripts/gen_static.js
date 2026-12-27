@@ -12,7 +12,7 @@ const LICENSE_URL='https://creativecommons.org/licenses/by-sa/4.0/';
 const trunc=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s;};
 // JSON-LD：把 < 轉義，避免內容中的 </script> 破壞頁面
 function ld(o){return '<script type="application/ld+json">'+JSON.stringify(o).replace(/</g,'\\u003c')+'</script>';}
-const WEBSITE={"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術平台","台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":ROOT};
+const WEBSITE={"@type":"WebSite","name":SITE,"alternateName":["Taiwan Issue-Based Art and Education Platform","台灣議題藝術平台","台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":ROOT};
 function crumbs(items){return {"@type":"BreadcrumbList","itemListElement":items.map((it,i)=>({"@type":"ListItem","position":i+1,"name":it[0],"item":it[1]}))};}
 // favicon（root-absolute 路徑，任何深度的頁面都正確；檔案放在 docs/ 根層，生成器不會清掉）
 const FAVICONS='<link rel="icon" href="/taiwan-issue-art-education/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/taiwan-issue-art-education/favicon.svg"><link rel="apple-touch-icon" href="/taiwan-issue-art-education/apple-touch-icon.png">';
@@ -126,7 +126,7 @@ ${FONTS}<style>${CSS}</style></head><body>
 <nav><a href="${BASE}/cases.html">案例資料庫</a><a href="${BASE}/issues.html">議題</a><a href="${BASE}/glossary.html">名詞解釋</a><a href="${BASE}/methods.html">教學方法</a><a href="${BASE}/#home">完整互動版</a><a href="${BASE}/en/" hreflang="en" lang="en">English</a></nav></div></header>
 <div class="proto"><div class="in">原型版本：案例由 AI 從公開網頁初步整理、經人工審核，簡介為改寫而非原文；資料以線上平台為準。</div></div>
 <div class="wrap">${bodyHtml}
-<footer>線上平台為唯一真實來源；本頁為其靜態版本，供瀏覽與搜尋。</footer>
+<footer>線上平台為唯一真實來源；本頁為其靜態版本，供瀏覽與搜尋。<a href="https://joanpan007-alt.github.io/">台灣議題本位藝術與教育平台入口</a></footer>
 </div></body></html>`;
 }
 function casePage(c){
@@ -326,14 +326,14 @@ return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="v
 ${FAVICONS}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(canonical)}">
-<link rel="alternate" hreflang="zh-Hant" href="${BASE}/cases.html"><link rel="alternate" hreflang="en" href="${esc(canonical)}">
+<link rel="alternate" hreflang="zh-Hant" href="${BASE}/"><link rel="alternate" hreflang="en" href="${esc(canonical)}"><link rel="alternate" hreflang="x-default" href="${BASE}/">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Issue-based Art and Education in Taiwan">${ogExtra(title,desc,canonical,'en','Issue-based Art and Education in Taiwan')}
 ${ld({"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":title,"url":canonical,"inLanguage":"en","isPartOf":WEBSITE}]})}
 ${FONTS}<style>${CSS}</style></head><body>
 <header class="topband"><div class="in"><a class="site" href="${BASE}/en/">Issue-based Art and Education in Taiwan</a>
 <nav><a href="${BASE}/cases.html" hreflang="zh-Hant" lang="zh-Hant">中文</a><a href="${BASE}/">Interactive site</a></nav></div></header>
 <main class="wrap">${body}
-<footer>Content written by this project is licensed CC BY-SA 4.0; the original reports cited by each case belong to their publishers.</footer></main></body></html>`;}
+<footer>Content written by this project is licensed CC BY-SA 4.0; the original reports cited by each case belong to their publishers. <a href="https://joanpan007-alt.github.io/">Taiwan Issue-Based Art and Education Platform</a></footer></main></body></html>`;}
 function enIndex(){
  const cs=cases.filter(c=>(ce[c.id]||{}).name).map(c=>`<li><a class="t" href="${BASE}/case/${esc(c.id)}.html">${esc(ce[c.id].name)}</a> <span class="d">${esc([ce[c.id].place,ce[c.id].year].filter(Boolean).join(', '))}</span><div class="d">${esc(firstSentence(ce[c.id].summary||''))}</div></li>`).join('\n');
  const ts=terms.filter(t=>t.en).map(t=>`<li><a class="t" href="${BASE}/term/${esc(t.id)}.html">${esc(t.en)}</a> <span class="d">${esc(t.zh)}</span></li>`).join('\n');
@@ -461,7 +461,7 @@ fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding=
  if(!/<\/head>/.test(h)||!/<main id="app" tabindex="-1">\s*<\/main>/.test(h)){console.log('inject home: structure not found, skipped');return;}
  h=h.replace(/<title>[^<]*<\/title>/g,'').replace(/<meta name="description" content="[^"]*">/g,'');
  const ldHome={"@context":"https://schema.org","@graph":[
-  {"@type":"WebSite","name":SITE,"alternateName":["台灣議題藝術平台","台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":BASE+'/',"inLanguage":["zh-Hant","en"]},
+  {"@type":"WebSite","name":SITE,"alternateName":["Taiwan Issue-Based Art and Education Platform","台灣議題藝術平台","台灣議題藝術實踐","台灣議題藝術","Issue-based Art and Education in Taiwan","Taiwan Issue-based Art"],"url":BASE+'/',"inLanguage":["zh-Hant","en"]},
   {"@type":"Dataset","name":SITE+'（案例、名詞與教學方法資料集）',"description":D_ZH+'平台自行撰寫的內容採 CC BY-SA 4.0；各案例引用的原始報導著作權屬原媒體，不在此授權內。',"url":BASE+'/',"inLanguage":["zh-Hant","en"],"isAccessibleForFree":true,"license":LICENSE_URL,"dateModified":maxLM(),
    "creator":{"@type":"Organization","name":SITE,"url":BASE+'/'},
    "keywords":["台灣議題藝術","藝術實踐","藝術教育","社區藝術","社會參與式藝術","Issue-based art","Taiwan art education"],
@@ -480,6 +480,7 @@ fs.writeFileSync(path.join(docsDir,'sitemap.xml'),'<?xml version="1.0" encoding=
   +'<p>台灣議題藝術實踐案例資料庫：以社會議題為入口，收錄台灣各地的社區藝術、社會參與式藝術、公共藝術與藝術教育案例，並整理相關名詞與藝術教育的教學方法。目前共 '+cases.length+' 筆案例、'+terms.length+' 條名詞、'+methods.length+' 種教學方法。案例簡介由 AI 自公開報導整理、經人工審核，每案附原始來源與查證狀態（已查證／待查證）。</p>'
   +'<p>平台最近更新日：'+maxLM()+'（平台上最近一次有內容變動的日期；每個案例頁另標各自的平台更新日）。內容授權：平台自行撰寫的內容採 <a href="'+LICENSE_URL+'">CC BY-SA 4.0</a>；案例引用的原始報導不在此授權範圍。</p>'
   +'<h2>入口</h2><ul>'
+  +li('https://joanpan007-alt.github.io/','台灣議題本位藝術與教育平台入口｜Taiwan Issue-Based Art and Education Platform')
   +li(BASE+'/cases.html','案例資料庫（全部案例列表）')+li(BASE+'/issues.html','社會議題（'+issueList.length+' 個議題專頁）')+li(BASE+'/glossary.html','名詞解釋')+li(BASE+'/methods.html','教學方法')
   +li(BASE+'/en/','English: Issue-based Art and Education in Taiwan')+li(BASE+'/llms.txt','llms.txt（給 AI 的資源索引）')+li(BASE+'/llms-full.txt','全文純文字（中文）')+li(BASE+'/llms-full-en.txt','Full text (English)')+li(BASE+'/sitemap.xml','網站地圖')
   +li('https://github.com/joanpan007-alt/taiwan-issue-art-education','GitHub：結構化資料（JSON）')+'</ul>'
