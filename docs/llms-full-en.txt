@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-26
-- Contents: 152 cases, 93 terms, 13 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-27
+- Contents: 158 cases, 96 terms, 13 teaching methods
 
 ---
 
-# Cases (152)
+# Cases (158)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -846,12 +846,12 @@ Confirmed: Yam News (2025) and PTS 'Our Island' independently corroborate the 20
 ### Summary
 Again: Chiayi Rural Art Action has run since 2022; the report calls this year its 4th, covering townships across Chiayi County (this year the townships of the Beigang River basin).
 
-Artists made repeated visits to rural Chiayi and co-created 13 works with residents aged 6 to 90, responding to local culture; most works respond to “ethnic groups and migration”, with mentions of Shanglin’s sugar-making memory and migrant workers.
+Artists made repeated visits to rural Chiayi and co-created works with residents aged 6 to 90, responding to local culture; most works respond to “ethnic groups and migration”, with mentions of Shanglin’s sugar-making memory and migrant workers.
 
-The 13 works were lit on 28 February 2026 in the “Again, Chiayi” zone of the 2026 Taiwan Lantern Festival in Chiayi County and shown with the festival.
+The 13 works were lit on 28 February 2026 in the “Again, Chiayi” zone of the 2026 Taiwan Lantern Festival in Chiayi County and shown with the festival. Accounts differ on what the 13 works cover: the county-government advertorial in Global Views says they were made that year in 5 townships of the Beigang River basin, while TVBS says they came from the past 4 years of touring Chiayi's 18 townships and cities and creating with residents.
 
 ### What the sources say
-The report says most works respond to "ethnicity and migration," and mentions Shanglin's sugar-making memories and foreign migrant workers. The works will be shown at the 2026 Taiwan Lantern Festival.
+The report says most works respond to "ethnicity and migration," and mentions Shanglin's sugar-making memories and foreign migrant workers. The works were shown at the 2026 Taiwan Lantern Festival.
 
 ### Takeaways for teaching
 Creating with residents aged 6 to 90 and responding to local memories of ethnic groups and migration shows what intergenerational co-making can be. But note that the source is a county-government advertorial with only positive claims, so the real depth of resident participation should be discounted.
@@ -862,7 +862,7 @@ Creating with residents aged 6 to 90 and responding to local memories of ethnic 
 - Take “ethnic groups and migration” as the theme, linking local sugar-making memory and migrant workers.
 
 ### Verification note
-Verified: the original Global Views piece was an advertorial and not independent; PTS 'Our Island' (2025-03-19) independently corroborates that the action was curated by Hsiang Chia-hung, with artists visiting Chiayi rural communities and co-creating with elders. The number of works varies by source (Global Views 13, PTS 17), as noted. (Expansion 2026-12-26: a TVBS News report (2026-03-02) added, confirming that 13 works were shown in the "Again, Chiayi" zone of the 2026 Taiwan Lantern Festival. It describes them as 13 works co-created with residents over the past 4 years across 18 townships, while the Global Views advertorial says 13 works this year in 5 townships of the Beigang River basin; the scope of the 13 differs, so this case keeps its original wording and asks for a judgement.)
+Verified: the original Global Views piece was an advertorial and not independent; PTS 'Our Island' (2025-03-19) independently corroborates that the action was curated by Hsiang Chia-hung, with artists visiting Chiayi rural communities and co-creating with elders. The number of works varies by source (Global Views 13, PTS 17), as noted. (Expansion 2026-12-26: a TVBS News report (2026-03-02) added, confirming that 13 works were shown in the "Again, Chiayi" zone of the 2026 Taiwan Lantern Festival. It describes them as 13 works co-created with residents over the past 4 years across 18 townships, while the Global Views advertorial says 13 works this year in 5 townships of the Beigang River basin; the scope of the 13 differs; on 2026-12-26 the user decided to present both accounts, now in the summary.)
 
 ### Sources (original titles and links)
 - 《遠見》廣編報導（嘉義縣政府）: https://www.gvm.com.tw/article/124507
@@ -977,13 +977,13 @@ Verified: besides PTS, CNA (2024-10-22) reported the 3rd PALAFANG Hualien Jumpin
 ## K28 Meeting of Styles (Graffiti in Gouzaiwei, Hualien)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k28.html
 - Status: Verified
-- Place and year: Gouzaiwei, Hualien City, 2024 (two days from October 19)
+- Place and year: Gouzaiwei, Hualien City, 2024 (October 18-20)
 - Team / organiser: Invited by Hualien City Office; MOS Hualien lead Huang Hung-shun; over a hundred graffiti artists
 
 ### Summary
-Meeting of Styles is a two-day graffiti event starting on 19 October 2024 in the old quarter of Gouziwei, Hualien City.
+Meeting of Styles was a three-day graffiti event held on 18-20 October 2024 in the old quarter of Gouziwei, Hualien City.
 
-Hundreds of graffiti artists painted about 50 wall works; the township office coordinated residents to provide old walls and roller shutters, and many works took the walls that collapsed in the earthquake as their subject.
+Over a hundred graffiti artists painted about 50 wall works; the township office coordinated residents to provide old walls and roller shutters, and many works took the walls that collapsed in the earthquake as their subject.
 
 The organiser hopes the works will help people remember the earthquake and restore confidence, and the mayor hopes the old quarter will become a street-culture landmark for young people. According to the reports, Gouziwei has many elderly residents who at first resisted graffiti and accepted it after discussion, and some residents even spread the word to neighbours; the organisers say every wall used had its owner's consent and the works will not be painted over when the event ends.
 
@@ -998,7 +998,7 @@ Residents mainly lent their walls rather than co-creating, so participation is s
 - Have the township office coordinate residents to lend old walls and shutters so graffiti enters community space.
 
 ### Verification note
-Verified: besides PTS, LiFTED (2024-10-22) corroborates the 2024 Hualien Meeting of Styles, over 50 walls turned into graffiti, and the magnitude-7.2 Hualien earthquake as backdrop; the details 'Goujhaiwei old district', 'the district office arranging residents' walls and shutters' and 'using collapsed post-quake walls as subject' rest on PTS (LiFTED gives no location detail). (Expansion 2026-12-26: Liberty Times and China Times reports (both 2024-10-21) added as independent sources, corroborating the 2024 Hualien Meeting of Styles in Gouziwei, about 50 walls, and the post-earthquake backdrop. To judge: this case says "two days from 19 October", whereas China Times says 18-20 October (three days) and Liberty Times says three days of painting; this case says the district office coordinated residents' walls, whereas China Times says only that every wall owner consented. Left as is.)
+Verified: besides PTS, LiFTED (2024-10-22) corroborates the 2024 Hualien Meeting of Styles, over 50 walls turned into graffiti, and the magnitude-7.2 Hualien earthquake as backdrop; the details 'Goujhaiwei old district', 'the district office arranging residents' walls and shutters' and 'using collapsed post-quake walls as subject' rest on PTS (LiFTED gives no location detail). (Expansion 2026-12-26: Liberty Times and China Times reports (both 2024-10-21) added as independent sources, corroborating the 2024 Hualien Meeting of Styles in Gouziwei, about 50 walls, and the post-earthquake backdrop. The date was first given as "two days from 19 October"; China Times says 18-20 October (three days) and Liberty Times says three days of painting, so on 2026-12-26 the user decided on 18-20 October. To judge: this case says the district office coordinated residents' walls, whereas China Times says only that every wall owner consented; left as is.)
 
 ### Sources (original titles and links)
 - 花蓮溝仔尾塗鴉活動報導（公視新聞網，2024.10）: https://news.pts.org.tw/article/720221
@@ -3755,10 +3755,10 @@ To be verified: details of the 2013 first rice-field staging still rest on a sin
 
 ---
 
-## K110 2024 Zhongzhou Jin-Yu Festival 2.0
+## K110 2023 Zhongzhou Jin-Yu Festival 2.0
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k110.html
 - Status: Pending verification
-- Place and year: Zhongzhou, Qijin, Kaohsiung, 2024 (supported by the Kaohsiung community-building programme)
+- Place and year: Zhongzhou, Qijin, Kaohsiung, 2023 (Kaohsiung Cultural Affairs Bureau's 2023 community-building programme; actual event dates not found)
 - Team / organiser: Institute of Arts Management and Entrepreneurship, NSYSU (project lead Xie Feng-yi; advisor Xie Rong-feng); in collaboration with Tu Yi-wen (NYCU)
 
 ### Summary
@@ -3779,7 +3779,7 @@ The second edition extends from showing installations to leaving a record: worki
 - Pair installations with history-and-art tours that walk people through the community.
 
 ### Verification note
-Pending: the 1111, Epoch Times and NSYSU institute pages (the last first-hand) share similar headlines; the 1111 source was removed on 2026-12-22 at the user’s instruction, leaving one independent report plus one first-hand page, so the case reverts to unverified. The three share similar headlines and appear to come from one university release, so independence is limited. That page says 2.0 was funded under the 2023 programme year, which differs from the 2024 shown here and needs checking. (Expansion 2026-12-26: two university pages added; first-party, not counted as independent, so the basis is unchanged. The Open House item says Hsieh Feng-yi was selected "this April" for the Kaohsiung Bureau of Cultural Affairs' ROC year 112 (2023) community-building programme, which still needs reconciling with the 2024 shown on this page. Several outlets carry text almost identical to the university release, so whether the Epoch Times piece is independent is also in doubt; the status stays awaiting verification.)
+Pending: the 1111, Epoch Times and NSYSU institute pages (the last first-hand) share similar headlines; the 1111 source was removed on 2026-12-22 at the user’s instruction, leaving one independent report plus one first-hand page, so the case reverts to unverified. The three share similar headlines and appear to come from one university release, so independence is limited. That page says 2.0 was funded under the 2023 programme year; the year on this page was changed to 2023 on 2026-12-26 to follow the university's record. (Expansion 2026-12-26: two university pages added; first-party, not counted as independent, so the basis is unchanged. The Open House item says Hsieh Feng-yi was selected "this April" for the Kaohsiung Bureau of Cultural Affairs' ROC year 112 (2023) community-building programme, which is the basis for the 2023 shown here; this is the programme year, and the university pages do not give the actual event dates. Several outlets carry text almost identical to the university release, so whether the Epoch Times piece is independent is also in doubt; the status stays awaiting verification.)
 
 ### Sources (original titles and links)
 - 青年返鄉再造『中洲津餘祭』協力地方創生（大紀元，2024-07-22）：津餘祭 2.0、謝鳳儀、高市文化局社造計畫、涂懿文（陽明交大）、遷村中興國宅、《津洲刊》: https://www.epochtimes.com/b5/24/7/22/n14296032.htm
@@ -5324,7 +5324,7 @@ The most borrowable idea is “using damage and role-play to deal with a place a
 - First photograph the ruins and rubble of the soon-to-be-demolished settlement in black and white, then use those images as material for collage.
 
 ### Verification note
-Confirmed (upgraded 2026-12-26): independent sources — Kaohsiung Museum of Fine Arts (collection essay), Taipei Fine Arts Museum (collection catalogue), ARTouch, The Reporter and the Taiwan Contemporary Art Archive — agree that Hung Cheng-jen made Melancholy Fields on the Hongmaogang relocation, using crumpled, torn and collaged photographic paper and his own staged body in the picture; one near-first-party essay by the curator of his solo show is used only as a supplement and not counted as independent. Caveats kept: the start and end years of the series have several accounts (returned to shoot in 2000 / from 2003 / KMFA collection record 2004 / first shown under this title in 2005 / TFAM catalogue 2003-2013, works acquired 2008 / caption 2007), and his birth year appears as both 1960 and 1966 (the TFAM entry contradicts itself); they are given side by side.
+Confirmed (upgraded 2026-12-26): independent sources — Kaohsiung Museum of Fine Arts (collection essay), Taipei Fine Arts Museum (collection catalogue), ARTouch, The Reporter and the Taiwan Contemporary Art Archive — agree that Hung Cheng-jen made Melancholy Fields on the Hongmaogang relocation, using crumpled, torn and collaged photographic paper and his own staged body in the picture; one near-first-party essay by the curator of his solo show is used only as a supplement and not counted as independent. Caveats kept: the start and end years of the series have several accounts (returned to shoot in 2000 / from 2003 / KMFA collection record 2004 / first shown under this title in 2005 / TFAM catalogue 2003-2013, works acquired 2008 / caption 2007), given side by side. The birth year used is 1960 (decided by the user on 2026-12-26; the TFAM catalogue header says 1960 and its body 1966).
 
 ### Sources (original titles and links)
 - 報導者〈張美陵／荒誕瘋狂的身體敘事〉（2018-06-06，張美陵）: https://www.twreporter.org/a/photo-go-photo-communication-3
@@ -5373,7 +5373,224 @@ Awaiting verification, newly recorded. Three independent sources (Artemperor's f
 
 ---
 
-# Glossary (93)
+## K154 Zhang Yuanshuo “Arts for All”: Recycled-Instrument Percussion with Rural Elders and Pupils
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k154.html
+- Status: Pending verification
+- Place and year: Rural communities in Qishan and Meinong districts, Kaohsiung (peopo names Qishan and Meinong), From 2015 (peopo says the Hondao Foundation invited him to teach from 2015 and that he has put in about ten years; the Kaohsiung Pictorial article says about fifteen years - both given side by side)
+- Team / organiser: Zhang Yuanshuo, a musician (graduate of the music programmes at National Sun Yat-sen University); peopo reports that the Hondao Senior Citizens Welfare Foundation invited him to teach from 2015
+
+### Summary
+Zhang Yuanshuo is a musician who has long gone to rural communities in Qishan, Meinong and nearby areas of Kaohsiung to help elders make music from things around them. The reporting is set against rural depopulation; peopo writes that many of the elders are in sub-health or at an early stage of dementia, and that he was invited by the Hondao Senior Citizens Welfare Foundation to teach from 2015. The project is called “Arts for All”.
+
+The course begins by discussing common ground with the community, and drumsticks are made from lychee wood. Elders paint freely on recycled buckets, then make sounds with glass bottles, washboards and bamboo sieves, devise sound effects from their own life experience, and perform on stage. peopo writes that the point of the course is the joy of the process and helping elders regain confidence, not who plays best.
+
+The course later went into schools too: pupils make “rain sticks” on campus, combining creativity with environmental education, and peopo adds that children with disabilities were invited to perform alongside the elders.
+
+### What the sources say
+No full statement by Zhang Yuanshuo himself has been read for this case. peopo writes that the point of the course is the joy of the process and regaining confidence; the Kaohsiung Pictorial article (reposted by Smile Taiwan) says the elders painted freely and performed on stage.
+
+### Takeaways for teaching
+This case shows how everyday recycled objects and life experience can lower the barrier of “I can’t do music”: make the instruments first, then devise sounds from lived experience, without judging who plays best. A caution: reports describe only in passing who decided the repertoire and the instrument design, so how much say the elders had under a professional musician’s lead remains to be checked.
+
+### Techniques
+- After discussing common ground with the community, make drumsticks from lychee wood, so the instruments start from the community’s own materials.
+- Use recycled buckets as drums and let the elders paint on them freely.
+- Use household objects such as glass bottles, washboards and bamboo sieves as percussion instruments.
+- Ask the elders to draw sound effects from their own life experience, then perform them on stage.
+- Do not stress how well anyone plays; put the weight on the process of making, helping elders regain confidence.
+- Bring the course into schools, where pupils make rain sticks, and invite children with disabilities to perform alongside the elders.
+
+### Verification note
+Newly recorded, further verification pending. Only one independent source so far (peopo citizen journalism); Smile Taiwan reposts the same Kaohsiung Pictorial article and is not counted as independent. The United Daily News, which also carried that article, is not recorded as a source because of the source restriction.
+
+### Sources (original titles and links)
+- peopo 公民新聞（署名 weekly review，2025-12-02）：2015 年起受弘道基金會邀請、長者多為亞健康或早期失智、環保樂器、學童自製雨聲棒、身障孩童與長者同台、旗山與美濃: https://www.peopo.org/node/829514
+- 微笑台灣（2026-06-16）：《高雄畫刊》蘇宇翎文章的轉載頁（進件信註記為同稿，不計為獨立來源）：荔枝木鼓棒、彩繪水桶、玻璃瓶、洗衣板、竹篩、長者上台演出、投入約十五年: https://smiletaiwan.cw.com.tw/article/9193
+
+---
+
+## K155 Xiaodi Art Day
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k155.html
+- Status: Pending verification
+- Place and year: Meinong District, Kaohsiung (Maomaowo, at the foot of Jiuqionglin; in 2025 at the Luo family home), The third edition in 2021; PTS in 2024 says four editions so far; held on 6-7 December 2025 (Smile Taiwan, 7 Jan 2026), which says it runs every two years from now, the next in 2027 (the counts of editions differ slightly)
+- Team / organiser: Organised by Guoranhong Nongyi Shenghuo, a local group in Meinong, based at the home farm of Luo Yuanhong and Cai Jiarong (PTS 2024; Smile Taiwan 2021)
+
+### Summary
+Xiaodi Art Day is a community art event that a couple in Meinong, Kaohsiung, stage on their own farm. PTS News in 2024 reported that Luo Yuanhong and Cai Jiarong use their home farm as the stage and that four editions had been held; Smile Taiwan in 2021 called that year the third, organised by “Guoranhong Nongyi Shenghuo”. The reported counts of editions differ slightly.
+
+Residents lend their space and skills: Lin Xuezhen makes bouquets from recycled scraps of cloth, Lin Xiaofeng and Chen Changli run a dyeing studio in Huangpu New Village, and dozens of non-professional models walk a runway on the grass. The 2021 report adds that neighbours lent their yards for parking and elders went from doubtful to curious, with large installations, stalls and two days of music and dance. The issues PTS lists include agricultural waste, environmental protection, friendly farming, food and agriculture education, and anti-fast-fashion.
+
+Smile Taiwan’s 2026 article covers the edition of 6-7 December 2025: the author took students of the Qimei Community College to perform improvised free dance on the “Sky Stage”, and the audience was pulled on stage to dance; the same article says the event will run every two years, the next in 2027.
+
+### What the sources say
+No statement by the organisers has been read for this case. The author of both Smile Taiwan articles, Liu Chongfeng, is a Meinong resident; in 2021 the photos were supplied by the organiser and in 2026 the author was a performer on the day, so these are accounts by local participants and are not counted as independent evidence.
+
+### Takeaways for teaching
+What can be borrowed is treating “lending your space and skills” as a way to take part: residents need not be makers; their yard, old cloth and bodies can become part of the work. A caution: the reports do not say what role residents had in planning, nor what the artists and residents made together in each edition; the themes are also scattered (environment, farming, daily life), so the issue focus is weak.
+
+### Techniques
+- Use the family’s own farm as the stage and invite residents to lend space and venues.
+- Ask residents to make bouquets from recycled scraps of cloth and invite dyeing studios to take part, turning discarded material into work.
+- Invite dozens of non-professional models to walk a runway on the grass, so villagers become the performers.
+- Pull audience members on stage to join the improvised free dance, so those watching become participants.
+
+### Verification note
+Newly recorded, further verification pending. Two media sources so far (PTS News, Smile Taiwan 2021); the 2021 Smile Taiwan author is a Meinong resident and the photos came from the organiser, so independence is limited; the 2026 article’s author performed on the day and is not counted as independent. Edition counts and years, and residents’ role in planning decisions, are not settled.
+
+### Sources (original titles and links)
+- 公視新聞（郭志榮、葉鎮中，2024-03-06）：已辦四屆、羅元鴻與蔡佳蓉夫婦以家中農園為舞台、居民參與（碎布捧花、染布工作室、非職業模特兒走秀）、農業廢棄物與反快時尚等議題: https://news.pts.org.tw/article/683545
+- 微笑台灣（劉崇鳳，2021-01-10）：第三年、主辦「果然紅農藝生活」、鄰居借院子停車、大型裝置與兩天音樂舞蹈；作者為美濃居民、照片由主辦方提供: https://smiletaiwan.cw.com.tw/article/4099
+- 微笑台灣（劉崇鳳，2026-01-07）：2025-12-06／07 版、社區大學學員即興自由舞、觀眾上台共舞、下一次 2027；作者為當日表演者，只作描述參考、不計獨立來源: https://smiletaiwan.cw.com.tw/article/8818
+
+---
+
+## K156 Haibolang (seabelongings): Local-Memory Translation by Descendants of Guishan Island’s Relocated Villagers
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k156.html
+- Status: Pending verification
+- Place and year: Toucheng Township (Daxi, Guishan Village, Renze New Village; Guishan Island is the original home), Founded 2015; first travel group in 2018; PTS News (13 Mar 2026) reports it continuing
+- Team / organiser: Haibolang (seabelongings), founded in 2015 by Huang Jiantu and Zhuo Xinyuan, descendants of Guishan Island residents; residents who work with it include Jian Yingjun, chair of the Guishan Island Community Development Association
+
+### Summary
+The residents of Guishan Island were relocated together under military control: PTS News in 2026 gives the year as 1977 and a Smile Taiwan podcast transcript gives 1974, both recorded here. They were later settled around Toucheng (Daxi, Guishan Village, Renze New Village).
+
+In 2015 Huang Jiantu and Zhuo Xinyuan, descendants of the island’s residents, founded Haibolang. They turn their elders’ stories and memories of daily life into a local gazetteer, “Gui Pai”, documentaries (“People from Guishan Island”, “Farewell, Guishan Island”, “Seeds”) and a podcast, plus a puppet-theatre piece, “Guishan Morning Sun”, and workshops on traditional children’s games (such as da-cun-zi) and yam dyeing. PTS also mentions the sorting of artefacts into a cultural hall, oral history, and puzzles and a recycled house made from marine debris.
+
+The 2018 travel group was led by Jian Yingjun, chair of the Guishan Island Community Development Association, with residents serving as guides, showing visitors where they moved from and why they cannot go back. In the Smile Taiwan podcast transcript Huang Jiantu says it was the sense of loss from the relocation that drove him to walk the five fishing villages, and that the idea is for local culture to be lived, not only preserved.
+
+### What the sources say
+The Smile Taiwan podcast transcript (27 Aug 2025) is an interview in which Huang Jiantu says the sense of loss from the relocation drove him to lead walks of the five fishing villages. The HackMD “Five Fishing Villages Living Guide” was written by Haibolang itself (undated), so it is the group’s own account and is not counted as an independent source.
+
+### Takeaways for teaching
+What can be borrowed is letting the descendants of a relocated community act as translators of their own local culture: turn elders’ oral accounts, traditional games and walks into a gazetteer, films and workshops, with residents as guides. A caution: the reports do not make clear whether residents took part in creating and deciding, or were mainly recorded; the art forms are also scattered (publishing, film, theatre, craft, merchandise), so the link to issue-based art needs continued assessment.
+
+### Techniques
+- Have descendants of the relocated villagers gather their elders’ memories and local history and shape them into a local gazetteer, documentaries and a podcast.
+- Have residents serve as guides who lead visitors through the places before and after the relocation (a travel group).
+- Use traditional children’s games (such as da-cun-zi) and yam-dye workshops to turn old ways of life into hands-on activities.
+- Turn the same body of local memory into several forms: a gazetteer, documentaries, a podcast and puppet theatre.
+- Make educational items from marine debris, such as puzzles and a recycled house.
+
+### Verification note
+Newly recorded, further verification pending. Three media sources so far (PTS News, TRAVELER Luxe reposted on LINE TODAY, Smile Taiwan podcast transcript); the HackMD page is the group’s own account and is not counted as independent. The relocation year differs between sources (1977 / 1974) and how far residents took part in creating and deciding is not settled.
+
+### Sources (original titles and links)
+- 公視新聞（徐靖壹，2026-03-13）：龜山島居民集體遷村、龜山島社區發展協會理事長簡英俊、創辦人黃建圖、打寸子童玩、文化館、口述歷史、海廢拼圖與再生屋: https://news.pts.org.tw/article/798787
+- TRAVELER Luxe 旅人誌（2023-10，LINE TODAY 轉載；照片由宜蘭縣政府提供）：2015 年創立、地方誌《龜派》、紀錄片、podcast、2018 年行旅團、布袋戲《龜山朝日》: https://today.line.me/tw/v2/article/gzkyzBX
+- 微笑台灣 Podcast 訪談逐字稿（微笑台灣編輯室，2025-08-27）：黃建圖受遷村失落感驅動做走讀五漁村、理念；遷村年份寫 1974: https://smiletaiwan.cw.com.tw/article/8442
+- HackMD《五漁村生活指南》（海波浪自己編寫，日期不明）：團體自述，提到龜山島童玩與薯榔染工作坊；不計獨立來源: https://hackmd.io/K_lB9FBlSBG_WzGbCcXCEQ
+
+---
+
+## K157 Cry of the Poor (Voices of the Drifters: Migrant Workers Theatre Project)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k157.html
+- Status: Pending verification
+- Place and year: A migrant-worker shelter in Taoyuan (workshops); performances at the NGO Hall in Taipei (2017, 2018) and the ground-floor exhibition hall of the Taoyuan Performing Arts Center (2018), Two productions, 2017 and 2018: 26 Nov 2017 at the NGO Hall, Taipei; 18 Nov 2018 at the Taoyuan Performing Arts Center and 25 Nov 2018 at the NGO Hall; the shelter’s migrant-worker theatre workshops have run for several years (sources differ on when the cooperation began: 2015 / 2017)
+- Team / organiser: Taiwan Applied Theatre Development Center (CATT); director and workshop leader Lai Shuya; dramaturgical adviser Huang Xingao; executive producers Huang Xinyi and Su Pinxuan; in cooperation with the Migrant Workers Service and Shelter Center of the Taoyuan Public Service Association; all the migrant-worker performers
+
+### Summary
+The Taiwan Applied Theatre Development Center (CATT) runs theatre workshops at a migrant-worker shelter in Taoyuan. MPark writes that the performers come from the Migrant Workers Service and Shelter Center of the Taoyuan Public Service Association, that the workshops have run “four years”, and that the first two years went into building trust with the workers; the participants are Filipino migrant workers staying at the shelter, most of them without work at the time.
+
+In 2017, more than twenty Filipino migrant workers spent nine months in workshops and rehearsals to make Cry of the Poor. CATT’s website says the story was drawn entirely from the workers’ real experiences, lists “co-creation and performance: all the migrant-worker performers”, and says the whole show was in their mother tongue, Tagalog; it was performed on 26 November 2017 at the NGO Hall in Taipei to an audience of nearly 100. In 2018 the old and new participants came together again and, after four months of development and rehearsal, gave one performance each at the Taoyuan Performing Arts Center and the NGO Hall. The title comes from a piece of the same name by workshop member Joseph, which won the fourth Migrant Workers Literature Award.
+
+The review in Performing Arts Review (PAR) carries the sub-heading “letting migrant workers at the bottom speak for themselves” and calls this the second tour since the project began in 2017; but the reviewer, Jian Weiqiao, criticises the portrayal of the workplace as “extremely one-sided” and its patchwork technique as crude, and notes that such subject matter often suppresses the subjects’ own voices when the makers “speak for” them. According to the intake mail’s summary of the reporting, after the show the migrant performers took the microphone to share their experiences and called for domestic workers to be covered by the Labor Standards Act.
+
+### What the sources say
+No full statement by the migrant-worker performers has been read. CATT’s website (a first-party source) says the story was drawn entirely from the workers’ real experiences; MPark names one performer, Danilo Bernardo Jr.
+
+### Takeaways for teaching
+What can be borrowed is spending a long time building trust first, then letting participants shape their own experiences into a story and perform it in their mother tongue, so the performance also becomes an occasion for advocacy. A caution: the PAR review notes that such work easily suppresses the subjects’ own voices when the makers “speak for” them, and finds the portrayal of the workplace one-sided; this counter-view is well worth discussing in class alongside the positive account.
+
+### Techniques
+- Spend a long time building trust with the participants before writing and rehearsing begin.
+- Ask the migrant workers to turn their own real experiences into the script, so the story is drawn from what the participants lived through.
+- Perform in the participants’ mother tongue (Tagalog), so they tell their stories in the language they are most at ease in.
+- Add a post-show discussion and sharing, so the performance also becomes an occasion for advocacy and education.
+
+### Verification note
+Newly recorded, further verification pending. Two independent sources so far (MPark report and the PAR review, different authors, media and viewpoints); CATT’s three web pages are first-party and are not counted as independent. Performance dates, the start of the cooperation and participant numbers still differ between sources.
+
+### Sources (original titles and links)
+- 移人 MPark〈移工劇場《窮人的呼聲》，道出跨國移工無法言說的痛〉（胡崢，2018-12-03）：演員來自桃園市群眾服務協會移工庇護中心、賴淑雅帶領編劇排戲、工作坊已四年（頁首標明由台北順風社贊助，非活動主辦方贊助）: https://mpark.news/2018/12/03/5188/
+- PAR 表演藝術雜誌第 314 期（2019 年 2 月號）簡韋樵〈被壓抑的唏噓──評台灣應用劇場中心《窮人的呼聲 Cry of the Poor》〉：2018/11/18 桃園展演中心、第二次巡演、對呈現片面與代言的批評: https://par.npac-ntch.org/tw/article/doc/F90FAMMA8D
+- 台灣應用劇場發展中心官網 2017《窮人的呼聲》（第一方，不計獨立來源）：20 幾位菲籍移工、九個月、共同創作與演出、全母語 Tagalog、2017/11/26、劇名由來: https://www.catt.org.tw/%E5%AF%A6%E8%B8%90%E5%B7%A5%E4%BD%9C/voices-of-the-drifters_catt/%E7%A7%BB%E5%B7%A5%E5%8A%87%E5%A0%B4/2017
+- 台灣應用劇場發展中心官網 2018《窮人的呼聲》（第一方，不計獨立來源）：新舊學員、四個月、2018/11/18 與 11/25 場次、演出人員名單: https://www.catt.org.tw/%E5%AF%A6%E8%B8%90%E5%B7%A5%E4%BD%9C/voices-of-the-drifters_catt/%E7%A7%BB%E5%B7%A5%E5%8A%87%E5%A0%B4/2018
+- 台灣應用劇場發展中心官網「漂泊的聲音」劇場計畫總頁（第一方，不計獨立來源）: https://www.catt.org.tw/%E5%AF%A6%E8%B8%90%E5%B7%A5%E4%BD%9C/voices-of-the-drifters_catt
+
+---
+
+## K158 TAKAO Fengchao Taivoan Culture Festival: “Tamakading ki Unai – Grasping the Earth, Returning to the Source”
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k158.html
+- Status: Pending verification
+- Place and year: Dadong Wetland Park, Fengshan District, Kaohsiung (Storm Media names Dadong Wetland Park; China Daily News says Fengshan), 3 October 2026 (the sources say “today (the 3rd)”; the year is taken from the publication date, 3 Oct 2026)
+- Team / organiser: Organised by the Kaohsiung City Government’s Indigenous Peoples Affairs Commission (chair Abus); six Taivoan community groups and Xiaolin Elementary School performing together; the Museum of the Institute of Ethnology, Academia Sinica, taking part through a “digital return” of images; an indigenous singer returning home to perform
+
+### Summary
+The Taivoan are a Pingpu (plains indigenous) people living around Kaohsiung and Tainan, and have not yet achieved official recognition. On 3 October 2026 the Kaohsiung City Government’s Indigenous Peoples Affairs Commission held the “TAKAO Fengchao Taivoan Culture Festival” at Dadong Wetland Park in Fengshan, under the theme “Tamakading ki Unai - Grasping the Earth, Returning to the Source”. Both media say the whole event was presented in the Taivoan language, with six Taivoan community groups and Xiaolin Elementary School performing together, and people from elders to children taking part.
+
+China Daily News writes that community members wove wreaths from traditional plants such as cockscomb, globe amaranth, celosia and kidney fern, some to wear and some to offer to the ancestral shrine for peace (Storm Media calls them Mapuyu wreaths); there were also traditional physical-skill activities such as a log-lifting contest and fish-trap catching, and an indigenous singer returned home to perform.
+
+On the same day the Museum of the Institute of Ethnology, Academia Sinica, for the first time used “digital return”: images that the researcher Bao Kelan took in Taivoan villages in the 1960s and 70s were printed as a catalogue and returned to six villages, communities and schools (the two reports hyphenate the catalogue title slightly differently). In his speech the commission’s chair noted that the Siraya were officially recognised this year as Taiwan’s 17th indigenous people and hoped the Taivoan would soon be recognised too.
+
+### What the sources say
+No statement by community members or the event’s planners has been read for this case. Both reports rest mainly on material supplied by the Indigenous Peoples Affairs Commission and on the chair’s remarks.
+
+### Takeaways for teaching
+What can be borrowed is making “return” part of the event: early fieldwork images are printed as a catalogue and given back to villages, communities and schools, while community members present in their own language, with wreaths and traditional physical skills. A caution: this is an annual cultural festival whose artistic content is mainly ritual performance and traditional craft; community members carry out the performances and handwork, but neither report says whether they took part in planning the content or in creative decisions, nor how many took part.
+
+### Techniques
+- Present the whole event in the community’s own language.
+- Have community members weave wreaths from traditional plants, some to wear and some to offer to the ancestral shrine.
+- Hold traditional physical-skill activities such as a log-lifting contest and fish-trap catching.
+- Print the fieldwork images a researcher took in the 1960s-70s as a catalogue and “digitally return” it to the villages, communities and schools.
+- Have people from elders to children take part in the performances together.
+
+### Verification note
+Newly recorded, further verification pending. Two media (Storm Media, China Daily News) by two different reporters, but both rest mainly on material from the commission and the chair’s remarks, with little unique detail each, so mutual corroboration is weak; the second China Daily News piece is another version by the same reporter on the same event and is not counted as independent. The edition number, group names and the form of the school’s participation are still to be confirmed.
+
+### Sources (original titles and links)
+- 風傳媒〈TAKAO豐潮大武壠族文化節登場 「握土．返原」重現族群文化記憶〉（徐炳文，2026-10-03）：大東濕地公園、Mapuyu 花環、數位返還、6 個社團與小林國小: https://www.storm.mg/article/11169573
+- 中華日報（中華新聞雲）〈高雄大武壠族文化節 展現原民文化之特色〉（許正雄，2026-10-04）：花環植物與公廨太祖、體技、阿布絲獻唱、數位返還、主委談正名: https://www.cdns.com.tw/articles/1469533
+- 中華日報（中華新聞雲）〈高雄大武壠族文化節 老少齊參與〉（許正雄，2026-10-04）：與上一篇同記者、同一場活動、多段文字幾乎相同，視為同一家媒體的另一版本，不計為獨立來源: https://www.cdns.com.tw/articles/1469898
+
+---
+
+## K159 Chen Chieh-jen: Realm of Reverberations
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k159.html
+- Status: Pending verification
+- Place and year: In and around the Losheng Sanatorium compound (The News Lens writes that the MRT depot site was moved onto the Losheng grounds; the sources do not state the compound’s administrative district directly - to be confirmed), 2014 (Chen Chieh-jen’s website and the TIVA work page; four-channel video); returned for on-site screenings at Losheng in 2015 (2016 Taipei Biennial page); the screening details in The News Lens’ TIDF interview instead list 2015 and a 102-minute DCP version, and no source explains how the two versions relate - to be confirmed
+- Team / organiser: Chen Chieh-jen (no source gives a birth year)
+
+### Summary
+The Losheng Sanatorium began as a leprosarium in the Japanese colonial period. The state used compulsory confinement, compulsory isolation and a ban on marriage and compulsory sterilisation to keep Hansen’s disease patients inside the compound, and the isolation policy was only ended in 1961. Later the siting of an MRT depot meant the compound was to be demolished, setting off the Losheng preservation movement, which lasted more than ten years.
+
+Chen Chieh-jen entered the site after large-scale demolition and made the four-channel video Realm of Reverberations (2014). Coolloud writes that it was shot in and around the Losheng compound and centres on the preservation movement; the camera follows a resident riding an electric scooter uphill, an elder who has planted more than eight hundred trees in the grounds, a young woman who has long accompanied the residents, a caregiver from mainland China, and a fictional woman political prisoner played by a stage actor.
+
+The 2016 Taipei Biennial page says he brought the work back to Losheng in 2015; the TIVA page describes it as “mobile on-site projection with equipment carried on a truck”, returning the images to where they were shot. The same theme later led to other works, including Wind Through the Pines (2015, single channel).
+
+### What the sources say
+Among the sources recorded, Chen Chieh-jen’s own website page on the work is first-party material, and the media, the policy and the names of people in the film come from it; The News Lens’ interview with the director (29 April 2016) carries the maker’s side of the story, but it has not been recorded line by line here.
+
+### Takeaways for teaching
+What can be borrowed is “returning the images to where they were shot”: after making the work he brought it back and projected it around the Losheng compound from a moving truck. It can also be set beside K71 (The Ruin Image Crystal Project), to discuss research-type work on ruins and sites of state violence. A caution: this is an individual artist’s work; none of the five sources says residents or movement participants had a say in the content, and one role is stated to be played by a stage actor, so the work is issue-based but shows no evidence of participation.
+
+### Techniques
+- Enter the site after the large-scale demolition and use four-channel video to set side by side different people’s actions: a resident riding an electric scooter uphill, an elder planting trees, a companion and a caregiver.
+- Place a fictional woman political prisoner, played by a stage actor, in the images of the documentary site alongside real residents.
+- After the work is made, bring it back to the site and project it by moving truck-mounted equipment around the compound, returning the images to where they were shot.
+
+### Verification note
+Newly recorded, further verification pending. Two independent sources so far (Coolloud, The News Lens); Chen Chieh-jen’s website, the 2016 Taipei Biennial page and the TIVA 2014 work page are first-party or organiser pages and serve only as supplements, not counted as independent. How the 2014 four-channel version relates to the 2015 102-minute version, and the roles of the people in the film, are still to be confirmed.
+
+### Sources (original titles and links)
+- 苦勞網演講公告：《殘響世界》是環繞樂生保留運動、在樂生院區內外拍攝的四頻道錄像作品（頁面原文如此）: https://www.coolloud.org.tw/node/80416
+- 關鍵評論網（The News Lens）「【TIDF】台灣競賽導演專訪」（李沂霖、黃立萍、陳群智，2016-04-29）：樂生、漢生病、強制隔離、捷運機廠、樂生保留運動、院民種八百多棵樹、2016 年 TIDF 入圍: https://www.thenewslens.com/feature/tidf2016/28313
+- 陳界仁官網《殘響世界》作品頁（第一方，不計獨立來源）：媒材、政策與片中人物姓名: https://chenchiehjen.com/portfolio/realm-of-reverberations/
+- 2016 台北雙年展官方頁（臺北市立美術館主辦，主辦單位頁，不計獨立來源）：2015 年回樂生放映與《風入松》的關係: https://www.taipeibiennial.org/2016/Work/ExhibitionPage.aspx?id=17&type=Work
+- 台灣國際錄像藝術展 TIVA 2014 作品頁（主辦單位頁，不計獨立來源）：英文名與游動式現地投影: https://www.twvideoart.org/tiva_14/works/CHEN%20Chieh-Jen.htm
+
+---
+
+# Glossary (96)
 
 ## Term: Issue-based art (議題本位藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html
@@ -5393,7 +5610,7 @@ In the international art-education literature the approach is well defined. Atki
 
 ## Term: Socially engaged art (社會參與式藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sea.html
-- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117, K119, K120, K121, K122, K123, K124, K125, K126, K130, K131, K132, K134
+- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117, K119, K120, K121, K122, K123, K124, K125, K126, K130, K131, K132, K134, K157
 
 Definition: Art practice that treats the real participation of people and communities as part of the work, through collaboration and interaction, where process often matters as much as the result.
 
@@ -5409,7 +5626,7 @@ In Education for Socially Engaged Art (Chinese ed. trans. Wu Dai-Rong and Su Yao
 
 ## Term: Community art (社區藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-art.html
-- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111, K127, K129, K124, K125, K128, K130, K146, K148, K149, K150, K151
+- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111, K127, K129, K124, K125, K128, K130, K146, K148, K149, K150, K151, K154, K155, K156, K158
 
 Definition: Art activities carried out within a particular community, interacting with or made together with its residents.
 
@@ -5471,7 +5688,7 @@ The platform labels projects presented as exhibitions and planned by a curatoria
 
 ## Term: Arts festivals (藝術節與藝術祭)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/festival.html
-- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K127, K129, K124, K125, K126, K131, K132
+- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K127, K129, K124, K125, K126, K131, K132, K158
 
 Definition: An arts event that concentrates performances, workshops and activities within a set period, often staged in a particular place.
 
@@ -5519,7 +5736,7 @@ The platform's planned in-depth reporting is based on field interviews, recordin
 
 ## Term: Oral history (口述歷史)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/oral-history.html
-- Related cases: K115, K113, K104, K105, K50, K79, K08, K13, K10, K03, K59, K04, K26, K54, K07, K61, K78, K106, K146, K150
+- Related cases: K115, K113, K104, K105, K50, K79, K08, K13, K10, K03, K59, K04, K26, K54, K07, K61, K78, K106, K146, K150, K156
 
 Asking people to tell their own experiences and recording them, so ordinary people's memories become historical material.
 
@@ -5684,7 +5901,7 @@ Among the platform's cases, the Yijia Art Museum project envisions turning the v
 
 ## Term: Installation art (裝置（裝置藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/installation.html
-- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125, K132, K134, K136, K153
+- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125, K132, K134, K136, K153, K155, K159
 
 Large-scale, mixed-media work, often made for a specific place or time, in which the whole space is the work.
 
@@ -5696,7 +5913,7 @@ In the platform's "art form" filter, installation is one of the most common form
 
 ## Term: Sound art (聲音（聲音藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sound-art.html
-- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113, K120, K121, K122, K126, K130
+- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113, K120, K121, K122, K126, K130, K154
 
 Art that uses sound as both its medium and its subject.
 
@@ -5810,7 +6027,7 @@ Among the platform's cases, the Romantic Route 3 Art Festival (K22) is part of t
 
 ## Term: Individual artist's work (藝術家個人創作)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/solo-artist.html
-- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118, K133, K135, K136, K137, K138, K139, K140, K141, K142, K143, K144, K145, K147, K152, K153
+- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118, K133, K135, K136, K137, K138, K139, K140, K141, K142, K143, K144, K145, K147, K152, K153, K159
 
 Definition: Work conceived and made by an artist alone, without resident co-creation (the platform's category, used as a contrast to participatory practice).
 
@@ -5870,7 +6087,7 @@ It is often used alongside "arts education" but the scope differs: the policy sp
 
 ## Term: Indigenous peoples (including tribes/communities) (原住民族（含部落）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/indigenous.html
-- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125, K144, K145, K148
+- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125, K144, K145, K148, K158
 
 A legal term defined by Taiwan's Indigenous Peoples Basic Law; the platform's "Indigenous culture" issue marks related cases.
 
@@ -5920,7 +6137,7 @@ Among the platform's cases, reports on the 2026 Mattauw Land Art Festival (K32) 
 
 ## Term: Marine debris / marine litter (海廢（海洋廢棄物）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/marine-debris.html
-- Related cases: K112, K07, K110, K97, K101, K83, K06, K09, K25, K58, K46
+- Related cases: K112, K07, K110, K97, K101, K83, K06, K09, K25, K58, K46, K156
 
 Human-made waste drifting, sinking or accumulating in the sea and on coasts; "haifei" is the common Taiwanese shorthand and a frequent material in environmental art.
 
@@ -5944,7 +6161,7 @@ This is a platform rule, not a judgement that the reports are unreliable: a pres
 
 ## Term: Community theatre (社區劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-theatre.html
-- Related cases: K41, K51, K61, K129, K146, K149, K150
+- Related cases: K41, K51, K61, K129, K146, K149, K150, K157
 
 Definition: A form of theatre taken part in by residents themselves, developed through collective improvisation and not aimed at professional performance.
 
@@ -5956,7 +6173,7 @@ Among the platform’s cases, Ren Theatre’s Fangyuan community theatre (K41) u
 
 ## Term: Village relocation (遷村)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/relocation.html
-- Related cases: K115, K03, K04, K07, K12, K152, K153
+- Related cases: K115, K03, K04, K07, K12, K152, K153, K156
 
 Residents of a whole settlement move together to another place because of development or policy.
 
@@ -5992,7 +6209,7 @@ In the platform's cases new immigrants often appear with migrant workers, as in 
 
 ## Term: Migrant workers (移工)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/migrant-workers.html
-- Related cases: K117, K14, K05, K20, K65
+- Related cases: K117, K14, K05, K20, K65, K157
 
 Foreign workers who come to Taiwan for industrial or caregiving work; official statistics split them into industrial and social-welfare categories.
 
@@ -6004,7 +6221,7 @@ The platform has several cases with migrant workers as participants, such as Sun
 
 ## Term: Local memory (地方記憶)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/local-memory.html
-- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125, K137, K146, K149, K150, K151, K152, K153
+- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125, K137, K146, K149, K150, K151, K152, K153, K156
 
 Residents' shared recollections of a place: its scenes, stories and ways of life.
 
@@ -6138,7 +6355,7 @@ One of the core issues of Matsu International Art Island (K46) is Eastern Min cu
 
 ## Term: Site-specific art (限地製作（場域特定藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/site-specific.html
-- Related cases: K112, K113, K102, K103, K109, K07, K41, K94, K95, K96, K97, K99, K100, K101, K89, K90, K91, K86, K87, K88, K84, K80, K82, K79, K37, K46, K44, K45, K02, K64, K78, K119
+- Related cases: K112, K113, K102, K103, K109, K07, K41, K94, K95, K96, K97, K99, K100, K101, K89, K90, K91, K86, K87, K88, K84, K80, K82, K79, K37, K46, K44, K45, K02, K64, K78, K119, K159
 
 Art made for one particular place and inseparable from it; move it elsewhere and the meaning changes.
 
@@ -6174,7 +6391,7 @@ In the platform's cases, the Sixteen Coming-of-Age Youth Arts Festival (K50) tur
 
 ## Term: People's Theatre / Theatre of the Oppressed (民眾劇場／被壓迫者劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/peoples-theatre.html
-- Related cases: K51, K119
+- Related cases: K51, K119, K157
 
 Definition: A participatory theatre approach descended from Brazil's Augusto Boal that breaks the line between stage and audience and turns people into actors.
 
@@ -6340,7 +6557,7 @@ Two provisions matter most to the platform's education side: Article 16(2) requi
 
 ## Term: Applied Theatre (應用劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/applied-theatre.html
-- Related cases: K51, K50, K104, K105, K106, K119, K150
+- Related cases: K51, K50, K104, K105, K106, K119, K150, K157
 
 An umbrella term for using theatre outside conventional stages, with particular groups and in particular settings, for educational or social ends, often involving the audience.
 
@@ -6425,6 +6642,49 @@ A research approach that treats art-making itself as a research tool, not merely
 Arts-Based Research (ABR) is a family of approaches that bring arts activities into the research process and treat creative work as a research method in its own right. It grew from Elliot Eisner's 'arts-based educational research' (ABER) in the 1970s into the multidisciplinary ABR of the 1990s. Imperial College's guide notes that ABR uses creative activities to carry out the research itself, not only to communicate findings, and so can reveal what traditional methods struggle to reach.
 
 ABR is often combined with action research, participatory action research and community-based participatory research, and has spawned approaches such as 'a/r/tography' (artmaking / researching / teaching combined); it is especially important for arts-education research.
+
+---
+
+## Term: A/r/tography (藝術家／研究者／教師探究（a/r/tography）)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/artography.html
+
+Definition: an approach in which the roles of artist, researcher and teacher are interwoven in one practice, inquiring through ongoing art-making and writing; a Taiwanese scholar renders it as ‘youyi zhi’ (遊藝誌).
+
+‘A/r/tography’ combines artist, researcher and teacher with ‘graphy’ (writing, rendering). The UBC a/r/tography website (credited to Rita L. Irwin) describes it as inquiry in the world through ongoing art-making in any form and through writing, the two interwoven rather than separate or one merely illustrating the other; it is inherently about oneself as artist/researcher/teacher, and social when groups inquire together. Springgay, Irwin and Kind (2005) describe it through six ‘renderings’: contiguity, living inquiry, openings, metaphor/metonymy, reverberations and excess.
+
+In Taiwan, Ou Yong-sheng (2012) translates A/r/tography as ‘youyi zhi’ (A/r/t), arguing that teachers are not only researchers but also artists, moving ‘in between’ artist, researcher and educator while integrating theoria, praxis and poesis.
+
+It sits at a different level from the ‘Arts-Based Research’ entry: ABR is the broad multidisciplinary umbrella, while a/r/tography is one strand aimed at arts and education practitioners who treat their own interwoven roles as the method. The SAGE Encyclopedia of Qualitative Research Methods describes it as practice-based, with no prescribed plan and similar to action research.
+
+Platform note: this is a scholarly-concept entry; the platform does not tag existing cases as ‘a/r/tography’. A case creator who also teaches is not thereby using this approach. The UBC site and the SAGE entry come from the approach’s own proponents (self-accounts); for Taiwan only one paper, by Ou, has been read, and other Chinese-language uses remain to be checked.
+
+---
+
+## Term: Living Inquiry (生活探究（living inquiry）)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/living-inquiry.html
+
+Definition: the term a/r/tography uses for its own way of inquiring — not analysis after the fact, but asking while living and working through everyday art-making and teaching.
+
+‘Living inquiry’ is a core term in a/r/tography writing. The abstract of Springgay, Irwin and Kind (2005) frames arts-based research as an enacted, living inquiry carried out through art and text in six renderings. The SAGE Encyclopedia entry on a/r/tography says the practices of artists and educators are themselves reflective, reflexive, recursive and responsive acts of living inquiry, with no prescribed plan.
+
+The same authors wrote the chapter ‘A/r/tographers and Living Inquiry’ in Knowles and Cole’s Handbook of the Arts in Qualitative Research (2008); its introduction says a/r/tography resides in the in-between of art and scholarly writing, with the three identities intertwined and relational. The platform has read only that introduction, not the full chapter.
+
+Platform note: ‘生活探究’ is the platform’s provisional Chinese rendering; whether Chinese-language scholarship has a fixed translation is still to be checked. It is a term internal to a/r/tography rather than a general method name, and the UBC website lists it only as one of the six renderings without defining it separately. Use it together with a/r/tography.
+
+---
+
+## Term: Walking as Research (行走作為研究方法（walking as research）)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/walking-research.html
+
+Definition: treating walking itself as a way of knowing a place, gathering material and thinking — entering a place with the body, the senses and the pace of one’s steps, rather than only travelling to a site and then starting the research.
+
+The UBC open educational resource ‘Multimodal Ethnography’ (ch. 7, 2025) says walking can counter the visual bias of research and is an embodied, multisensory way of knowing, citing Ingold and Vergunst (2008) that ethnographers walk a great deal yet rarely reflect on walking itself.
+
+Ingold and Vergunst’s edited volume Ways of Walking: Ethnography and Practice on Foot (Ashgate, 2008) is a frequent starting point; the publisher’s blurb presents walking as a long-neglected ‘technique of the body’ and explores embodiment, place and materiality. The platform has read only the blurb, not the book.
+
+Hickey, Pauli-Myler and Smith, in the chapter ‘On the Edges of Encounter: Walking, Liminality and the Act of Being Between’ (pre-publication draft), link walking methods to encounter, relationality and liminality, and distinguish an ‘ethnography of walking’ from ‘walking as ethnography’.
+
+Platform note: ‘zouduo’ (走讀) in Taiwan is mostly a reading-promotion and local-tour idea. Hung Dun-ming (2025) defines it as combining text reading with physical walking, does not discuss walking as an academic research method, and uses fieldwork only as a metaphor. A zouduo activity is therefore not the same as this entry, and tours or zouduo cases on the platform are not automatically filed under this method.
 
 ---
 
@@ -6545,7 +6805,7 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150, K109
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150, K109, K156
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -6579,7 +6839,7 @@ Migrant workers, youth, often-labelled groups; the point is to hand narrative co
 
 ## Teaching method: Community theatre & collective improvisation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/theatre.html
-- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150, K111
+- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150, K111, K157
 
 Don’t teach acting; use theatre games and collective improvisation so residents turn their own lives into a play.
 
@@ -6613,7 +6873,7 @@ Labour, local memory; suits participants who would rather not be seen.
 
 ## Teaching method: Local & found-material making
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html
-- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128, K137, K18, K153
+- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128, K137, K18, K153, K154, K155, K156
 
 Make work from local or discarded materials — fishing nets, driftwood, marine debris, old banners — so the material itself carries the issue.
 
@@ -6630,7 +6890,7 @@ Environment, community; fuses action (a cleanup) with creation.
 
 ## Teaching method: Field walks, maps & perception archives
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/walk.html
-- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126, K81, K122, K111
+- Cases using this method: K04, K19, K40, K03, K01, K07, K93, K110, K126, K81, K122, K111, K156
 
 Take participants on a field walk and gather their observations with maps, worksheets or a stamp-and-file system.
 
@@ -6647,7 +6907,7 @@ Getting to know a place, urban change; good for families and students.
 
 ## Teaching method: Found documents & artefacts as provocation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/document.html
-- Cases using this method: K10, K37, K39, K59, K64, K110, K11, K134, K130, K131, K137, K153
+- Cases using this method: K10, K37, K39, K59, K64, K110, K11, K134, K130, K131, K137, K153, K158
 
 Start from a real historical document, collection or artefact, letting the big question grow from a concrete object rather than a teacher-set topic.
 
@@ -6664,7 +6924,7 @@ History, identity, aesthetic education; the key move for letting issues emerge f
 
 ## Teaching method: Cross-generational co-creation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/intergen.html
-- Cases using this method: K114, K10, K24, K33, K54, K59, K107, K146
+- Cases using this method: K114, K10, K24, K33, K54, K59, K107, K146, K154, K158
 
 Deliberately put different generations — elders with students or dancers — in the same group, so memory and skills pass on through interaction.
 
@@ -6681,7 +6941,7 @@ Local memory, Hakka and ethnic cultures; care-station and senior settings.
 
 ## Teaching method: Creating and performing on site, leaving the work in place
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/site.html
-- Cases using this method: K112, K113, K44, K45, K46, K64, K07, K41, K96, K71, K128, K126, K130, K132, K134, K138
+- Cases using this method: K112, K113, K44, K45, K46, K64, K07, K41, K96, K71, K128, K126, K130, K132, K134, K138, K155, K159
 
 Don't treat the place as a backdrop. Make or perform the work right there, and leave it there - it might be a bomb shelter, a bunker, a military village, an old house or a ruin, but equally a coastline, an intertidal flat or the lanes of a fishing settlement. The test is not what kind of place it is, but whether the work still holds up once moved: if it does not, it belongs here. It is one educational application of site-specificity; if what you take away is portable images or documents, that is long-term fieldwork and gathering on site instead.
 

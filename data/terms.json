@@ -126,7 +126,8 @@
    "k130",
    "k131",
    "k132",
-   "k134"
+   "k134",
+   "k157"
   ],
   "rel": [
    "community-art",
@@ -205,7 +206,11 @@
    "k148",
    "k149",
    "k150",
-   "k151"
+   "k151",
+   "k154",
+   "k155",
+   "k156",
+   "k158"
   ],
   "rel": [
    "sea",
@@ -471,7 +476,8 @@
    "k125",
    "k126",
    "k131",
-   "k132"
+   "k132",
+   "k158"
   ],
   "rel": [
    "residency",
@@ -676,7 +682,8 @@
    "k78",
    "k106",
    "k146",
-   "k150"
+   "k150",
+   "k156"
   ],
   "rel": [
    "local-memory",
@@ -1099,7 +1106,9 @@
    "k132",
    "k134",
    "k136",
-   "k153"
+   "k153",
+   "k155",
+   "k159"
   ],
   "casesLabel": "部分標為「裝置」的案例（完整清單請用下方篩選）",
   "rel": [
@@ -1148,7 +1157,8 @@
    "k121",
    "k122",
    "k126",
-   "k130"
+   "k130",
+   "k154"
   ],
   "casesLabel": "部分標為「聲音」的案例（完整清單請用下方篩選）",
   "rel": [
@@ -1392,7 +1402,8 @@
    "k145",
    "k147",
    "k152",
-   "k153"
+   "k153",
+   "k159"
   ],
   "rel": [
    "sea",
@@ -1538,7 +1549,8 @@
    "k125",
    "k144",
    "k145",
-   "k148"
+   "k148",
+   "k158"
   ],
   "rel": [
    "local-memory",
@@ -1667,7 +1679,8 @@
    "k09",
    "k25",
    "k58",
-   "k46"
+   "k46",
+   "k156"
   ],
   "rel": [
    "installation",
@@ -1713,7 +1726,8 @@
    "k129",
    "k146",
    "k149",
-   "k150"
+   "k150",
+   "k157"
   ],
   "rel": [
    "sea",
@@ -1746,7 +1760,8 @@
    "k07",
    "k12",
    "k152",
-   "k153"
+   "k153",
+   "k156"
   ],
   "rel": [
    "local-memory",
@@ -1825,7 +1840,8 @@
    "k14",
    "k05",
    "k20",
-   "k65"
+   "k65",
+   "k157"
   ],
   "rel": [
    "new-immigrants",
@@ -1945,7 +1961,8 @@
    "k150",
    "k151",
    "k152",
-   "k153"
+   "k153",
+   "k156"
   ],
   "casesLabel": "議題標為「地方記憶」的案例（部分）",
   "rel": [
@@ -2249,7 +2266,8 @@
    "k02",
    "k64",
    "k78",
-   "k119"
+   "k119",
+   "k159"
   ],
   "casesLabel": "部分明顯屬限地製作的案例",
   "rel": [
@@ -2323,7 +2341,8 @@
   ],
   "cases": [
    "k51",
-   "k119"
+   "k119",
+   "k157"
   ],
   "rel": [
    "community-theatre",
@@ -2666,7 +2685,8 @@
    "k105",
    "k106",
    "k119",
-   "k150"
+   "k150",
+   "k157"
   ],
   "casesLabel": "平台中帶有應用劇場性質的案例（示意）",
   "rel": [
@@ -2837,7 +2857,86 @@
   "rel": [
    "fieldwork",
    "oral-history",
+   "participatory-action-research",
+   "artography",
+   "walking-research"
+  ]
+ },
+ {
+  "id": "artography",
+  "g": "B",
+  "zh": "藝術家／研究者／教師探究（a/r/tography）",
+  "en": "A/r/tography",
+  "short": "把藝術家、研究者、教師三種身分交織在同一個實踐裡，以持續的創作與書寫來探究的取向；臺灣有學者譯為「遊藝誌」。",
+  "long": [
+   "「a/r/tography」由 artist（藝術家）、researcher（研究者）、teacher（教師）三個字的縮寫與 graphy（書寫、描繪）組成。英屬哥倫比亞大學（UBC）的 a/r/tography 研究網站（署名 Rita L. Irwin）說明：它是在世界中透過持續的藝術創作（不限形式）與書寫來進行的探究，創作與書寫彼此交織，而不是各自獨立、或一方只替另一方配圖；它本質上關乎作為藝術家／研究者／教師的自己，團體一起探究時也帶有社會性。Springgay、Irwin 與 Kind（2005）以六種「呈現方式」描述這種探究：contiguity、living inquiry、openings、metaphor/metonymy、reverberations、excess。",
+   "臺灣方面，歐用生（2012）把 A/r/tography 譯為「遊藝誌」（A/r/t），主張教師不只是研究者，也是藝術家；教師在藝術家、研究者與教育者之間「游移」，並把理論（theoria）、實踐（praxis）與創作（poesis）整合起來。",
+   "它和上面的「藝術本位研究」不同層次：藝術本位研究是涵蓋多學科的總稱，a/r/tography 則專指藝術與教育實踐者、把自己的多重身分當成研究方法本身的一支。SAGE《質性研究方法百科全書》把它描述為以實踐為基礎的方法，不預設固定步驟，近似行動研究。",
+   "平台備註：這是學理概念條目，平台不替既有案例貼上「a/r/tography」標籤——案例中的創作者同時擔任教學者，不等於他們採用這個取向。上述來源中，UBC 網站與 SAGE 文章都出自該取向的倡議者圈子，屬於自我說明；臺灣的用法目前只讀到歐用生一篇論文，其餘中文運用尚待查。"
+  ],
+  "ed": true,
+  "src": [
+   "artography-ubc",
+   "artography-springgay2005",
+   "artography-sage",
+   "artography-ouyang"
+  ],
+  "cases": [],
+  "rel": [
+   "arts-based-research",
+   "living-inquiry",
+   "teaching-artist",
    "participatory-action-research"
+  ]
+ },
+ {
+  "id": "living-inquiry",
+  "g": "B",
+  "zh": "生活探究（living inquiry）",
+  "en": "Living Inquiry",
+  "short": "a/r/tography 用來描述自己探究方式的說法：研究不是事後分析，而是在創作與教學的日常實踐中邊做邊問。",
+  "long": [
+   "「living inquiry」是 a/r/tography 論述裡的核心用語。Springgay、Irwin 與 Kind（2005）的論文摘要把藝術本位研究理解為一種透過藝術與文字、經由六種呈現方式被「實踐出來」的 living inquiry。SAGE《質性研究方法百科全書》的 a/r/tography 條目則說，藝術家與教育者的實踐本身就是反思、反身、遞迴、回應的 living inquiry，沒有預先規定的計畫。",
+   "同一組作者在 Knowles 與 Cole 主編的《Handbook of the Arts in Qualitative Research》（2008）有專章〈A/r/tographers and Living Inquiry〉；簡介指出 a/r/tography 棲居於藝術與學術書寫之「之間」，三種身分彼此纏繞、重視關係。本平台只讀到該章簡介，未讀全文。",
+   "平台備註：「生活探究」是本平台暫譯，中文學界是否有固定譯法待查。它是 a/r/tography 內部的術語，不是通用的方法名稱；UBC 研究網站也只把它列為六種呈現方式之一，並未單獨定義。使用時請連同 a/r/tography 一起說明，避免單獨拿來當成一般「生活化的研究」。"
+  ],
+  "ed": true,
+  "src": [
+   "artography-springgay2005",
+   "artography-sage",
+   "artography-handbook"
+  ],
+  "cases": [],
+  "rel": [
+   "artography",
+   "arts-based-research",
+   "participatory-action-research"
+  ]
+ },
+ {
+  "id": "walking-research",
+  "g": "B",
+  "zh": "行走作為研究方法（walking as research）",
+  "en": "Walking as Research",
+  "short": "把行走本身當成認識地方、蒐集資料與思考的方式：用身體、多重感官與步伐進入地方，而不只是走到現場才開始研究。",
+  "long": [
+   "UBC 開放教育資源《Multimodal Ethnography》第 7 章（2025）指出，行走可以對治以視覺為中心的研究習慣，是具身、多感官的認識方式，並引述 Ingold 與 Vergunst（2008）的觀察：民族誌研究者經常走路，卻很少反思走路本身。",
+   "Ingold 與 Vergunst 主編的《Ways of Walking: Ethnography and Practice on Foot》（Ashgate，2008）是常被引用的出發點；出版社簡介把行走視為長期被忽略的「身體技術」，並探討具身、地方與物質性。本平台只讀到出版社簡介，未讀全書。",
+   "Hickey、Pauli-Myler 與 Smith 的書章〈On the Edges of Encounter: Walking, Liminality and the Act of Being Between〉（預印稿）把行走方法與相遇、關係、閾限連結，並區分「行走的民族誌」（以行走為研究對象）與「以行走為民族誌」（以行走作為進行民族誌的方式）。",
+   "平台備註：臺灣常見的「走讀」多半是閱讀推廣與地方導覽的概念。洪敦明（2025）把走讀定義為結合文本閱讀與實體行走，文中沒有討論學術上的行走研究方法，只把田野調查當作比喻。因此走讀活動不等於本條目；平台案例中的導覽或走讀，也不自動歸為這個方法。"
+  ],
+  "ed": true,
+  "src": [
+   "walk-ubc-oer",
+   "walk-ingold-routledge",
+   "walk-hickey-usq",
+   "walk-ncl"
+  ],
+  "cases": [],
+  "rel": [
+   "arts-based-research",
+   "fieldwork",
+   "artography"
   ]
  },
  {

@@ -36,7 +36,8 @@
    "k86",
    "k107",
    "k127",
-   "k151"
+   "k151",
+   "k158"
   ]
  },
  {
@@ -327,7 +328,8 @@
    "k125",
    "k126",
    "k131",
-   "k132"
+   "k132",
+   "k158"
   ]
  },
  {
@@ -386,7 +388,12 @@
    "k149",
    "k151",
    "k152",
-   "k153"
+   "k153",
+   "k154",
+   "k155",
+   "k156",
+   "k157",
+   "k159"
   ]
  },
  {
@@ -738,8 +745,8 @@
   "area_en": "Zhongzhou, Qijin, Kaohsiung (ferry pier, fishing port, fish market, Ye ancestral hall, Yongzhou Theatre)",
   "desc_zh": "收錄中山大學藝管所在高雄旗津中洲辦理的「中洲津餘祭」屆次案例。藝術節結合 USR「城市是一座共事館」計畫，2021 年首辦，以諧音「金魚」串「看津娛、認津漁、撈津餘」，關注漁村的海廢、遷村與社區高齡化。各屆案例各自獨立收錄、共同掛在此系列下。",
   "desc_en": "Cases for the editions of the 'Zhongzhou Jin-Yu Festival' held by NSYSU's arts-management institute in Zhongzhou, Qijin, Kaohsiung. Linked to the USR project 'The City is a Co-working Museum', first held in 2021, it uses the homophone 'golden fish' and addresses the village's marine debris, relocation and ageing. Each edition is a case under this series.",
-  "note_zh": "每屆案例須各自符合收錄標準；母條目本身不作為來源。目前收錄 2021 首屆 (k07)、2.0（2024，高市文化局社造計畫）(k110)。這是學院 USR／社造型的小型社區藝術節。",
-  "note_en": "Each edition case must meet the inclusion standard; this series entry is not a source. Currently includes the 2021 1st edition (k07) and the 2024 2.0 (k110). It is a small academic-USR / community-building festival.",
+  "note_zh": "每屆案例須各自符合收錄標準；母條目本身不作為來源。目前收錄 2021 首屆 (k07)、2.0（2023，高雄市文化局 112 年度社造計畫）(k110)。這是學院 USR／社造型的小型社區藝術節。",
+  "note_en": "Each edition case must meet the inclusion standard; this series entry is not a source. Currently includes the 2021 1st edition (k07) and the 2023 2.0 (k110). It is a small academic-USR / community-building festival.",
   "cases": [
    "k07",
    "k110"

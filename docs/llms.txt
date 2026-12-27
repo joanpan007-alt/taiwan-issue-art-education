@@ -6,11 +6,11 @@
 - 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
 - 語言：繁體中文為主；英文版另見 llms-full-en.txt。
 - 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
-- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-26
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-27
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：152 筆案例、93 條名詞、13 種教學方法，約 782 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：158 筆案例、96 條名詞、13 種教學方法，約 816 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -48,7 +48,7 @@
 - [澎湖漂流美術館（青年巡守隊淨灘）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k25.html)：澎湖・2025
 - [藝術轉動社區（金門、澎湖）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k26.html)：金門,澎湖・2025（民國 114 年）
 - [花蓮跳浪藝術節「星球爆裂」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k27.html)：花蓮・2024
-- [風格會議 Meeting of Styles（花蓮溝仔尾塗鴉）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k28.html)：花蓮・2024（10 月 19 日起 2 日）
+- [風格會議 Meeting of Styles（花蓮溝仔尾塗鴉）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k28.html)：花蓮・2024（10 月 18 日至 20 日）
 - [《潮濕的複寫本》街區藝術行動](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k29.html)：基隆・2026（8/22–9/20）
 - [「畫，25」九二一震後埔里展](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k30.html)：南投・2024（9/12 記者會，展至 9/30）
 - [官田有妖怪！！！官田的埤塘和傳說（藝術進鄉）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k31.html)：台南・2023–2024
@@ -130,7 +130,7 @@
 - [2023 蘆竹湳好采頭藝術祭（第10屆）「團圓」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k107.html)：苗栗・2023（第10屆，2/5 元宵前）
 - [2020 蘆竹湳好采頭藝術祭「初心」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k108.html)：苗栗・2020（即日起至 4/30）
 - [2013《戲說雷公火》電光部落稻田首演](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k109.html)：台東・2013（戲劇版首演）
-- [2024 中洲津餘祭 2.0](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k110.html)：高雄・2024（高市文化局社造計畫支持）
+- [2023 中洲津餘祭 2.0](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k110.html)：高雄・2023（高雄市文化局 112 年度社造計畫；實際舉辦日期未查得）
 - [2026 潮芳苑｜看見灘地藝術季](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k111.html)：彰化・2026（7/26–8/1）
 - [2026 桃園地景藝術節「珍珠海岸」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k112.html)：桃園・2026（7/4–8/30）
 - [2026 香山濕地藝術季「踏走一道波痕 STEP BY STEP」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k113.html)：新竹・2026（10/2–11/1）
@@ -174,22 +174,28 @@
 - [倒風共學／蚵車行動展覽（迴聲社造，北門三寮灣與蘆竹溝）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k151.html)：台南・2021–2023（2023 年提案資料頁寫 2021 年起田野調查、2023 年蚵車展覽共作；2023 年 10 月蚵車行動）
 - [洪政任《憂鬱場域》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k152.html)：高雄・各來源說法不一，並陳：2003 起（臺灣當代藝術資料庫、報導者）／多於 2005–2009 年間完成（策展專文；2005 年首次以《憂鬱場域》之名發表七件，2006 年起紅毛港成為系列主體）／圖說寫「憂鬱場域 2007」／高美館館藏登錄 2004、北美館典藏目錄寫 2000 年重返紅毛港拍攝且系列標 2003–2013（典藏作品 2008）
 - [陳伯義《紅毛港遷村實錄－家》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k153.html)：高雄・拍攝年份兩說並陳：2007–2008（展覽條目）／2006 年藝術家進入紅毛港（非池中 2015 報導）；展出 2010–2018
+- [張原碩「藝術共融」：偏鄉長者與學童的環保樂器打擊樂](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k154.html)：高雄・2015 年起（peopo 寫 2015 年起受弘道基金會邀請授課、稱已投入約十年；《高雄畫刊》文章稱約十五年，兩說並陳）
+- [小地藝術日](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k155.html)：高雄・2021 年已辦第三屆；2024 年公視稱已辦四屆；2025 年 12 月 6–7 日舉辦（微笑台灣 2026-01-07）；同文稱此後每兩年一次、下一次在 2027 年（各屆次數說法略不一致）
+- [海波浪 seabelongings：龜山島遷村後代的地方記憶轉譯](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k156.html)：宜蘭・2015 年創立；2018 年首發行旅團；公視 2026-03-13 報導其仍持續
+- [《窮人的呼聲 Cry of the Poor》（「漂泊的聲音──關注移工劇場計畫」）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k157.html)：桃園・2017、2018 兩度製作：2017/11/26 台北 NGO 會館；2018/11/18 桃園展演中心、2018/11/25 台北 NGO 會館；庇護中心的移工劇場工作坊持續數年（合作起始年各來源不一致：2015／2017）
+- [TAKAO豐潮大武壠族文化節「Tamakading ki Unai 握土．返原」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k158.html)：高雄・2026 年 10 月 3 日（來源寫「今（3）日」，年份依刊出日 2026-10-03 判定）
+- [陳界仁《殘響世界》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k159.html)：新北・2014（陳界仁官網、TIVA 作品頁，四頻道錄像）；2015 年回樂生院現地放映（2016 台北雙年展頁）；關鍵評論網 TIDF 專訪的放映資訊另標 2015、102 分鐘 DCP 版，兩個版本的關係無來源說明，待確認
 
 ## 社會議題
 
-- [地方記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/local-memory.html)：75 筆案例
-- [環境](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/environment.html)：52 筆案例
-- [都市發展](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/urban-development.html)：27 筆案例
-- [海洋](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/ocean.html)：24 筆案例
-- [原住民族文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/indigenous-cultures.html)：21 筆案例
-- [勞動與人權](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/labor-human-rights.html)：20 筆案例
-- [教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/education.html)：18 筆案例
-- [身分與歷史記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/identity-historical-memory.html)：11 筆案例
-- [威權歷史與轉型正義](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/transitional-justice.html)：11 筆案例
+- [地方記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/local-memory.html)：76 筆案例
+- [環境](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/environment.html)：54 筆案例
+- [都市發展](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/urban-development.html)：28 筆案例
+- [海洋](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/ocean.html)：25 筆案例
+- [原住民族文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/indigenous-cultures.html)：22 筆案例
+- [勞動與人權](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/labor-human-rights.html)：21 筆案例
+- [教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/education.html)：19 筆案例
+- [身分與歷史記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/identity-historical-memory.html)：12 筆案例
+- [威權歷史與轉型正義](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/transitional-justice.html)：12 筆案例
+- [移民](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/migration.html)：10 筆案例
 - [災害與創傷](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/disaster-trauma.html)：9 筆案例
-- [移民](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/migration.html)：9 筆案例
 - [社宅與居住](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/social-housing.html)：9 筆案例
-- [生命與成長](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/life-growth.html)：8 筆案例
+- [生命與成長](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/life-growth.html)：9 筆案例
 - [客家文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/hakka-culture.html)：6 筆案例
 - [性別](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/gender.html)：5 筆案例
 
@@ -278,6 +284,9 @@
 - [藝術與健康](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/arts-and-health.html)：把藝術參與與藝術治療用於促進個人與群體身心健康與福祉的跨領域實踐。
 - [教學藝術家](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/teaching-artist.html)：兼具藝術家與教育者雙重身分、能帶領各種人在藝術中學習的專業工作者。
 - [藝術本位研究](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/arts-based-research.html)：把藝術創作當成研究工具本身的一種研究取向，而不只是用藝術呈現研究結果。
+- [藝術家／研究者／教師探究（a/r/tography）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/artography.html)：把藝術家、研究者、教師三種身分交織在同一個實踐裡，以持續的創作與書寫來探究的取向；臺灣有學者譯為「遊藝誌」。
+- [生活探究（living inquiry）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/living-inquiry.html)：a/r/tography 用來描述自己探究方式的說法：研究不是事後分析，而是在創作與教學的日常實踐中邊做邊問。
+- [行走作為研究方法（walking as research）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/walking-research.html)：把行走本身當成認識地方、蒐集資料與思考的方式：用身體、多重感官與步伐進入地方，而不只是走到現場才開始研究。
 - [參與式行動研究](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-action-research.html)：受問題影響的社群成員親自參與、邊研究邊行動、以改變處境為目的的研究取向。
 - [地方本位教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/place-based-education.html)：以在地社區與環境為起點來教各科概念、並培養學生成為在地行動公民的教育取向。
 - [參與式影像](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-video.html)：由一個群體或社區自己拍自己的影片、藉製作過程發聲與培力的參與式媒體方法。
