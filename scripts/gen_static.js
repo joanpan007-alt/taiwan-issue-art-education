@@ -38,7 +38,9 @@ function lmFor(u){const r=u.slice(BASE.length);let x;if((x=r.match(/^\/(case|ter
 const caseById=Object.fromEntries(cases.map(c=>[c.id,c]));
 const termById=Object.fromEntries(terms.map(t=>[t.id,t]));
 // ---- 議題專頁：由案例的「社會議題」欄位分組（15 個議題，每頁有獨立內容）----
-const ISSUE_SLUG={'地方記憶':'local-memory','環境':'environment','都市發展':'urban-development','海洋':'ocean','勞動與人權':'labor-human-rights','原住民族文化':'indigenous-cultures','教育':'education','身分與歷史記憶':'identity-historical-memory','威權歷史與轉型正義':'transitional-justice','移民':'migration','社宅與居住':'social-housing','災害與創傷':'disaster-trauma','客家文化':'hakka-culture','生命與成長':'life-growth','性別':'gender'};
+const ISSUE_SLUG={'地方記憶':'local-memory','環境':'environment','都市發展':'urban-development','海洋':'ocean','勞動與人權':'labor-human-rights','原住民族文化':'indigenous-cultures','教育':'education','身分與歷史記憶':'identity-historical-memory','威權歷史與轉型正義':'transitional-justice','移民':'migration','社宅與居住':'social-housing','災害與創傷':'disaster-trauma','客家文化':'hakka-culture','生命與成長':'life-growth','性別':'gender',
+ /* 2026-12-27 議題新增與改名：改名者沿用原網址，舊名稱保留對應 */
+ '民俗與信仰':'folk-belief','生命歷程與世代':'life-growth','眷村與戰地記憶':'identity-historical-memory'};
 const UIX=(()=>{try{const u=JSON.parse(fs.readFileSync(path.join(dataDir,'ui_dict.json'),'utf8'));return u.D||u;}catch(e){return {};}})();
 const issueMap={};
 cases.forEach(c=>arr(c.issue).forEach(i=>{if(i)(issueMap[i]=issueMap[i]||[]).push(c.id);}));
