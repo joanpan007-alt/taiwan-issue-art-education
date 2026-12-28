@@ -29,7 +29,8 @@
    "k146",
    "k150",
    "k109",
-   "k156"
+   "k156",
+   "k160"
   ],
   "zh": {
    "n": "口述歷史與物件敘事",
@@ -102,7 +103,8 @@
    "k149",
    "k150",
    "k111",
-   "k157"
+   "k157",
+   "k160"
   ],
   "zh": {
    "n": "社區劇場與集體即興",
@@ -520,6 +522,42 @@
     "Edit the material into something that can travel (an exhibition, a photobook, an online publication or a database), stating plainly which parts were seen on site and which are inference"
    ],
    "fit": "Environmental and landscape change, erased and relocated villages, sites of injustice, urban objects (street trees, signs, shops that have gone); it suits makers who want to turn long duration into a method, and students from senior-high level up. Settle safety and permits first, and warn against stepping past what you can verify."
+  }
+ },
+ {
+  "id": "rite",
+  "cases": [
+   "k48",
+   "k50",
+   "k105",
+   "k107",
+   "k108"
+  ],
+  "zh": {
+   "n": "從祭儀出發：轉化成自己的創作",
+   "def": "從社區仍在進行的祭典或生命禮俗（遶境、元宵、成年禮）出發，先弄懂它的意義，再設計讓人參與的入口，或轉成參與者自己的作品。這不是教人模仿或重演祭儀，祭儀本身仍由原來的社群主持。",
+   "how": [
+    "先找社區已經在辦的祭典或禮俗，不從零發明活動",
+    "訪問主事者：為什麼辦、誰能參加、哪些不能拍、不能學、不能外傳",
+    "找出它回應的人生或社區問題，例如成年禮問的是「長大是什麼」",
+    "設計動手或用身體參與的入口，例如雕燈、穿自己畫的衣服踩街、學一段步伐",
+    "請參與者用自己的經驗創作，並寫清楚哪些是傳統、哪些是自己的轉化",
+    "一起討論界線：這樣做是讓更多人走進祭典，還是把信仰變成消費？"
+   ],
+   "fit": "歲時節慶、成年禮、廟會與社區課程。原住民族與平埔族群的祭儀要另外看待：拍攝、學習或轉化前，先徵得部落或社群同意；族人復振自己的文化（例如 K114、K148、K158）由族人主導，不適合外人照搬，因此不列為本卡的示範案例。為了議題而新創祭典的做法，可延伸參考 K124 美濃黃蝶祭。「訪問主事者」和「寫清楚哪些是傳統」這兩項，是平台依倫理考量加上的建議，不是案例的直接記載。"
+  },
+  "en": {
+   "n": "Starting from ritual: turning it into work of one's own",
+   "def": "Begin with a festival or rite of passage the community still holds (a procession, the Lantern Festival, a coming-of-age rite), understand what it means, then design a way in for participants or let them turn it into work of their own. This is not about imitating or re-enacting a ritual; the ritual itself stays in the hands of the community that holds it.",
+   "how": [
+    "Look first for a festival or custom the community already holds, rather than inventing an event from zero",
+    "Talk to those in charge: why it is held, who may join, and what may not be filmed, learned or passed on",
+    "Find the question about life or community that it answers; a coming-of-age rite, for example, asks what growing up means",
+    "Design a hands-on or bodily way in, such as carving lanterns, parading in self-painted clothes or learning a set of steps",
+    "Invite participants to create from their own experience, stating plainly which parts are tradition and which are their own transformation",
+    "Discuss the boundary together: does this bring more people into the festival, or turn faith into consumption?"
+   ],
+   "fit": "Seasonal festivals, coming-of-age rites, temple fairs and community courses. Rituals of Indigenous and Plains Indigenous peoples need separate care: obtain the consent of the community before filming, learning or transforming them. Work in which a people revives its own culture (such as K114, K148 and K158) is led by its own members and is not for outsiders to copy, so it is not listed as an example here. For a festival newly created around an issue, see K124, the Meinong Yellow Butterfly Festival. Talking to those in charge and stating plainly which parts are tradition are the platform's own suggestions on ethical grounds, not something recorded in the cases."
   }
  }
 ]

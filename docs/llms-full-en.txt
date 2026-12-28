@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-27
-- Contents: 158 cases, 96 terms, 13 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-28
+- Contents: 159 cases, 99 terms, 14 teaching methods
 
 ---
 
-# Cases (158)
+# Cases (159)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -1764,6 +1764,7 @@ Translating a local coming-of-age rite into a contemporary one through youth the
 ### Techniques
 - Use oral history and teenagers' own life experience as material to collectively devise an original play.
 - Translate a local coming-of-age rite ('doing sixteen') into a contemporary rite through youth theatre.
+- Select senior-high students, train them over half a year in three stages, then devise a play together and perform it to a paying audience.
 
 ### Verification note
 Confirmed: Tainan Cultural Center (official), the Central News Agency and atanews corroborate the 2024 10th-anniversary edition 'Building Dreams', the dates, the 10th play 'O', the 50 students and the first inclusion of visual art.
@@ -5590,7 +5591,46 @@ Newly recorded, further verification pending. Two independent sources so far (Co
 
 ---
 
-# Glossary (96)
+## K160 Cikasuan (Qijiaochuan) Battle Process Drama Camp
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k160.html
+- Status: Verified
+- Place and year: Shoufeng Township, Hualien County: Shoufeng Elementary School (2025); Xikou Elementary School and the Xikou community (2026), 23–25 July 2025; 5–7 August 2026
+- Team / organiser: Led by Su Ching-yuan (assistant professor, Department of Theatre Arts, Taipei National University of the Arts); a collaboration of the National Museum of Prehistory, TNUA and Yuecuifang. Shanxia Base and young Cikasuan descendants took part in 2025; in 2026 the Xikou community, Xikou Elementary School, a Taiwanese health association and others joined as co-organisers
+
+### Summary
+The Cikasuan battle took place in 1908–1909. The Cikasuan people took up arms against Japanese colonial oppression; after the military put them down they were forced to leave, and their old land became a Japanese settler village. Descendants now live in many places, and people from the Xikou and Shanxia communities in Shoufeng, Hualien, take part in this project.
+
+The camp uses “process drama”, which has no fixed script, to bring children into this history. At the first camp, at Shoufeng Elementary in 2025, 20 children aged 7 to 12 first built a village together and painted flags for their families. They then went through a conflict over forced labour, the destruction of the village and hiding from Japanese troops, making choices in role. Chen De-xiu (Kacaw), a young man from the Shanxia community, played the chief; Hu Zheng-gui (Halo) joined the discussion; and Yang Zi-ting, from Xikou, was a group leader.
+
+The second camp, in 2026, moved to the Xikou community and Xikou Elementary. Cikasuan descendants played key roles, and students from TNUA’s Indigenous programme, an art therapy practitioner from Japan and special-education students joined. A 12-minute film of the process was shared that October at the fourth Cikasuan forum, organised by the community.
+
+### What the sources say
+In the 2026 film’s description, Su Ching-yuan writes that the aim is to experience history, not to re-enact it: the camp does not rush to a single answer, but enters the situations and choices of historical people from a safe symbolic distance. In a Facebook post he calls himself an unfamiliar outsider and thanks the community for teaching him and leading alongside him. He also says the approach is very hard to replicate and that he is not sure it helps other community members.
+
+### Takeaways for teaching
+What can be borrowed is the order “build first, then lose”: children build the village and paint their family flags with their own hands before they face its destruction, so history is no longer only an event in a textbook. A caution: this touches collective trauma and should not simply be copied. The camp was led by a teacher trained in drama therapy, with community members taking part, after visits to the sites and listening to elders. The leader himself says it is hard to replicate, and one TNUA student asked in her reflection who is responsible when pain is shown to outsiders again and again.
+
+### Techniques
+- Before the camp, visit the battle sites, make traditional objects, and listen to elders’ oral history and old songs; only then design the dramatic situations.
+- Have children build the village, paint family flags and live its daily life together before entering the episode in which it is torn down.
+- Give no script: participants enter the historical situation in role and make their own choices in the conflict.
+- Invite descendants to play key roles such as the chief and to join the discussion, so that their perspective helps lead the process.
+
+### Verification note
+Verified by the user’s manual review on 27 December 2026, not by independent corroboration: there is only one independent outlet (TITV News, three reports: one for each camp and one on the forum). The museum’s release and newsletter and the leader’s film and post are first-party; they agree with the reports but do not count as independent. The exact 2026 dates and co-organisers appear only in the film’s description.
+
+### Sources (original titles and links)
+- 原視新聞網〈Cikasuan戲劇營 引領部落孩童深刻感受歷史〉（2025-08-06）：第一屆、走訪遺址、耆老口述、陳德修與胡政桂受訪: https://news.ipcf.org.tw/175553
+- 原視新聞網〈溪口部落戲劇營 學童演繹七腳川戰役歷史〉（2026-08-13）：第二屆；與上一篇同一家媒體，合計為一個獨立來源: https://news.ipcf.org.tw/208391
+- 原視新聞網〈第四屆七腳川論談吉安登場 聚焦傳承挑戰〉（2026-10-05）：論談結合戲劇營成果；同一家媒體，不增加獨立來源: https://news.ipcf.org.tw/212398
+- 國立臺灣史前文化博物館新聞稿〈史前館攜手北藝大、七腳川裔青年共辦「七腳川歷史戲劇營」〉（2025-07-28；主辦單位，不計獨立來源）：日期、地點、20 位學童、營隊內容: https://www.nmp.gov.tw/news_content.aspx?n=2137&sms=11572&s=241175
+- 臺灣史前文化雲電子報〈記2025七腳川戲劇營心得（1）〉（林頌恩編；主辦單位，不計獨立來源）：參與學生的反思、內本鹿戲劇營的前身: https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=345&nid=1283
+- YouTube〈2026 溪口國小 七腳川戰役 過程戲劇營隊〉（蘇慶元頻道，徐筠婷攝影剪輯；第一方）：2026 年日期、地點與共同推動單位: https://www.youtube.com/watch?v=Di18YzVu440
+- 蘇慶元臉書貼文（2026-10-05；第一方）：族人共同帶領、可複製性低、七腳川論談分享: https://www.facebook.com/share/p/196hyLVdrk/
+
+---
+
+# Glossary (99)
 
 ## Term: Issue-based art (議題本位藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html
@@ -5847,7 +5887,7 @@ The report also describes long-standing stigma, with residents sometimes relucta
 
 ## Term: Homeless people / street people (無家者／遊民)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/homeless.html
-- Related cases: K65, K63
+- Related cases: K65, K63, K123, K141
 
 People sleeping rough or without stable housing. Current law mostly uses the word youmin (vagrants); civil-society groups campaign to rename them wujiazhe (homeless people), a wider term. Taiwan still has no dedicated law defining the group.
 
@@ -5855,9 +5895,27 @@ On terminology, CNA (2024-01-20) notes that homeless person (wujiazhe), street f
 
 Per Yam News (2026-06-17), Wang Jin-wei of Homeless Taiwan outlined a draft Homeless Rights Act under discussion that would widen homeless to five groups: people sleeping on the street or in public places; people living in places unfit for habitation; people housed in shelters; people who will be forced to leave within 14 days with no alternative; and people forced to flee domestic or other violence with no alternative — also covering the housing-insecure who long depend on friends or relatives or move constantly. The report stresses the causes are not merely individual: abused women’s hidden homelessness, rental-market discrimination, uneven shelter resources between cities and counties, and long social-housing waits. Huang Ke-xian (NTU sociology) argues Taiwan has long treated homelessness as a welfare problem rather than a housing one.
 
-Among the platform’s cases, Poor People’s Taipei (K65), run by the Poverty Solidarity alliance since 2017, lets homeless people and others with experience of poverty speak of their own Taipei as creators; A Wanhua Walk for Ordinary People (K63) includes Homeless Taiwan’s cardboard-box creations.
+Among the platform’s cases, Poor People’s Taipei (K65), run by the Poverty Solidarity alliance since 2017, lets homeless people and others with experience of poverty speak of their own Taipei as creators; A Wanhua Walk for Ordinary People (K63) includes Homeless Taiwan’s cardboard-box creations. The 2024 preview exhibition in the same series (K123) also shows work by people with experience of poverty, and Ho Ching-tai’s Shadowed Life (K141) portrays people living on the streets of Taipei in the late 1980s.
 
 A caveat: Taiwan still has no dedicated law defining homeless; the five-group draft above is at the advocacy stage (the two-covenants review once asked the government to pass a dedicated act within a year). Official counts of registered vagrants from the Ministry of Health and Welfare or the counties were not obtained from a readable official page this time, and are not included.
+
+---
+
+## Term: Poverty (貧窮)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/poverty.html
+- Related cases: K65, K123, K141
+
+Having too few resources to meet basic needs, or to reach the standard of living expected in one's society. The legal category of "low-income household" is only one way of defining it.
+
+There is no single definition. Leu Chao-hsien (1999) distinguishes two: basic needs that are not met, and a socially expected standard of living that is not reached. He argues that Taiwan's threshold should be set at the latter. Chen Ke-mei, Leu Chao-hsien and Wang Te-mu (2016) add that income alone is not enough, because people with low incomes and people who are actually deprived are not entirely the same group; they measure poverty across education, medical care, environment, health and living standards.
+
+In law, the Public Assistance Act sets the minimum living cost at 60% of the local median disposable income per person. A household is listed as low-income only if its average monthly income per person is at or below that line and its assets are within the limit. For 2027 the minimum is NT$16,298 in Taiwan Province and NT$21,399 in Taipei.
+
+The number of people listed is not the number of people in poverty. Li Shu Jung (2022) of Soochow University describes unusually strict screening: family members are counted according to the Civil Code, households above the asset limit do not qualify, and people able to work but without a job are assigned an income. Yeh Chung-yang (2026) cites a survey analysis estimating that about 9.38% of the population had incomes below the minimum living cost, while only 1.12% were listed as low-income. There are other views: the same article reports James Hsueh's argument that a relative poverty line is a statistical tool for measuring income distribution and cannot be treated directly as eligibility for aid. Reform of the Act is still under discussion.
+
+The platform's cases take different approaches. Poor People's Taipei (K65) and its 2024 pre-exhibition (K123) let people with experience of poverty tell their own stories as creators, while Ho Ching-tai's Shadowed Life (K141) is a photographer's portrait of people living on the streets of Taipei in the late 1980s. When reading such work, it is worth asking who is speaking and who is being looked at.
+
+A caveat: the platform read only the abstract of Leu (1999), and extracted key points of the other papers. "Poverty" is not one of the platform's issue categories; related cases are mostly tagged "Labor & human rights" or "Social housing & dwelling".
 
 ---
 
@@ -5883,7 +5941,7 @@ The Veterans Affairs Council's 2020 administrative plan divides services for vet
 
 On identity, a research report by Liao Yuan-hao at National Chengchi University approaches it through law; its abstract says veterans from China went through changing identities, from "temporary residents to rooted settlers" and "from outsiders to nationals", and the English abstract notes that some felt treated like aliens amid localization and de-sinicization. Only the abstract was read; the report body could not be confirmed.
 
-Platform note: "rongmin" here is an editorial term without a quoted legal definition; the platform also does not treat it as a single issue but as a group, with related cases tagged under the issue "Identity & historical memory," such as Yijia Art Museum.
+Platform note: "rongmin" here is an editorial term without a quoted legal definition; the platform also does not treat it as a single issue but as a group, with related cases tagged under the issue "Military villages & frontline memory," such as Yijia Art Museum.
 
 ---
 
@@ -6015,13 +6073,13 @@ Limitation: the platform has not obtained a unified official definition of cultu
 
 ## Term: Romantic Route 3 (浪漫台三線)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/romantic-route3.html
-- Related cases: K22
+- Related cases: K22, K85
 
 A programme begun in 2017 for infrastructure and cultural activities in Hakka areas, which also runs the Romantic Route 3 Art Festival.
 
 A 2023 Executive Yuan press release says that after taking office President Tsai Ing-wen launched the "Romantic Route 3 programme" in 2017 with NT$2 billion over four years; it built infrastructure in "Route 3, the Liudui area, Route 9 and other areas," followed by the "Hakka Village 369 Happiness programme" (NT$2.5 billion budgeted in 2020). The policy goal is to promote Hakka cultural activities with new concepts and redefine Hakka tradition. The same release says that year's art festival ran from June 24 to August 27, 2023, using land art and Hakka food to drive Hakka-village tourism and local revitalisation.
 
-Among the platform's cases, the Romantic Route 3 Art Festival (K22) is part of this programme. The Executive Yuan release is the only source so far; it does not describe the extent of Route 3 itself or the counties it covers, and the platform does not add that.
+Among the platform's cases, the Romantic Route 3 Art Festival (K22) and its second edition in 2023 (K85) are part of this programme. The Executive Yuan release is the only source so far; it does not describe the extent of Route 3 itself or the counties it covers, and the platform does not add that.
 
 ---
 
@@ -6087,11 +6145,15 @@ It is often used alongside "arts education" but the scope differs: the policy sp
 
 ## Term: Indigenous peoples (including tribes/communities) (原住民族（含部落）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/indigenous.html
-- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125, K144, K145, K148, K158
+- Related cases: K114, K91, K09, K19, K27, K35, K36, K42, K34, K55, K57, K59, K61, K77, K109, K118, K119, K125, K144, K145, K148, K158, K160
 
 A legal term defined by Taiwan's Indigenous Peoples Basic Law; the platform's "Indigenous culture" issue marks related cases.
 
-Article 2 of the Indigenous Peoples Basic Law defines Indigenous peoples as traditional peoples existing in Taiwan within the state's jurisdiction, listing the Amis, Atayal, Paiwan, Bunun, Puyuma, Rukai, Tsou, Saisiyat, Yami, Thao, Kavalan, Truku and others recognised by the Executive Yuan; a "tribe" is a group of Indigenous people living together by traditional norms in an Indigenous area and approved by the central authority. The text read is a version reproduced by the Taipei City legal database, showing a last amendment of 20 June 2018; check the current text on the national database, as the platform did not compare for later changes.
+Article 2 of the Indigenous Peoples Basic Law defines Indigenous peoples as traditional peoples existing in Taiwan within the state's jurisdiction, listing the Amis, Atayal, Paiwan, Bunun, Puyuma, Rukai, Tsou, Saisiyat, Yami, Thao, Kavalan, Truku and others recognised by the Executive Yuan; a "tribe" is a group of Indigenous people living together by traditional norms in an Indigenous area and approved by the central authority. The names above are those written in the article; other peoples are added when the Executive Yuan recognises them. The text read is a version reproduced by the Taipei City legal database, showing a last amendment of 20 June 2018; check the current text on the national database, as the platform did not compare for later changes.
+
+The Pingpu Indigenous Peoples Status Act, promulgated and in force from 23 October 2025, set up a process for recognising peoples and registering individual status for Austronesian peoples of Taiwan outside the existing "mountain" and "plains" categories. On 30 July 2026 the Executive Yuan recognised the Siraya, the first Pingpu people to complete the process, and called them Taiwan's 17th Indigenous people. It said the same day that eight more had applied: the Kaxabu, Pazeh, Taokas, Taivoan, Papora, Makatao, Babuza and Ketagalan.
+
+Recognition does not bring identical rights at once. The Council of Indigenous Peoples says Pingpu Indigenous people can immediately use provisions of laws such as the Indigenous Languages Development Act and the Cultural Heritage Preservation Act, while political participation, welfare, health care and education need separate legislation within three years. The Taivoan, who appear in the platform's cases (K148, K158), were still applicants in July 2026.
 
 The platform's "Indigenous culture" issue tag follows whether a source discusses Indigenous culture, language, land or participation; it is not a determination of legal status. Names of peoples and tribes follow each source.
 
@@ -6113,13 +6175,31 @@ Article 2 of the Hakka Basic Act defines a Hakka person as one "with Hakka blood
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/austronesian.html
 - Related cases: K36
 
-A linguistic grouping to which Taiwan's Indigenous peoples are said to belong; the platform has only a brief explanation, no in-depth scholarly source.
+A linguistic grouping. Taiwan's Indigenous peoples all belong to it but are only one part of it; Taiwan is its northernmost extent and is thought to be a possible early point of dispersal, which is still debated.
 
-A Taipei City Government radio page says Taiwan's Indigenous peoples were settled before Han migration in the 17th century, belong to the Austronesian peoples; mainland groups speak Formosan languages of the Austronesian family, while the Tao of Orchid Island speak a Batanic language of the Malayo-Polynesian branch. The page gives no author, programme name or date, so it is supporting information only.
+Austronesian is one of the most widely spread language families in the world, reaching from Taiwan in the north to New Zealand in the south, and from Madagascar in the west to Easter Island in the east, with close to 400 million speakers (380 million in a 2016 National Geographic report). According to the Council of Indigenous Peoples and Academia Sinica, the languages share an origin about 5,000 years ago and diverged as people moved south. Taiwan officially recognised 16 Indigenous peoples until the Executive Yuan recognised the Siraya on 30 July 2026, making 17; other Pingpu peoples have applied (see the "Indigenous peoples" entry).
 
-Scholars debate Austronesian origins and dispersal, e.g. Academia Sinica researchers on Neolithic interaction across the Taiwan Strait. The platform read only titles and bibliographic details, so it relays no scholarly conclusions.
+Taiwan holds a special place in the family. In a 2023 Academia Sinica interview, linguist Chang Yung-li explains that nine of the ten main branches are found in Taiwan (citing Blust 1999). This supports the "Out of Taiwan" view that the island may have been an early homeland or centre of diversification, with people moving outward some 4,000 to 5,000 years ago. The view is a hypothesis, not a settled conclusion: genetic research reported by National Geographic in 2016 (the Richards team in the UK) questioned it, and anthropologist Hsu Mu-tsu has noted that the homeland theory has become politically charged in Taiwan.
 
-Among cases, the Pan-Nan-Dao art festival (K36) touches this theme; follow the case source and curators for their claims.
+Taiwan's Indigenous peoples are only one part of the Austronesian world, which also includes many peoples of the Philippines, Indonesia, Malaysia, Madagascar and the Pacific islands. The National Museum of Natural Science's permanent exhibition on Taiwan's Austronesian culture links Taiwan with Oceania.
+
+Among the platform's cases, the Pan-Austronesian Art Festival (K36) takes Austronesian and Taiwan Indigenous cultures as its theme; follow the case source and the curators for specific claims.
+
+---
+
+## Term: Pingpu peoples (平埔族群)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/pingpu.html
+- Related cases: K148, K158
+
+An umbrella term for several Austronesian peoples who lived on the plains of western, northern and north-eastern Taiwan in earlier times; not a single people.
+
+The people themselves did not choose the name "Pingpu" (plains) peoples: it is a classification made by outside rulers and researchers. Under Qing rule, plains residents brought under administration and made to pay taxes and labour were called "cooked" or "plains" barbarians, a derogatory official term of the time. In the late 19th century the Japanese scholar Ino Kanori divided them into ten peoples. Later researchers mostly keep his framework with revisions; some group several of the ten as the Hoanya, and some regard the Makatao as a branch of the Siraya.
+
+Official status changed with the classification. Chan Su-chuan (2012) traces how household surveys under Japanese rule used the "cooked barbarian" category, while the 1935 census listed "Pingpu". In 1954 the Taiwan Provincial Government held that Pingpu people living on the plains should be treated as ordinary plains residents, which she sees as the moment they were removed from official Indigenous status.
+
+The Pingpu Indigenous Peoples Status Act of 2025 set up a recognition process. The Siraya were the first to be recognised, on 30 July 2026, and eight more peoples have applied. For the current legal position see the "Indigenous peoples" entry.
+
+Among the platform's cases, the Daman Dance Troupe (K148) and the TAKAO Fengchao Taivoan Culture Festival (K158) both show Taivoan people reviving their songs, rites and language. Both cases concern one people and cannot stand for all Pingpu peoples. For names and classifications, follow the people themselves and each case source.
 
 ---
 
@@ -6173,13 +6253,15 @@ Among the platform’s cases, Ren Theatre’s Fangyuan community theatre (K41) u
 
 ## Term: Village relocation (遷村)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/relocation.html
-- Related cases: K115, K03, K04, K07, K12, K152, K153, K156
+- Related cases: K115, K03, K04, K07, K12, K152, K153, K156, K137
 
 Residents of a whole settlement move together to another place because of development or policy.
 
 Take Dalinpu in Kaohsiung. According to CNA in August 2026, the relocation and resettlement plan was negotiated by the Ministry of Economic Affairs and the Kaohsiung city government and approved by the Executive Yuan. Briefings on negotiated land purchase began in April 2026; by the end of July more than 2,500 owners had signed consent forms; public works at the resettlement site began first, with lottery allocation and compensation payments expected to start in 2027.
 
 The general definition of relocation here is an editorial summary. The Dalinpu cases all touch this process, including Big Nose Youth's silkscreen workshop and the Good Times podcast. The report does not state why the relocation is happening.
+
+Another group of cases concerns Hongmaogang in Kaohsiung, where harbour expansion and industrialisation brought a long building ban and wait for relocation; Yang Shun-fa (K137) and Chen Po-I (K153) both documented the process in photographs.
 
 ---
 
@@ -6199,9 +6281,11 @@ The platform's "urban development" issue tag is broader than urban renewal and a
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/new-immigrants.html
 - Related cases: K117, K05
 
-People who have settled in Taiwan through marriage or migration, such as foreign and mainland-Chinese spouses; their children are called the second generation.
+People who have settled in Taiwan. The term used to mean mainly foreign and mainland-Chinese spouses; the New Immigrants Basic Act of 2024 widens it to professional and skilled migrants, but its effective date has not been announced.
 
-The National Immigration Agency's Zhanxin Plan document covers new immigrants and their second-generation children, and says new immigrants number over 510,000 and their children over 360,000 (2016 data; no reference date given). It does not clearly define "new immigrants," but from its content the group includes foreign and mainland-Chinese spouses.
+The New Immigrants Basic Act, promulgated on 12 August 2024, gives a statutory definition in Article 2. Besides foreign nationals, stateless persons, and people from mainland China, Hong Kong and Macau who are married to nationals with household registration and permitted to reside in Taiwan, it covers qualifying foreign professionals, permanent residents and naturalised persons. The National Immigration Agency explains that the scope goes beyond marriage migrants to professional and skilled migrants, and that their children are also protected.
+
+The Executive Yuan is to set the date the Act takes effect. When the platform checked the national law database in December 2026, it was still marked as not yet in force. Everyday usage, agency statistics and the legal definition may therefore cover different groups, so check who is being counted before quoting a figure. The agency's 2016 Zhanxin Plan, for example, gives over 510,000 new immigrants and over 360,000 children; those are old figures and the document states no definition.
 
 In the platform's cases new immigrants often appear with migrant workers, as in the Jalan-Jalan special exhibition and the picture-book course for new immigrants and migrant workers.
 
@@ -6213,7 +6297,9 @@ In the platform's cases new immigrants often appear with migrant workers, as in 
 
 Foreign workers who come to Taiwan for industrial or caregiving work; official statistics split them into industrial and social-welfare categories.
 
-The Ministry of Labor splits foreign workers into industrial and social-welfare migrant workers. At the end of 2020 the total was about 709,000: 457,000 industrial and 252,000 social-welfare; by nationality, Indonesians were the largest group (263,000), followed by Vietnamese (237,000). These are 2020 figures, and the situation today differs.
+The Ministry of Labor splits migrant workers into industrial and social-welfare categories. At the end of October 2026 there were about 926,000 in Taiwan: 831,191 with valid employment permits and about 95,000 whose permits were no longer valid. Of those with valid permits, 589,391 were in industry and 241,800 in social welfare; Indonesians were the largest nationality, at 318,554. These figures come from media reports of the ministry's monthly statistics; the platform could not read the original tables.
+
+When comparing years, check whether people without valid permits are counted. The ministry's total of 709,000 for the end of 2020 includes them, according to its own note, so it should be compared with the 926,000 of 2026, not the 831,000.
 
 The platform has several cases with migrant workers as participants, such as Sundays Unseen (the migrant photography award) and Symbiotic Window Poem (Taoyuan's rear station).
 
@@ -6221,13 +6307,13 @@ The platform has several cases with migrant workers as participants, such as Sun
 
 ## Term: Local memory (地方記憶)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/local-memory.html
-- Related cases: K92, K93, K85, K82, K10, K08, K02, K12, K37, K03, K34, K53, K54, K59, K01, K04, K07, K11, K13, K18, K19, K20, K22, K23, K24, K26, K29, K30, K31, K32, K33, K35, K41, K43, K44, K45, K46, K47, K48, K49, K50, K56, K60, K61, K62, K63, K78, K66, K68, K67, K71, K72, K73, K80, K81, K83, K84, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K104, K105, K106, K107, K108, K109, K110, K111, K112, K113, K117, K128, K129, K120, K122, K124, K125, K137, K146, K149, K150, K151, K152, K153, K156
+- Related cases: K93, K82, K10, K08, K02, K12, K03, K59, K01, K04, K11, K19, K24, K26, K29, K30, K31, K33, K35, K44, K45, K46, K49, K61, K62, K63, K78, K66, K67, K71, K73, K80, K94, K96, K97, K102, K107, K108, K109, K128, K129, K120, K137, K146, K149, K150, K151, K152, K153, K156
 
 Residents' shared recollections of a place: its scenes, stories and ways of life.
 
 Local memory means residents' shared recollections of where they live, including the look of old streets, vanished buildings, habits and stories. Many projects start by collecting or recreating these memories, such as Gangshan residents making memory boxes and the Street Museum asking elders to collect recollections.
 
-This is the platform's most commonly used issue tag. It is an editorial term with no single scholarly source; common methods include oral history and fieldwork.
+The platform applies this tag only when a case is mainly about collecting, preserving or retelling a place's past; simply taking place there, working with residents or using local materials does not count. It is an editorial term with no single scholarly source; common methods include oral history and fieldwork.
 
 ---
 
@@ -6284,7 +6370,7 @@ For this platform, NCAF matters as the sampling frame of Lu Pei-yi's study 'Turn
 
 ## Term: Transitional justice (轉型正義)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/transitional-justice.html
-- Related cases: K126, K79, K64
+- Related cases: K126, K79, K64, K130, K131, K134, K138, K142
 
 The authoritarian period runs from 15 Aug 1945 to 6 Nov 1992; transitional justice is the post-democratization work of redressing the state’s past large-scale human-rights violations. See the White Terror and 228 Incident entries for the persecution itself.
 
@@ -6300,15 +6386,15 @@ A caveat: the dates of the authoritarian period and the agency responsibilities 
 
 ## Term: White Terror (白色恐怖)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/white-terror.html
-- Related cases: K64
+- Related cases: K64, K79, K126, K130, K132, K133, K134, K135, K138, K142
 
 White Terror is the common name for the political persecution of the authoritarian period (15 Aug 1945 - 6 Nov 1992) - the arrest, military trial, imprisonment and execution of political prisoners and dissidents accused of sedition or spying; it is the platform's shorthand, not a legal term.
 
-White Terror refers to the large-scale arrest, military trial, imprisonment and execution of political prisoners and dissidents, accused of sedition or of being communist spies, by the state during the authoritarian period; it spans the same period (15 Aug 1945 - 6 Nov 1992) as the authoritarian period in the 'transitional justice' entry. It is the platform's shorthand, not a formal legal term.
+White Terror refers to the large-scale arrest, military trial, imprisonment and execution of political prisoners and dissidents, accused of sedition or of being communist spies, by the state during the authoritarian period; it took place within the authoritarian period (15 Aug 1945 - 6 Nov 1992) described in the 'transitional justice' entry. Those dates are the statutory limits of authoritarian rule, not the start and end of the White Terror itself, which this entry does not define. It is the platform's shorthand, not a formal legal term.
 
 The National Human Rights Museum (under the Ministry of Culture, est. 2018) runs the Jing-Mei White Terror Memorial Park (Xindian, New Taipei - once the most concentrated site of interrogation, trial, detention and execution) and the Green Island White Terror Memorial Park; both are 'sites of injustice' under the Act on Promoting Transitional Justice. The museum also invites artists, schools and communities to create, exhibit and lead walking tours around sites of injustice and victims' belongings, turning this difficult history into contemporary human-rights education.
 
-Among the platform's cases, Memory on the Margins - the TNUA special exhibition at the 2020 Green Island Human Rights Art Festival (K64) - is a collaboration between TNUA and the National Human Rights Museum, in which students first learn the White Terror context through a memory-politics-and-artistic-intervention course, then create on-site at the Green Island memorial park. White Terror and the 228 Incident are both core objects of Taiwan's transitional-justice work; for the institutions and the division of labour among agencies, see the 'transitional justice' entry.
+Among the platform's cases, Memory on the Margins - the TNUA special exhibition at the 2020 Green Island Human Rights Art Festival (K64) - is a collaboration between TNUA and the National Human Rights Museum, in which students first learn the White Terror context through a memory-politics-and-artistic-intervention course, then create on-site at the Green Island memorial park. Other cases work differently: Ming-bai-ge (K130) turns archives and last letters into songs and performs them in the towns where cases happened; White Noise (K133) and The White Storyteller (K135) use theatre; Ho Ching-tai's The File of White Terror (K142) photographs political victims. White Terror and the 228 Incident are both core objects of Taiwan's transitional-justice work; for the institutions and the division of labour among agencies, see the 'transitional justice' entry.
 
 A caveat: this entry is the platform's summary of the general account given by the National Human Rights Museum and Executive Yuan official pages; for the legal basis of individual sentences, victim numbers and historical detail, please refer to court judgments, political archives and specialist research.
 
@@ -6316,6 +6402,7 @@ A caveat: this entry is the platform's summary of the general account given by t
 
 ## Term: The 228 Incident (二二八事件)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/228-incident.html
+- Related cases: K131, K126
 
 A 1947 clash between the public and the authorities, and the ensuing crackdown, set off by a cigarette-seizure dispute and spreading rapidly across Taiwan; a major historical trauma of post-war Taiwan and a key starting point for the later White Terror and transitional justice.
 
@@ -6323,7 +6410,7 @@ Per the Memorial Foundation of 228, on 27 February 1947 Monopoly Bureau agents s
 
 The 228 Incident is seen as one of post-war Taiwan's gravest historical traumas and was long a political taboo; redress efforts grew among civil society around the lifting of martial law in 1987. In 1995 the government enacted the Act on the Handling and Compensation of the 228 Incident (renamed in 2007), and the Executive Yuan established the Memorial Foundation of 228 to handle compensation and truth investigation; 28 February was designated a national Peace Memorial Day, and successive presidents have apologized to victims and families on behalf of the state. Related political archives are held and progressively declassified and digitized by the National Archives Administration (NDC), Academia Historica and others.
 
-The 228 Incident and the White Terror that followed are both core objects of Taiwan's transitional-justice work. The platform lists it alongside 'White Terror' and 'transitional justice' as issue-and-social-context terms, mapped to the platform issue category 'Identity & historical memory'; art, exhibitions and theatre on this subject are things the platform keeps seeking out and collecting.
+The 228 Incident and the White Terror that followed are both core objects of Taiwan's transitional-justice work. The platform lists it alongside 'White Terror' and 'transitional justice' as issue-and-social-context terms, mapped to the platform issue category 'Authoritarian history & transitional justice'; among the platform's cases, the Gongsheng 228 Music Festival (K131), started in 2013 by young people born after martial law, is held in Taipei every 28 February; the On the Road to Freedom Art Festival in Taichung (K126) usually runs between 28 February and Freedom of Expression Day in April, and centres on the White Terror and freedom of speech.
 
 A caveat: this entry is the platform's summary of the general account given by the Memorial Foundation of 228 and other official sources; casualty figures, the sequence of events in different places and the attribution of responsibility are still debated by scholars, so for detailed facts and figures please refer to the foundation, the National Archives Administration, Academia Historica and specialist research.
 
@@ -6331,13 +6418,13 @@ A caveat: this entry is the platform's summary of the general account given by t
 
 ## Term: Battlefield (military) administration (戰地政務)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/battlefield-admin.html
-- Related cases: K46
+- Related cases: K46, K96
 
 The military-rule system imposed on Kinmen and Matsu during the Cold War, under which the military ran civil administration; lifted in 1992.
 
 According to The News Lens, Kinmen entered the battlefield-administration system in 1956, and military rule over Kinmen and Matsu was lifted on 7 November 1992; during the controlled period ordinary people could hardly travel freely to the islands, and entry controls were abolished only after the 1994 amendment of the relevant act.
 
-Under battlefield administration the military ran local civil affairs and residents' lives were considerably restricted. The general definition here is the platform's summary, not quoted from statute. Matsu International Art Island (K46) is a case of reopening once-sealed strongpoints, bunkers and bomb shelters as spaces for creation after military rule ended, addressing everyday memory hidden during that period.
+Under battlefield administration the military ran local civil affairs and residents' lives were considerably restricted. The general definition here is the platform's summary, not quoted from statute. Matsu International Art Island (K46) is a case of reopening once-sealed strongpoints, bunkers and bomb shelters as spaces for creation after military rule ended, addressing everyday memory hidden during that period. The second edition in 2023 (K96) opened a secret power station on Beigan to the public for the first time, using light, sound and image to recall Matsu as a front line.
 
 ---
 
@@ -6377,15 +6464,31 @@ Among the platform's cases, Daxi Daxi (K48) centres on the birthday procession o
 
 ---
 
+## Term: Deity procession (遶境)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/deity-procession.html
+- Related cases: K48, K62, K107, K108
+
+A rite in which worshippers carry a deity in a palanquin around the area under its protection to pray for local peace; also called a tour of inspection.
+
+The Ministry of the Interior's religion database explains that the "territory" (jing) is not quite the same as an administrative district. It is an area formed as residents lived together and built and worshipped at a shared temple. A procession usually has a vanguard that leads the way, performing troupes that add excitement, and the main deity's group centred on the palanquin.
+
+Anthropologist Lin Mei-rong (1988) lists such tours among the shared activities of a "ritual sphere" (jisiquan). Membership there follows residence, and residents have a duty to take part; a "belief sphere" (xinyangquan) centres on one deity, is joined voluntarily and usually extends beyond a township. The distinction helps explain "resident participation" in processions: some people take part because they live there, not because they signed up.
+
+Ways of taking part are changing. Sociologist Chi Wei-hsian (2018), writing about Tainan's old city, notes that temple-affiliated amateur troupes declined from the 1970s and 1980s and some became professional. Temples can now hire different troupes, and the style of a procession reflects more of the organisers' taste. This is a study of Tainan and should not simply be applied elsewhere.
+
+Among the platform's cases, Daxi Daxi (K48) centres on the procession for Lord Guan's birthday at Puji Temple. The three editions of the Luzhunan Haocaitou Arts Festival in Miaoli (K62, K107, K108) hold a Lantern Festival procession with radish lanterns, a looser use of the term than a deity touring its territory. A procession also differs from a pilgrimage (jinxiang), which means travelling to worship at an ancestral or other temple, though the two are often combined or confused in everyday speech.
+
+---
+
 ## Term: Coming-of-age at sixteen (做十六歲)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/coming-of-age.html
-- Related cases: K50
+- Related cases: K50, K105
 
 Tainan's distinctive coming-of-age rite: at sixteen, youths give thanks to the Seven Goddesses, marking adulthood.
 
 Per CNA, 'doing sixteen' is a coming-of-age rite distinctive to the old city of Tainan, handed down from the Qing-era Wutiaogang port district: child workers there earned half an adult's wage and could draw a full wage only at sixteen, so families would hold a banquet for the foreman and relatives. At the rite sixteen-year-olds give thanks to the Seven Goddesses (Qiniangma); the main temples are Kailong Temple and Linshui Furen Temple, with the rite mostly held at Kailong Temple, and the city government later grew it into a city-wide event.
 
-In the platform's cases, the Sixteen Coming-of-Age Youth Arts Festival (K50) turns this local rite into an annual summer youth arts festival and collective-creation theatre. This entry follows CNA.
+In the platform's cases, the Sixteen Coming-of-Age Youth Arts Festival (K50) turns this local rite into an annual summer youth arts festival and collective-creation theatre; the 11th edition in 2025 (K105) continues the approach. This entry follows CNA.
 
 ---
 
@@ -6557,7 +6660,7 @@ Two provisions matter most to the platform's education side: Article 16(2) requi
 
 ## Term: Applied Theatre (應用劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/applied-theatre.html
-- Related cases: K51, K50, K104, K105, K106, K119, K150, K157
+- Related cases: K51, K50, K104, K105, K106, K119, K150, K157, K160
 
 An umbrella term for using theatre outside conventional stages, with particular groups and in particular settings, for educational or social ends, often involving the audience.
 
@@ -6770,12 +6873,13 @@ Her article contends that socially-engaged art and local art festivals in post-m
 
 ## Term: Satoyama Initiative (里山倡議)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/satoyama.html
+- Related cases: K124, K125
 
 An international initiative launched at the 2010 UN Convention on Biological Diversity, pursuing human–nature coexistence through sustainable management of forest–community–farming socio-ecological production landscapes.
 
 The ‘Satoyama Initiative’ originated at the 10th Conference of the Parties to the UN CBD (Japan, 2010), which launched the International Partnership for the Satoyama Initiative (IPSI). ‘Satoyama’ is the landscape of forests, communities and farming between mountain and plain, managed sustainably to balance biodiversity and resource use.
 
-Tung Wei-hsiu invokes it to explain how festivals such as the Meinong Yellow Butterfly Festival and Hualien’s Mountain-River-Village-Sea Wetland Art Festival weave ‘satoyama’ and ‘satoumi’ coexistence into art practice. Paraphrased after Tung (citing Cheng Yi-chuan).
+Tung Wei-hsiu invokes it to explain how festivals such as the Meinong Yellow Butterfly Festival (K124) and Hualien’s Mountain-River-Village-Sea Wetland Art Festival (K125) weave ‘satoyama’ and ‘satoumi’ coexistence into art practice. Paraphrased after Tung (citing Cheng Yi-chuan).
 
 ---
 
@@ -6801,11 +6905,11 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ---
 
-# Teaching methods (13)
+# Teaching methods (14)
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150, K109, K156
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150, K109, K156, K160
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -6839,7 +6943,7 @@ Migrant workers, youth, often-labelled groups; the point is to hand narrative co
 
 ## Teaching method: Community theatre & collective improvisation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/theatre.html
-- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150, K111, K157
+- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150, K111, K157, K160
 
 Don’t teach acting; use theatre games and collective improvisation so residents turn their own lives into a play.
 
@@ -7023,4 +7127,23 @@ The maker returns again and again to the same place, over months or decades, gat
 
 ### Fits
 Environmental and landscape change, erased and relocated villages, sites of injustice, urban objects (street trees, signs, shops that have gone); it suits makers who want to turn long duration into a method, and students from senior-high level up. Settle safety and permits first, and warn against stepping past what you can verify.
+
+---
+
+## Teaching method: Starting from ritual: turning it into work of one's own
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/rite.html
+- Cases using this method: K48, K50, K105, K107, K108
+
+Begin with a festival or rite of passage the community still holds (a procession, the Lantern Festival, a coming-of-age rite), understand what it means, then design a way in for participants or let them turn it into work of their own. This is not about imitating or re-enacting a ritual; the ritual itself stays in the hands of the community that holds it.
+
+### How to run it
+1. Look first for a festival or custom the community already holds, rather than inventing an event from zero
+2. Talk to those in charge: why it is held, who may join, and what may not be filmed, learned or passed on
+3. Find the question about life or community that it answers; a coming-of-age rite, for example, asks what growing up means
+4. Design a hands-on or bodily way in, such as carving lanterns, parading in self-painted clothes or learning a set of steps
+5. Invite participants to create from their own experience, stating plainly which parts are tradition and which are their own transformation
+6. Discuss the boundary together: does this bring more people into the festival, or turn faith into consumption?
+
+### Fits
+Seasonal festivals, coming-of-age rites, temple fairs and community courses. Rituals of Indigenous and Plains Indigenous peoples need separate care: obtain the consent of the community before filming, learning or transforming them. Work in which a people revives its own culture (such as K114, K148 and K158) is led by its own members and is not for outsiders to copy, so it is not listed as an example here. For a festival newly created around an issue, see K124, the Meinong Yellow Butterfly Festival. Talking to those in charge and stating plainly which parts are tradition are the platform's own suggestions on ethical grounds, not something recorded in the cases.
 

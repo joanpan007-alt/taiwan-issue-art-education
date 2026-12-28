@@ -26,8 +26,8 @@
   "area_en": "",
   "desc_zh": "與國小合作、或由其師生實際參與的藝術實踐計畫。目前每一所國小各只有一案，因此尚未再分各校子系列；校名見各案例的創作者、地點或簡介欄。",
   "desc_en": "Art practice projects with primary schools as partners, or in which their teachers and pupils took part. Each primary school currently has a single case, so no per-school sub-series has been opened; the school is named in each case's creator, place or summary field.",
-  "note_zh": "成員與其合作學校：K41 芳苑國中小（亦列於國中）、K43 利澤國小與東興國小（同案另含內城國中小與貢寮實驗國中，故亦列於國中）、K59 武塔國小、K81 成福國小、K86 成龍國小、K107 六合／后庄／信義／永貞／建國五所國小、K127 頭汴國小、K151 三慈國小（同案另含成功大學，故亦列於大學）。2026-12-20 新設。系列本身不作為來源。",
-  "note_en": "Members and their partner schools: K41 Fangyuan (also under junior high); K43 Lize and Dongxing primary schools (the same case also involves Neicheng and Gongliao schools, so it is also listed under junior high); K59 Wuta; K81 Chengfu; K86 Chenglong; K107 five primary schools (Liuhe, Houzhuang, Xinyi, Yongzhen, Jianguo); K127 Toubian; K151 Sanci (the same case also involves National Cheng Kung University, so it is also listed under university). Created 2026-12-20. This series entry itself is not a source.",
+  "note_zh": "成員與其合作學校：K41 芳苑國中小（亦列於國中）、K43 利澤國小與東興國小（同案另含內城國中小與貢寮實驗國中，故亦列於國中）、K59 武塔國小、K81 成福國小、K86 成龍國小、K107 六合／后庄／信義／永貞／建國五所國小、K127 頭汴國小、K151 三慈國小（同案另含成功大學，故亦列於大學）。2026-12-20 新設。K160 壽豐國小與溪口國小（同案另含北藝大，故亦列於大學）。系列本身不作為來源。",
+  "note_en": "Members and their partner schools: K41 Fangyuan (also under junior high); K43 Lize and Dongxing primary schools (the same case also involves Neicheng and Gongliao schools, so it is also listed under junior high); K59 Wuta; K81 Chengfu; K86 Chenglong; K107 five primary schools (Liuhe, Houzhuang, Xinyi, Yongzhen, Jianguo); K127 Toubian; K151 Sanci (the same case also involves National Cheng Kung University, so it is also listed under university). Created 2026-12-20. K160 Shoufeng and Xikou (the same case also involves TNUA, so it is also listed under university). This series entry itself is not a source.",
   "cases": [
    "k41",
    "k43",
@@ -37,7 +37,8 @@
    "k107",
    "k127",
    "k151",
-   "k158"
+   "k158",
+   "k160"
   ]
  },
  {
@@ -133,14 +134,15 @@
   "area_en": "",
   "desc_zh": "收錄北藝大師生實際參與的議題本位藝術計畫，含 USR 計畫與課程型的教學暨創作計畫。各案例保有獨立條目。",
   "desc_en": "Issue-based art projects in which TNUA teachers and students actually took part, including USR programmes and course-based teaching-and-creation projects. Each case keeps its own entry.",
-  "note_zh": "歸類依據：案例資料或編註明確寫到北藝大的團隊、系所或師生。K37 義家藝館由北藝大藝術與人文教育研究所團隊與修課學生進行，屬課程型計畫、不是 USR，2026-12-19 隨本系列擴充納入。K62（2018 蘆竹湳好采頭藝術祭）的北藝大關聯已於 2026-12-19 証實：依北藝大高教深耕計畫網站的論壇講座紀錄，藝術行政與管理研究所劉蕙苓副教授在蘆竹湳蹲點四年、2018 年擔任該屆行銷總監並帶學生進村發起藝術行動、2019 年起接任策展人。該來源屬第一方、不計為獨立佐證，但足以支持本系列的歸類。K63 仍未納入：策展人是北藝大教授，屬個人任教身分、不是校方合作。母條目本身不作為來源。",
-  "note_en": "Basis: the case data or editorial note names a TNUA team, department, or its teachers and students. K37 (Yijia Art Museum) was run by the Graduate Institute of Arts and Humanities Education team together with students taking the course — a course-based project rather than USR — and was added on 2026-12-19 when this series was broadened. K62 (2018 Luzhunan Haocaitou Arts Festival) was confirmed on 2026-12-19: a forum lecture record on TNUA's Higher Education Sprout Project site states that Associate Professor Liu Hui-ling of the Graduate Institute of Arts Administration and Management worked in Luzhunan for four years, served as the 2018 edition's marketing director and brought her students into the village to start art actions, and became curator from 2019. That source is first-party and does not count as independent corroboration, but it supports this series assignment. K63 is still left out: its curator is a TNUA professor in a personal capacity, not a university partnership. This series entry itself is not a source.",
+  "note_zh": "歸類依據：案例資料或編註明確寫到北藝大的團隊、系所或師生。K37 義家藝館由北藝大藝術與人文教育研究所團隊與修課學生進行，屬課程型計畫、不是 USR，2026-12-19 隨本系列擴充納入。K62（2018 蘆竹湳好采頭藝術祭）的北藝大關聯已於 2026-12-19 証實：依北藝大高教深耕計畫網站的論壇講座紀錄，藝術行政與管理研究所劉蕙苓副教授在蘆竹湳蹲點四年、2018 年擔任該屆行銷總監並帶學生進村發起藝術行動、2019 年起接任策展人。該來源屬第一方、不計為獨立佐證，但足以支持本系列的歸類。K63 仍未納入：策展人是北藝大教授，屬個人任教身分、不是校方合作。K160 七腳川戰役過程戲劇營由北藝大戲劇系教師帶領、北藝大學生參與，2026-12-27 納入。母條目本身不作為來源。",
+  "note_en": "Basis: the case data or editorial note names a TNUA team, department, or its teachers and students. K37 (Yijia Art Museum) was run by the Graduate Institute of Arts and Humanities Education team together with students taking the course — a course-based project rather than USR — and was added on 2026-12-19 when this series was broadened. K62 (2018 Luzhunan Haocaitou Arts Festival) was confirmed on 2026-12-19: a forum lecture record on TNUA's Higher Education Sprout Project site states that Associate Professor Liu Hui-ling of the Graduate Institute of Arts Administration and Management worked in Luzhunan for four years, served as the 2018 edition's marketing director and brought her students into the village to start art actions, and became curator from 2019. That source is first-party and does not count as independent corroboration, but it supports this series assignment. K63 is still left out: its curator is a TNUA professor in a personal capacity, not a university partnership. K160 (Cikasuan Battle Process Drama Camp) was led by a TNUA theatre teacher with TNUA students taking part and was added on 2026-12-27. This series entry itself is not a source.",
   "cases": [
    "k60",
    "k61",
    "k62",
    "k64",
-   "k37"
+   "k37",
+   "k160"
   ]
  },
  {

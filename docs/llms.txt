@@ -6,11 +6,11 @@
 - 每個案例標有查證狀態（已查證／待查證）；「待查證」代表新收錄、尚待擴充查證，或目前只有單一來源。資料以線上平台為準。
 - 語言：繁體中文為主；英文版另見 llms-full-en.txt。
 - 授權：本計畫自行撰寫的內容採 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），再利用須標示來源；各案例所引用的原始報導與官方頁面，著作權屬各該媒體或作者，不在此授權範圍內。
-- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-27
+- 網站首頁：https://joanpan007-alt.github.io/　平台入口：https://joanpan007-alt.github.io/taiwan-issue-art-education/　更新日期：2026-12-28
 
 ## 全部內容（純文字，一次讀完）
 
-- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：158 筆案例、96 條名詞、13 種教學方法，約 816 KB
+- [中文全文](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full.txt)：159 筆案例、99 條名詞、14 種教學方法，約 835 KB
 - [English full text](https://joanpan007-alt.github.io/taiwan-issue-art-education/llms-full-en.txt)：same content in English
 
 ## 索引頁
@@ -180,22 +180,24 @@
 - [《窮人的呼聲 Cry of the Poor》（「漂泊的聲音──關注移工劇場計畫」）](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k157.html)：桃園・2017、2018 兩度製作：2017/11/26 台北 NGO 會館；2018/11/18 桃園展演中心、2018/11/25 台北 NGO 會館；庇護中心的移工劇場工作坊持續數年（合作起始年各來源不一致：2015／2017）
 - [TAKAO豐潮大武壠族文化節「Tamakading ki Unai 握土．返原」](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k158.html)：高雄・2026 年 10 月 3 日（來源寫「今（3）日」，年份依刊出日 2026-10-03 判定）
 - [陳界仁《殘響世界》](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k159.html)：新北・2014（陳界仁官網、TIVA 作品頁，四頻道錄像）；2015 年回樂生院現地放映（2016 台北雙年展頁）；關鍵評論網 TIDF 專訪的放映資訊另標 2015、102 分鐘 DCP 版，兩個版本的關係無來源說明，待確認
+- [七腳川（Cikasuan）戰役過程戲劇營](https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k160.html)：花蓮・2025 年 7 月 23 日至 25 日；2026 年 8 月 5 日至 7 日
 
 ## 社會議題
 
-- [地方記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/local-memory.html)：76 筆案例
 - [環境](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/environment.html)：54 筆案例
+- [地方記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/local-memory.html)：50 筆案例
 - [都市發展](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/urban-development.html)：28 筆案例
 - [海洋](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/ocean.html)：25 筆案例
-- [原住民族文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/indigenous-cultures.html)：22 筆案例
+- [原住民族文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/indigenous-cultures.html)：23 筆案例
 - [勞動與人權](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/labor-human-rights.html)：21 筆案例
-- [教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/education.html)：19 筆案例
-- [身分與歷史記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/identity-historical-memory.html)：12 筆案例
+- [教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/education.html)：20 筆案例
 - [威權歷史與轉型正義](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/transitional-justice.html)：12 筆案例
+- [民俗與信仰](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/folk-belief.html)：11 筆案例
 - [移民](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/migration.html)：10 筆案例
 - [災害與創傷](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/disaster-trauma.html)：9 筆案例
 - [社宅與居住](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/social-housing.html)：9 筆案例
-- [生命與成長](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/life-growth.html)：9 筆案例
+- [生命歷程與世代](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/life-growth.html)：9 筆案例
+- [眷村與戰地記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/identity-historical-memory.html)：8 筆案例
 - [客家文化](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/hakka-culture.html)：6 筆案例
 - [性別](https://joanpan007-alt.github.io/taiwan-issue-art-education/issue/gender.html)：5 筆案例
 
@@ -222,6 +224,7 @@
 - [社會住宅（社宅）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/social-housing.html)：政府興辦或獎勵民間興辦、專供出租的住宅。
 - [平宅（平價住宅）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/public-housing.html)：政府為低收入戶興建的住宅，台北安康平宅是全國規模最大的一處。
 - [無家者／遊民](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/homeless.html)：泛指露宿街頭或沒有穩定住所的人；現行法規多用「遊民」，民間團體倡議正名為涵蓋更廣的「無家者」。台灣目前尚無專法明確定義。
+- [貧窮](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/poverty.html)：資源不足以滿足基本需求，或達不到所處社會期待的生活水準；法律上的「低收入戶」只是其中一種認定方式。
 - [眷村](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/juancun.html)：國軍及眷屬聚居的社區；許多老舊眷村已依條例改建，近年也以文化保存與活化的形式被重新看見。
 - [榮民](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/veterans.html)：國軍退除役官兵的通稱；政策上由退輔會輔導，社會討論常談到老年照顧與身分認同。
 - [生態博物館](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/ecomuseum.html)：在特定群落或地區的社會、文化與自然環境脈絡中，呈現當地歷史與傳統的跨領域博物館。
@@ -242,14 +245,15 @@
 - [美感教育](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/aesthetic-ed.html)：定義：教育部政策用語，指培育美感素養、引導學習者覺察、探索、感受、認識並實踐美的教育。
 - [原住民族（含部落）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/indigenous.html)：台灣法律上的用語，由原住民族基本法定義；平台的「原住民族文化」議題指涉相關案例。
 - [客庄／客家](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/hakka.html)：客家基本法定義客家人：具客家血緣或淵源且自我認同；「客庄」是常用語，法條沒有定義。
-- [南島語族](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/austronesian.html)：語言學上的分類：臺灣官方認定的 16 個原住民族都屬於南島語族，但他們只是整個南島語族的一部分；臺灣是南島語族分布的最…
+- [南島語族](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/austronesian.html)：語言學上的分類：臺灣的原住民族都屬於南島語族，但他們只是整個南島語族的一部分；臺灣是南島語族分布的最北界，也被認為可能…
+- [平埔族群](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/pingpu.html)：早期住在臺灣西部、北部與東北部平原一帶、同屬南島語系的多個族群的統稱，不是單一民族。
 - [自然權利](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/rights-nature.html)：不依賴特定政府或法律、被認為普遍且不可剝奪的權利，與由法律體系賦予的法定權利相對。
 - [海廢（海洋廢棄物）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/marine-debris.html)：漂流、沉積或堆積在海洋與海岸的人為廢棄物；台灣常簡稱海廢，作為環境類藝術的常見素材。
 - [新聞稿](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/press-release.html)：由主辦或執行單位撰寫、提供給媒體的稿件；多篇報導用語相近時，常是同一份新聞稿的轉載。
 - [社區劇場](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-theatre.html)：定義：由居民自己參與、以集體即興發展、不以專業演出為目的的戲劇形式。
 - [遷村](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/relocation.html)：因開發或政策，整個聚落的居民集體搬遷到別處。
 - [都市更新（都更）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/urban-renewal.html)：依法在都市計畫範圍內，重建、整建或維護老舊地區。
-- [新住民](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/new-immigrants.html)：移居台灣定居的外籍與大陸配偶等，其子女稱為新住民二代。
+- [新住民](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/new-immigrants.html)：移居台灣定居的人。過去多指外籍與大陸配偶；2024 年公布的《新住民基本法》把範圍擴大到專業與技術移民等，但施行日期尚…
 - [移工](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/migrant-workers.html)：來台從事產業或看護等工作的外籍工作者；政府統計分為產業與社福兩類。
 - [地方記憶](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/local-memory.html)：居民對所在地方的共同回憶：景象、故事與生活方式。
 - [埤塘](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/ponds.html)：過去用來蓄水灌溉的池塘，桃園與台南官田一帶特別多。
@@ -263,6 +267,7 @@
 - [閩東語（馬祖話）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/eastern-min.html)：通行於馬祖的在地語言，屬閩東語，已列入十二年國教本土語文課程。
 - [限地製作（場域特定藝術）](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/site-specific.html)：為某個特定地點量身創作、與該地點不可分離的藝術；移到別處意義就會改變。
 - [社頭](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/shetou.html)：大溪遶境慶典中，居民依同行業或地緣自發組成的表演團體，各有獨特藝陣。
+- [遶境](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/deity-procession.html)：信眾迎請神明上轎，巡行神明所管的地域，祈求地方平安的儀式；又稱遊境、出巡、巡庄。
 - [做十六歲](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/coming-of-age.html)：台南府城特有的成年禮：十六歲向七娘媽祭拜，象徵轉大人。
 - [民眾劇場／被壓迫者劇場](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/peoples-theatre.html)：定義：源自巴西波瓦（Augusto Boal）的參與式劇場取向，打破舞台與觀眾的界線、讓民眾成為行動者。
 - [參與式藝術](https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-art.html)：定義：以觀眾／群眾的介入與互動本身構成作品的藝術，觀眾從旁觀者轉為藝術家的合作者。
@@ -313,3 +318,4 @@
 - [在地職人與耆老當老師：以活工藝共作](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/craft.html)
 - [地域策展：把一處閒置空間或一塊地方變成作品現場](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/placecuration.html)
 - [長期現地踏查與取材](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/survey.html)
+- [從祭儀出發：轉化成自己的創作](https://joanpan007-alt.github.io/taiwan-issue-art-education/method/rite.html)
