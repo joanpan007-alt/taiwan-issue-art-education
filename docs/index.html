@@ -190,8 +190,8 @@ section.block{padding-block:40px;border-top:1px solid var(--line)}
 .chip:hover{border-color:var(--accent)}
 .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700}
 details.filters{border:1px solid var(--line);background:var(--surface);padding:0 16px 18px;align-self:start}
-details.filters summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
-@media (min-width:861px){details.filters summary{pointer-events:none;list-style:none}details.filters summary::-webkit-details-marker{display:none}}
+details.filters>summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+@media (min-width:861px){details.filters>summary{pointer-events:none;list-style:none}details.filters>summary::-webkit-details-marker{display:none}}
 .resbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-top:14px;font-size:.92rem;color:var(--muted);scroll-margin-top:76px}.seebtn{display:none;width:100%;margin-top:18px;padding:12px 14px;min-height:46px;font:inherit;font-weight:700;color:#fff;background:var(--accent);border:0;cursor:pointer}.seebtn:hover{opacity:.92}@media (max-width:860px){.seebtn{display:block}}
 .resbar b{color:var(--fg)}
 .linkbtn{font:inherit;background:none;border:0;color:var(--accent-text);text-decoration:underline;cursor:pointer;padding:4px 0;min-height:32px}
@@ -531,7 +531,24 @@ nav #nav > li:not(:last-child):has(> a[aria-current="page"]){background:#167068}
 .xrow input{flex:1 1 260px;min-width:0;font:inherit;padding:10px 14px;border:1.5px solid var(--accent);background:var(--surface);color:var(--fg);min-height:48px}
 #adv{font:inherit;font-weight:700;min-height:48px;padding:0 20px;border:1.5px solid var(--accent);background:var(--surface);color:var(--accent-text);cursor:pointer;white-space:nowrap}
 #xgo{font:inherit;font-weight:700;min-height:48px;padding:0 24px;border:0;background:var(--accent);color:#fff;cursor:pointer}
-#xyr .fgroup{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+#xyr .fgroup{margin-top:4px;padding-bottom:18px}
+/* 進階搜尋左欄：各類條件可收合，標題旁顯示已選幾項 */
+.fsec{border-top:1px solid var(--line)}
+.fsec>summary{display:flex;align-items:center;gap:8px;min-height:46px;cursor:pointer;list-style:none;font-weight:700;font-size:.95rem}
+.fsec>summary::-webkit-details-marker{display:none}
+.fsec>summary::after{content:"";width:8px;height:8px;margin:-4px 4px 0 auto;border:solid var(--accent-text);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.fsec[open]>summary::after{margin-top:4px;transform:rotate(225deg)}
+.fsec>summary:hover{color:var(--accent-text)}
+.fsec .fn{min-width:22px;padding:0 6px;font-size:.8rem;line-height:22px;text-align:center;color:#fff;background:var(--accent)}
+.fsec .fn:empty{display:none}
+.fsec .fbody{padding-bottom:16px}
+.fsec .fsub:first-child{margin-top:0!important}
+.yrin{display:flex;align-items:center;gap:8px;margin-top:4px}
+.yrin input{flex:1 1 0;width:0;min-width:0;min-height:44px;padding:4px 8px;font:inherit;font-size:1rem;text-align:center;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.yrin input:focus{border-color:var(--accent)}
+.yrin input{-moz-appearance:textfield;appearance:textfield}.yrin input::-webkit-inner-spin-button,.yrin input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+#xyr h4{font-family:inherit;font-size:.95rem;letter-spacing:0;color:inherit;font-weight:700;margin:0}
+#xyr .yrends{display:none}
 .yrt{position:absolute;top:-16px;transform:translateX(-50%);font-size:.95rem;line-height:1.5;white-space:nowrap;color:var(--accent-text);pointer-events:none}
 #xyr .yrs{margin-top:26px}
 .yrs{position:relative;height:44px;--a:0;--b:1}
@@ -548,7 +565,7 @@ nav #nav > li:not(:last-child):has(> a[aria-current="page"]){background:#167068}
 .yrends{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted)}
 #adv:hover,#adv[aria-expanded="true"]{background:var(--accent-soft)}
 .xq{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:center;margin-top:10px;font-size:.9rem;color:var(--muted)}
-#xact:not(:empty){display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+#xact:not(:empty){display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:.9rem;color:var(--muted)}
 #xact button{font:inherit;min-height:32px;padding:2px 12px;border:0;background:var(--accent);color:#fff;cursor:pointer}
 .xs+.dir{padding-top:20px}
 .dir.xclosed{grid-template-columns:minmax(0,1fr)}
@@ -1630,7 +1647,7 @@ var HAY={};CASES.forEach(function(c){HAY[c.id]=hay(c);});
 
 var state={q:"",sel:{},ydir:"desc"};
 DIMS.forEach(function(d){state.sel[d.key]=new Set();});
-state.yr=new Set();
+state.yr=new Set();state.fopen={issue:true};
 
 function relatedTerms(q){
   var ql=q.toLowerCase();if(ql.length<2)return [];
@@ -1964,7 +1981,7 @@ function viewDirectory(){
     var chipsHtml=d.series?seriesChipsHtml():(d.key==="form"?formGroupsHtml(d):d.opts.map(function(o){
       return '<button type="button" class="chip" data-dim="'+d.key+'" data-val="'+esc(o)+'" aria-pressed="false">'+esc(o)+'</button>';
     }).join(""));
-    return '<div class="fgroup"><h4>'+d.label+'</h4>'+(d.key==="form"?chipsHtml:'<div class="fchips">'+chipsHtml+'</div>')+'</div>';
+    return '<details class="fsec" data-fsec="'+d.key+'"'+(state.fopen[d.key]?" open":"")+'><summary><span>'+d.label+'</span><b class="fn" data-fn="'+d.key+'" data-notr></b></summary><div class="fbody">'+(d.key==="form"?chipsHtml:'<div class="fchips">'+chipsHtml+'</div>')+'</div></details>';
   }).join("");
   return '<div class="page-title"><h1>案例資料庫</h1><p>以議題為主要入口，也可以依地區、藝術形式、實踐方式、對象與系列交叉篩選。同一類條件內任選，不同類條件之間同時成立。資料狀態：「已查證」是有兩個以上獨立來源互相印證，或已經人工審核確認；「待查證」是新收錄、尚待擴充查證，或目前只有一個來源。</p></div>'+
   '<div class="xs" data-notr>'+
@@ -1972,14 +1989,14 @@ function viewDirectory(){
    '<div class="xrow"><input id="q" type="search" autocomplete="off">'+
    '<button type="button" id="xgo">'+L("搜尋","Search")+'</button><button type="button" id="adv" aria-expanded="false" aria-controls="filters"></button></div>'+
    '<div class="xq"><span>'+L("試試看","Try")+'</span>'+(lang==="en"?["Kaohsiung festival","Tainan","workshop ocean","Taitung Indigenous"]:["高雄 藝術節","眷村","海洋 工作坊","學校 屏東","原住民族 台東"]).map(function(x){return '<button type="button" class="linkbtn" data-try="'+x+'">'+x+'</button>';}).join("")+'</div>'+
-   '<div id="xyr">'+yearFilterHtml()+'</div><div id="xact"></div></div>'+
+  '</div>'+
   '<div class="dir">'+
    '<details class="filters" id="filters"><summary>'+L("進階搜尋","Advanced search")+'</summary>'+
-     filters+
+     '<div id="xyr" data-notr>'+yearFilterHtml()+'</div>'+filters+
      '<div class="fgroup"><button type="button" class="linkbtn" id="clear">清除全部條件</button></div>'+
      '<button type="button" class="seebtn" id="seeresults"></button>'+
    '</details>'+
-   '<div><div class="resbar"><span id="count"></span> <button type="button" class="linkbtn" id="ysort"></button></div><div id="syn"></div><div class="cards" id="results" style="margin-top:14px"></div></div>'+
+   '<div><div class="resbar"><span id="count"></span> <button type="button" class="linkbtn" id="ysort"></button></div><div id="xact" data-notr></div><div id="syn"></div><div class="cards" id="results" style="margin-top:14px"></div></div>'+
   '</div>';
 }
 
@@ -1992,11 +2009,13 @@ function yearFilterHtml(){
   return '<div class="fgroup"><h4>'+L("年份","Year")+'</h4>'+
    '<div class="yrs" id="yrs"><div class="yrbar"></div><b class="yrt" id="yrtA" aria-hidden="true"></b><b class="yrt" id="yrtB" aria-hidden="true"></b><input type="range" id="yrA"'+a+' value="'+s[0]+'" aria-label="'+L("起始年份","From year")+'"><input type="range" id="yrB"'+a+' value="'+s[1]+'" aria-label="'+L("結束年份","To year")+'"></div>'+
    '<div class="yrends" id="yrends"><span>'+s[0]+'</span><span>'+s[1]+'</span></div>'+
-   '<p class="yrnote">'+L("拖動兩端圓點調整區間；案例的時間範圍與區間有重疊即符合。","Drag the two handles to set a range; a case matches if its dates overlap it.")+'</p></div>';
+   '<div class="yrin"><input type="number" inputmode="numeric" id="ynA"'+a+' value="'+s[0]+'" aria-label="'+L("輸入起始年份","Type the first year")+'"><span aria-hidden="true">–</span><input type="number" inputmode="numeric" id="ynB"'+a+' value="'+s[1]+'" aria-label="'+L("輸入結束年份","Type the last year")+'"></div>'+
+   '<p class="yrnote">'+L("拖動圓點或直接輸入年份；案例的時間範圍與區間有重疊即符合。","Drag the handles or type the years; a case matches if its dates overlap the range.")+'</p></div>';
 }
 function yrPaint(){
   var s=yearSpan(),A=document.getElementById("yrA"),B=document.getElementById("yrB"),a=Math.min(+A.value,+B.value),b=Math.max(+A.value,+B.value),w=s[1]-s[0]||1;
   var el=document.getElementById("yrs");el.style.setProperty("--a",(a-s[0])/w);el.style.setProperty("--b",(b-s[0])/w);
+  document.getElementById("ynA").value=a;document.getElementById("ynB").value=b;
   var ta=document.getElementById("yrtA"),tb=document.getElementById("yrtB"),W=(el.clientWidth||300)-22,pa=(a-s[0])/w*W+11,pb=(b-s[0])/w*W+11;
   var near=pb-pa<46;tb.hidden=near;
   ta.textContent=near&&a!==b?a+"–"+b:a;tb.textContent=b;
@@ -2017,6 +2036,8 @@ function bindYears(){
   function done(){var s=yearSpan(),a=Math.min(+A.value,+B.value),b=Math.max(+A.value,+B.value);state.yr.clear();
     if(a!==s[0]||b!==s[1])for(var y=a;y<=b;y++)state.yr.add(y);updateDirectory();}
   A.addEventListener("change",done);B.addEventListener("change",done);
+  [["ynA",A,0],["ynB",B,1]].forEach(function(x){document.getElementById(x[0]).addEventListener("change",function(){
+    var s=yearSpan(),v=parseInt(this.value,10);x[1].value=isNaN(v)?s[x[2]]:Math.max(s[0],Math.min(s[1],v));done();});});
 }
 function updateDirectory(){
   var r=filterCases();
@@ -2056,7 +2077,8 @@ function xUpdate(r){
   var f=document.getElementById("filters"),a=document.getElementById("adv");
   a.textContent=(f.open?L("收起進階搜尋","Hide advanced search"):L("進階搜尋","Advanced search"))+(n?L("（"+n+"）"," ("+n+")"):"")+(f.open?" ▴":" ▾");
   a.setAttribute("aria-expanded",f.open?"true":"false");
-  document.getElementById("xyr").hidden=!f.open;yrSync();
+  yrSync();
+  Array.prototype.forEach.call(f.querySelectorAll("[data-fn]"),function(b){b.textContent=state.sel[b.getAttribute("data-fn")].size||"";});
   document.querySelector(".dir").classList.toggle("xclosed",!f.open);
 }
 function row(dt,dd){return '<dt>'+dt+'</dt><dd>'+dd+'</dd>';}
@@ -2939,8 +2961,12 @@ function bindDirectory(){
   f.open=!!state.adv;
   f.addEventListener("toggle",function(){if(!f.isConnected)return;state.adv=f.open;updateDirectory();});
   document.querySelector(".xs").addEventListener("click",function(e){
-    var t=e.target.closest("[data-try]"),x=e.target.closest("[data-xrm]");
+    var t=e.target.closest("[data-try]");
     if(t){state.q=q.value=t.getAttribute("data-try");updateDirectory();}
+  });
+  Array.prototype.forEach.call(f.querySelectorAll(".fsec"),function(d){d.addEventListener("toggle",function(){if(d.isConnected)state.fopen[d.getAttribute("data-fsec")]=d.open;});});
+  document.getElementById("xact").addEventListener("click",function(e){
+    var x=e.target.closest("[data-xrm]");
     if(x){var k=x.getAttribute("data-xrm"),v=x.getAttribute("data-v");if(k==="yr")state.yr.clear();else if(k==="q"){state.q="";q.value="";}else state.sel[k].delete(v);updateDirectory();}
   });
   var q=document.getElementById("q");q.value=state.q;
