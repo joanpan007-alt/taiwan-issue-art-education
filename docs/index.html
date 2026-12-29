@@ -2944,8 +2944,17 @@ function renderNav(token){
     return '<li>'+a+'</li>';
   }).join("");
 }
+/* #issue-ocean 這類網址：打開案例資料庫並選好該議題（英文名轉成小寫加連字號） */
+function issueToken(t){
+  if(t.indexOf("issue-")!==0)return t;
+  var k=t.slice(6),o=DIMS[0].opts.filter(function(x){return (D[x]||"").toLowerCase().replace(/[^a-z]+/g,"-").replace(/^-|-$/g,"")===k;})[0];
+  if(!o)return t;
+  DIMS.forEach(function(d){state.sel[d.key].clear();});state.q="";state.yr.clear();state.sel.issue.add(o);
+  try{history.replaceState(null,"","#directory");}catch(e){}
+  return "directory";
+}
 function route(token){
-  token=token||"home";current=token;var toIssues=(token==="issues"||token==="map"),anchorId=(token==="map"?"mapblock":"issuedist");
+  token=issueToken(token||"home");current=token;var toIssues=(token==="issues"||token==="map"),anchorId=(token==="map"?"mapblock":"issuedist");
   renderNav(toIssues?"home":token);
   if(token==="home"||toIssues){app.innerHTML=viewHome();bindHome();}
   else if(token==="directory"){app.innerHTML=viewDirectory();bindDirectory();}
