@@ -592,6 +592,7 @@ nav #nav > li:not(:last-child):has(> a[aria-current="page"]){background:#167068}
   </footer>
 </div>
 
+<script src="curate.js"></script>
 <script>
 (function(){
 "use strict";
@@ -1931,6 +1932,8 @@ function viewIssueDist(){
    '<ul class="ibars" style="--ibrows:'+Math.ceil((bars.match(/<li/g)||[]).length/2)+'">'+bars+'</ul>'+
    '<p class="mnote">'+L("本平台收錄案例統計，非台灣整體分布；一案可屬多個議題，各類合計會超過案例總數。目前共 "+N+" 案。","These are counts of the cases collected on this platform, not the distribution across Taiwan as a whole; one case can belong to several issues, so the category totals exceed the number of cases. There are currently "+N+" cases in total.")+'</p></section>';
 }
+/* 首頁議題策展（curate.js）：開展時間到了才取代填空搜尋；#curation 可預覽 */
+function cuOn(){return !!window.IACurate&&(current==="curation"||window.IACurate.open());}
 function viewHome(){
   var issueOpts='<option value="">不限議題</option>'+DIMS[0].opts.map(function(o){return '<option value="'+o+'">'+o+'</option>';}).join("");
   var cityOpts='<option value="">全台灣</option>'+DIMS[1].opts.map(function(o){return '<option value="'+o+'">'+o+'</option>';}).join("");
@@ -1940,12 +1943,12 @@ function viewHome(){
    '<div class="eyebrow">搜尋・探索・理解・應用</div>'+
    '<h1>藝術實踐・方方面面</h1>'+
    '<p class="lead">「台灣議題本位藝術與教育平台」是一個聚焦「議題本位藝術」（Issue-Based Art）的中英雙語資料庫，收錄從社會議題出發，或有社區與在地居民實際參與的台灣藝術計畫。平台由 AI 協助日常營運；每個案例無論由 AI 或人工建議，都經人工審核後才收錄，並附上資料來源與查證狀態。</p>'+
-   '<form class="finder" id="quick" aria-label="探索藝術案例">'+
+   (cuOn()?'<div id="curate"></div>':'<form class="finder" id="quick" aria-label="探索藝術案例">'+
     '<div class="tag">探索藝術案例</div>'+
     '<div class="sentence">我想找 <select id="q-issue" aria-label="議題">'+issueOpts+'</select> 相關的案例，地點在 <select id="q-city" aria-label="地區">'+cityOpts+'</select>，實踐方式 <select id="q-practice" aria-label="實踐方式">'+prOpts+'</select>。</div>'+
     '<button class="btn" type="submit">搜尋相關案例</button>'+
     '<p class="finder-note">這是原型的互動示意，只會在目前收錄的案例中篩選，不會連到網路搜尋。</p>'+
-   '</form>'+
+   '</form>')+
   '</section>'+
   viewMap()+viewIssueDist()+
   '<section class="block feat"><div class="sec-head"><h2>已收錄案例</h2><p>'+(lang==="en"?CASES.length+' cases so far, across '+distinctCities()+' counties and cities; all have been reviewed by a person.':'目前共 '+CASES.length+' 筆，分布在 '+distinctCities()+' 個縣市，皆已人工審核。')+'</p></div>'+
@@ -2755,7 +2758,7 @@ function aboutFlow(){
     rev:["g","ttla",L("人工審核","Human review"),L("決定是否收錄","decides what goes in")],
     hub:["hub","onh",L("案例資料庫","Case Directory"),L("所有分頁共用同一份資料","one dataset behind every page"),L("每筆附查證狀態＋來源","each with status + sources")],
     exp:["g dash","ttla",L("每週擴充來源","Weekly source check"),L("AI 找獨立的第二來源","AI looks for a second source"),L("待查證 → 已查證","to verify → verified")],
-    home:["bs","ttl",L("首頁","Home"),L("填空搜尋・案例地圖・議題分布","search · map · issues")],
+    home:["bs","ttl",L("首頁","Home"),window.IACurate&&window.IACurate.open()?L("議題策展・案例地圖・議題分布","exhibition · map · issues"):L("填空搜尋・案例地圖・議題分布","search · map · issues")],
     term:["bs","ttl",L("名詞解釋","Glossary"),L("案例裡的概念是什麼","the ideas behind the cases")],
     meth:["bs","ttl",L("教學方法","Teaching Methods"),L("案例裡「怎麼做」","how the cases were done")],
     story:["bs dash","ttld",L("深度報導","Feature Stories"),L("規劃中・尚無訪談","planned · no interviews yet")],
@@ -2954,7 +2957,7 @@ function issueToken(t){
   return "directory";
 }
 function route(token){
-  token=issueToken(token||"home");current=token;var toIssues=(token==="issues"||token==="map"),anchorId=(token==="map"?"mapblock":"issuedist");
+  token=issueToken(token||"home");current=token;var toIssues=(token==="issues"||token==="map"||token==="curation"),anchorId=(token==="map"?"mapblock":token==="curation"?"curate":"issuedist");
   renderNav(toIssues?"home":token);
   if(token==="home"||toIssues){app.innerHTML=viewHome();bindHome();}
   else if(token==="directory"){app.innerHTML=viewDirectory();bindDirectory();}
@@ -3027,7 +3030,8 @@ function go(token,opts){
 }
 function bindHome(){
   bindMap();
-  document.getElementById("quick").addEventListener("submit",function(e){
+  var cu=document.getElementById("curate");if(cu)window.IACurate.mount(cu,lang==="en",go);
+  var qk=document.getElementById("quick");if(qk)qk.addEventListener("submit",function(e){
     e.preventDefault();
     DIMS.forEach(function(d){state.sel[d.key].clear();});
     state.q="";
