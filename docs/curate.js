@@ -71,6 +71,22 @@ const CSS=`@font-face{font-family:Cubic;src:url(${FONT}) format("woff2")}
 .cu .cu-nav .cu-go i{display:none}
 .cu .cu-head h2{font-size:24px}
 }
+@media(min-width:1040px){.cu .cu-show{display:grid;grid-template-columns:minmax(0,1fr) 376px;grid-template-rows:auto auto auto}
+.cu .cu-head{grid-area:1/1;padding:8px 14px}
+.cu .cu-stage{grid-area:2/1;height:clamp(324px,calc(100svh - 160px),450px)}
+.cu .cu-nav{grid-area:3/1;border-bottom:0;border-top:4px solid #06302D}
+.cu .cu-nav .cu-go{flex-basis:84px}
+.cu .cu-card{grid-area:1/2/4/3;display:flex;flex-direction:column;gap:16px;height:0;min-height:100%;overflow-y:auto;padding:18px;border-left:4px solid #06302D;line-height:1.65}
+.cu .cu-card h3{font-size:24px;line-height:1.35}
+.cu .cu-card .cu-why{margin-top:10px}
+.cu .cu-card .cu-ask{align-self:stretch;margin-top:auto;padding:14px 16px}
+.cu .cu-card .cu-ask p{font-size:17px;line-height:1.55}
+.cu .cu-card.cu-quiz{display:block;padding-bottom:0}
+.cu .cu-qs{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:14px}
+.cu .cu-qs label{padding:12px 14px 14px}
+.cu .cu-qs textarea{min-height:58px;margin-top:8px}
+.cu .cu-card.cu-quiz .cu-out{position:sticky;bottom:0;margin-top:14px;border-top:4px solid #fff;font-size:16px;min-height:56px;padding:12px 16px}
+}
 .cu .cu-after{color:#fff;padding-block:20px 0}
 .cu .cu-after details{border-top:1px solid #3a837d;color:var(--pale)}
 .cu .cu-after summary{cursor:pointer;padding:14px 0;font-weight:700;color:#fff}
@@ -94,7 +110,7 @@ const S=[
  {k:'1',wall:L('台灣水沒','Taiwan Submerged'),x:460,id:'k136',t:L('《台灣水沒》系列','“Taiwan Submerged” series'),m:L('楊順發・攝影・嘉義、雲林、台南・2015 年起','Yang Shun-fa · photography · Chiayi, Yunlin, Tainan · from 2015'),w:L('地層下陷一年只降幾公分，等到發現往往已經太遲。藝術家把泡在海水裡的房舍、電線桿和道路拍得很美。','The land sinks only a few centimetres a year, and by the time anyone notices it is often too late. The artist makes beautiful photographs of houses, utility poles and roads standing in seawater.'),a:L('地層下陷是令人擔心的事，藝術家為什麼要把它拍得這麼美？','Sinking land is a worrying thing. Why would the artist make it look so beautiful?')},
  {k:'2',wall:L('漂流美術館','Drifting Museum'),x:780,id:'k25',t:L('澎湖漂流美術館','Penghu Drifting Art Museum'),m:L('唐采伶帶領的青年巡守隊・裝置・澎湖後寮・2025 年','Youth patrol led by Tang Tsai-ling · installation · Houliao, Penghu · 2025'),w:L('展出的作品，材料是青年巡守隊淨灘撿回來的海洋垃圾。','The works are made from sea litter that the youth patrol picked up on beach clean-ups.'),e:L('這一間整個在海底，試著點漂過的垃圾，把它撿起來。',' This whole room is under water. Try tapping the litter that drifts by to pick it up.'),a:L('海洋垃圾是從哪裡來的？為什麼要把它做成作品給大家看？','Where does litter in the sea come from? Why turn it into art for people to see?')},
  {k:'3',wall:L('看見灘地','Tidal Flats'),x:1100,id:'k41',t:L('2025 潮芳苑｜看見灘地藝術季','2025 Chao-Fangyuan: Seeing the Tidal Flats Arts Festival'),m:L('芳苑鄉公所主辦、人劇團承辦・表演・彰化芳苑・2025 年','Fangyuan Township Office, produced by Humanity Theater · performance · Fangyuan, Changhua · 2025'),w:L('社區媽媽、社大學員和芳苑國中小學生，在潮間帶的泥灘上演出。','Mothers from the community, community-college students and local schoolchildren perform on the mud between the tides.'),a:L('為什麼要在灘地上演出？他們想讓我們看見什麼？','Why perform on the mudflat? What do they want us to see?')},
- {k:'4',wall:L('香山濕地','Xiangshan Wetland'),x:1420,id:'k113',t:L('2026 香山濕地藝術季「踏走一道波痕」','2026 Xiangshan Wetland Art Festival “Step by Step”'),m:L('新竹市政府主辦・裝置、聲音、影像・新竹香山・2026/10/2–11/1','Hsinchu City Government · installation, sound, moving image · Xiangshan, Hsinchu · 2 Oct – 1 Nov 2026'),w:L('香山濕地是候鳥休息的地方，藝術季也在這裡舉辦。2024 年，有鳥友提出批評，擔心一件大型作品會讓水鳥不敢停下來；市府回應，作品只是暫時擺放。','Xiangshan wetland is where migrating birds rest, and the festival takes place here too. In 2024 some birdwatchers criticised one large work, worried that it would keep waterbirds from landing. The city replied that the work was only temporary.'),e:L('走近一點，看看這裡的鳥會怎麼樣。',' Step closer and see what the birds do.'),a:L('藝術可以讓更多人注意到濕地，但也可能打擾水鳥。如果是你，會怎麼做？','Art can help more people notice the wetland, but it may also disturb the birds. What would you do?')},
+ {k:'4',wall:L('香山濕地','Xiangshan Wetland'),x:1420,id:'k113',t:L('2026 香山濕地藝術季「踏走一道波痕」','2026 Xiangshan Wetland Art Festival “Step by Step”'),m:L('新竹市政府主辦・裝置、聲音、影像・新竹香山・2026/10/2–11/1','Hsinchu City Government · installation, sound, moving image · Xiangshan · 2 Oct – 1 Nov 2026'),w:L('香山濕地是候鳥休息的地方，藝術季也在這裡舉辦。2024 年，有鳥友提出批評，擔心一件大型作品會讓水鳥不敢停下來；市府回應，作品只是暫時擺放。','Migrating birds rest at Xiangshan wetland, and the festival is held here too. In 2024 some birdwatchers criticised one large work, fearing it would keep waterbirds from landing. The city replied that it was only temporary.'),e:L('走近一點，看看這裡的鳥會怎麼樣。',' Step closer and see what the birds do.'),a:L('藝術可以讓更多人注意到濕地，但也可能打擾水鳥。如果是你，會怎麼做？','Art can help more people notice the wetland, but it may also disturb the birds. What would you do?')},
  {k:L('出口','End'),x:1690,t:L('換你回答','Your turn'),m:L('挑一題或全部都寫，寫好的題目會貼到牆上','Answer one or all of them. Each answer goes up on the wall as a note'),w:''}];
 const $=i=>root.querySelector('#cu-'+i),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const cv=$('cv'),c=cv.getContext('2d'),H=180,WW=1860,GY=158;
@@ -203,7 +219,7 @@ function water(){for(let i=0;i<W;i+=2){const x=cam+i,l=level(x);if(l<.6)continue
   g.fillStyle='rgba(255,255,255,.22)';for(let i=0;i<18;i++){const x=(i*61+Math.sin(T+i)*6)%WW;const s=((i*103)%1860);if(s-cam>0&&s-cam<W&&level(s)>2)g.fillRect(Math.round(s-cam+Math.sin(T*1.3+i)*4),GY+6+(i*7)%14,10,1)}}
 function draw(dt){
   g=c;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);
-  cam=Math.round(Math.max(0,Math.min(WW-W,px-W/2)));
+  cam=Math.round(Math.max(0,Math.min(WW-W,px-W/2+(W>=240?Math.max(0,Math.min(1,(px-1600)/80))*Math.max(0,166-W/2):0))));
   c.drawImage(bg,cam,0,W,H,0,0,W,H);c.save();c.translate(-cam,0);
   const vis=x=>x>cam-90&&x<cam+W+90;
   S.forEach((s,i)=>{if(!s.id||!vis(s.x))return;c.save();c.beginPath();c.rect(s.x-60,34,120,76);c.clip();c.translate(s.x-60,34);PIC[i](T);c.restore();
@@ -270,7 +286,7 @@ function tick(dt){T+=dt;sink+=dt*.8;const v=(going?150:92)*dt;let d=0;
   if(going&&Math.abs(px-1801)<1){going+=dt;ghost=Math.max(0,1-(going-1)*3);if(going>1.65&&going-dt<=1.65)leave();if(going>3){going=0;ghost=1;face=-1;px=tx=S[5].x}}
   if(wait&&cam<2)hello();
   let n=0;S.forEach((s,i)=>{if(Math.abs(s.x-px)<Math.abs(S[n].x-px))n=i});show(n);draw(dt)}
-function size(){const w=cv.parentNode.clientWidth,s=w>=900?3:w>=560?2.4:2;W=Math.round(w/s);cv.width=W;cv.height=H;cv.style.height=Math.round(H*w/W)+'px';if(!moved){S[0].x=W<260?236:120;px=tx=S[0].x}if(on)draw(0);if(seg>=0)place()}
+function size(){const w=cv.parentNode.clientWidth,wide=matchMedia('(min-width:1040px)').matches,s=wide?cv.parentNode.clientHeight/H:w>=560?2.4:2;W=Math.round(w/s);cv.width=W;cv.height=H;cv.style.height=Math.round(H*w/W)+'px';if(!moved){S[0].x=W<260?236:120;px=tx=S[0].x}if(on)draw(0);if(seg>=0)place()}
 let last=0,off=false,ro=null;function end(){off=true;keepX={x:px,t:Date.now()};io.disconnect();if(ro)ro.disconnect()}
 function loop(t){if(off)return;if(!root.isConnected){end();return}const dt=Math.min(.05,(t-last)/1000||0);last=t;if(on)tick(dt);requestAnimationFrame(loop)}
 const io=new IntersectionObserver(e=>on=e[0].isIntersecting);io.observe(cv);
