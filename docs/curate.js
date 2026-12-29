@@ -131,6 +131,7 @@ root.innerHTML=`<section class="cu-show" aria-label="${L('本期策展','Current
 <div class="cu-card" id="cu-card" aria-live="polite"></div></section><dialog id="cu-hall" aria-label="${L('議題策展展場','Exhibition hall')}"></dialog>
 <div class="cu-after"><details open><summary>${L('這一期為什麼這樣選','Why these cases')}</summary><p>${L('這一期從海洋議題中已查證的案例裡選 4 筆，依序是看見、撿拾、上場、反省，談人和海的關係。4 筆都在西部與離島，沒有東部的案例。這是平台的選讀，不代表案例優劣。','This issue picks 4 verified cases on the ocean. In order, they are about seeing, picking up, stepping on stage and thinking again: four ways people relate to the sea. All 4 are from the west coast and the outlying islands; none is from the east. This is one reading by the platform, not a ranking.')}</p><p>${L('展場裡的像素圖是平台依議題畫的示意，不是藝術家的作品，也不是作品的翻畫。作品樣貌請看案例頁附的原始來源。','The pixel pictures were drawn by the platform to illustrate the issue. They are not the artists’ works, nor copies of them. To see the works, follow the original sources on each case page.')}</p></details>
 <details><summary>${L('只看文字版','Text only')}</summary><ol id="cu-text"></ol></details></div>`;
+const BASE='https://joanpan007-alt.github.io/taiwan-issue-art-education/#case-';
 const S=[
  {k:L('入口','Start'),x:120,t:L('潮位會跟著你走','The tide follows you'),m:L('共 4 個展間，每間一個案例、一個問題','4 rooms, each with one case and one question'),w:L('往右走，海水會從腳邊慢慢漲上來，淹過頭頂，再退成泥灘和濕地。每一間都可以停下來，看牆上的圖，也看看身邊的東西。','Walk right and the sea rises from your ankles, closes over your head, then ebbs into mudflat and wetland. Stop in any room: look at the picture on the wall, and at what is around you.'),a:L('你上一次走到海邊，是什麼時候？','When did you last walk down to the sea?')},
  {k:'1',wall:L('台灣水沒','Taiwan Submerged'),x:460,id:'k136',t:L('《台灣水沒》系列','“Taiwan Submerged” series'),m:L('楊順發・攝影・嘉義、雲林、台南・2015 年起','Yang Shun-fa · photography · Chiayi, Yunlin, Tainan · from 2015'),w:L('地層下陷一年只降幾公分，等到發現往往已經太遲。藝術家把泡在海水裡的房舍、電線桿和道路拍得很美。','The land sinks only a few centimetres a year, and by the time anyone notices it is often too late. The artist makes beautiful photographs of houses, utility poles and roads standing in seawater.'),a:L('地層下陷是令人擔心的事，藝術家為什麼要把它拍得這麼美？','Sinking land is a worrying thing. Why would the artist make it look so beautiful?')},
@@ -288,7 +289,7 @@ function show(i){if(i===cur)return;cur=i;const s=S[i];sink=0;
   [...$('stops').children].forEach((b,n)=>b.setAttribute('aria-current',n===i));$('prev').disabled=!i;$('next').disabled=i===S.length-1;
   if(i===S.length-1){quiz();return}
   $('card').className='cu-card';$('card').setAttribute('aria-live','polite');
-  $('card').innerHTML='<div><h3 class="cu-px">'+esc(s.t)+'</h3><p class="cu-m">'+esc(s.m)+'</p>'+(s.w?'<p class="cu-why">'+esc(s.w+(s.e||''))+'</p>':'')+(s.id?'<a class="cu-more" href="#case-'+s.id+'" data-go="case-'+s.id+'">'+L('看完整案例與來源 →','Full case and sources →')+'</a>':'')+'</div><div class="cu-ask"><b class="cu-px">'+(s.id?L('想一想','Think about it'):L('先想一想','Before you start'))+'</b><p>'+esc(s.a)+'</p></div>'}
+  $('card').innerHTML='<div><h3 class="cu-px">'+esc(s.t)+'</h3><p class="cu-m">'+esc(s.m)+'</p>'+(s.w?'<p class="cu-why">'+esc(s.w+(s.e||''))+'</p>':'')+(s.id?'<a class="cu-more" target="_blank" rel="noopener" href="'+BASE+s.id+'">'+L('看完整案例與來源 →','Full case and sources →')+'</a>':'')+'</div><div class="cu-ask"><b class="cu-px">'+(s.id?L('想一想','Think about it'):L('先想一想','Before you start'))+'</b><p>'+esc(s.a)+'</p></div>'}
 function to(x){wait=false;if(seg>=0)talk(-1);moved=true;going=0;ghost=1;tx=Math.max(14,Math.min(WW-20,x));$('hint').style.opacity=0;if(still){px=tx;tick(0)}}
 $('stops').innerHTML=S.map((s,i)=>'<button data-i="'+i+'"'+(s.id?' aria-label="'+L('第 '+s.k+' 間 ','Room '+s.k+': ')+esc(s.t)+'"':'')+'>'+s.k+'</button>').join('');
 $('stops').onclick=e=>{const b=e.target.closest('button');if(b)to(S[b.dataset.i].x)};
@@ -304,7 +305,9 @@ cv.onclick=e=>{const r=cv.getBoundingClientRect(),x=cam+(e.clientX-r.left)/r.wid
 /* 先讓小人走進門，畫面亮起來以後才打開議題頁 */
 const show_=$('stage').parentNode,hall=$('hall');let open=false;
 /* 先請瀏覽器進入全螢幕；不支援時（例如 iPhone）改用蓋滿視窗的版本 */
-function fsOut(){if(open&&!document.fullscreenElement)shut()}
+let away=0;/* 開案例分頁時瀏覽器會退出全螢幕，展場留在原位不關 */
+$('card').addEventListener('click',e=>{if(e.target.closest('a[target]'))away=Date.now()});
+function fsOut(){if(open&&!document.fullscreenElement&&Date.now()-away>2000)shut()}
 function shut(){if(!open)return;open=false;held=0;removeEventListener('hashchange',shut);document.removeEventListener('fullscreenchange',fsOut);if(seg>=0)talk(-1);
   delete show_.dataset.full;$('quit').hidden=true;cv.tabIndex=-1;hall.parentNode.insertBefore(show_,hall);if(hall.open)hall.close();document.documentElement.style.overflow='';
   if(document.fullscreenElement)document.exitFullscreen().catch(()=>0);$('enter').focus({preventScroll:true})}
