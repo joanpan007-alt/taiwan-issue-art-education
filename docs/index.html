@@ -3044,12 +3044,35 @@ function restoreTab(m){
     setTimeout(function(){if(current===tok&&Math.abs((window.pageYOffset||0)-y)>2)put();},250);
   }catch(e){}
 }
+/* 瀏覽器「上一頁／下一頁」：每次換頁新增一筆瀏覽紀錄，離開時記下捲動位置與篩選條件，返回時還原（只存在記憶體） */
+var HID=0,HMAX=0,HSNAP={};
+function hSave(){
+  try{var s={y:window.pageYOffset||0,q:state.q,yr:Array.from(state.yr),sel:{}};
+    DIMS.forEach(function(d){s.sel[d.key]=Array.from(state.sel[d.key]);});HSNAP[HID]=s;}catch(e){}
+}
+function hPush(token){
+  try{
+    if("#"+token===(location.hash||"#home")){history.replaceState({ia:HID},"","#"+token);return;}
+    hSave();history.replaceState({ia:HID},"",location.href);
+    if("scrollRestoration" in history)history.scrollRestoration="manual";
+    var n=++HMAX;history.pushState({ia:n},"","#"+token);HID=n;
+  }catch(e){}
+}
+window.addEventListener("popstate",function(e){
+  var st=e.state;if(!st||typeof st.ia!=="number")return;
+  saveTab();LASTY=0;hSave();HID=st.ia;if(HID>HMAX)HMAX=HID;
+  var s=HSNAP[HID],t=location.hash.slice(1)||"home";
+  if(s){state.q=s.q;state.yr.clear();s.yr.forEach(function(v){state.yr.add(v);});
+    DIMS.forEach(function(d){state.sel[d.key].clear();(s.sel[d.key]||[]).forEach(function(v){state.sel[d.key].add(v);});});}
+  route(t);
+  restoreTab({token:current,y:s?s.y:0,fopen:null});
+});
 function go(token,opts){
   saveTab();LASTY=0;
   var _m=(opts&&opts.restore)?pendingTab(token):null;
   if(!_m&&opts&&opts.back){var _k=tabOf(token);if(_k&&token===_k&&tabOf(current)===_k&&current!==token&&LISTMEM[_k])_m=LISTMEM[_k];}
   if(_m)token=_m.token;
-  try{history.replaceState(null,"","#"+token);}catch(e){}
+  hPush(token);
   route(token);
   if(_m){restoreTab(_m);return;}
   if(token.indexOf("method-")===0){var _el=document.getElementById("m-"+token.slice(7));if(_el){_el.scrollIntoView();return;}}
