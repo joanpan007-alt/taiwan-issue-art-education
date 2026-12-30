@@ -510,6 +510,20 @@ nav #nav > li:not(:last-child) > a[aria-current="page"]{font-size:1.18em;transit
 .page-title,.dhead{background:#167068;box-shadow:0 0 0 100vmax #167068;--on-band-soft:#EEF9F6}
 .page-title.aboutband{background:var(--band-teal);box-shadow:0 0 0 100vmax var(--band-teal);--on-band-soft:#D5EDE9}
 nav #nav > li:not(:last-child):has(> a[aria-current="page"]){background:#167068}
+/* 手機：分頁排成兩排，第二排疊在第一排前面，像資料夾標籤 */
+@media (max-width:640px){
+nav #nav{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,max-content) 1fr;gap:0;align-items:stretch}
+nav #nav > li:nth-child(1){grid-area:1/1}nav #nav > li:nth-child(2){grid-area:1/2}nav #nav > li:nth-child(3){grid-area:2/1}nav #nav > li:nth-child(4){grid-area:2/2}nav #nav > li:last-child{grid-area:2/3}
+nav #nav > li:nth-child(-n+2):not(:last-child){padding-bottom:14px}
+nav #nav > li:nth-child(n+3):not(:last-child){margin-top:-14px}
+nav #nav > li:nth-child(even):not(:last-child){margin-left:-12px;padding-left:12px}
+nav #nav > li:nth-child(3){z-index:8}nav #nav > li:nth-child(4){z-index:7}
+nav #nav > li:nth-child(-n+2):not(:last-child):has(> a[aria-current="page"]){z-index:6}
+nav #nav > li:nth-child(n+3):not(:last-child):has(> a[aria-current="page"]){z-index:9}
+nav #nav > li:last-child{align-self:end;justify-self:end;margin-left:8px;white-space:nowrap}
+nav #nav .navplan{top:-7px;bottom:auto;right:-14px}
+}
+@media (max-width:480px){nav #nav > li:not(:last-child) > a{padding:10px 9px;font-size:.94rem;line-height:1.5}nav #nav > li:not(:last-child) > a[aria-current="page"]{font-size:1.04rem}nav #nav > li:last-child > a{font-size:.94rem}}
 /* 首頁：社會議題分布橫條圖（桌機兩欄、先左後右；手機單欄） */
 .ibars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:2px 40px}
 @media(min-width:861px){.ibars{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(var(--ibrows,6),auto);grid-auto-flow:column}}
