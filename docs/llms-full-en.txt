@@ -6,12 +6,12 @@
 - Each case has a verification status. "Pending verification" means newly added and awaiting expansion, or currently supported by a single source. The live platform is the source of truth.
 - This is the English version. The full Traditional Chinese text is in llms-full.txt.
 - Licence: the project's own writing is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); attribution required. The original reports and official pages the cases cite belong to their publishers and are not covered by this licence.
-- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-28
-- Contents: 159 cases, 99 terms, 14 teaching methods
+- Site: https://joanpan007-alt.github.io/  Platform: https://joanpan007-alt.github.io/taiwan-issue-art-education/  Updated: 2026-12-30
+- Contents: 166 cases, 100 terms, 14 teaching methods
 
 ---
 
-# Cases (159)
+# Cases (166)
 
 ## K01 Opening Gangshan: Boxes of Memory (Exhibition 2.0)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k01.html
@@ -2652,6 +2652,7 @@ Verified: Lu Pei-yi's study (academic) and the ArtEmperor report corroborate tha
 - 呂佩怡〈轉向「藝術/社會」：社會參與藝術實踐研究〉（國藝會 2015 委託研究計畫案）：把《樹梅坑溪環境藝術行動》(2010–2012) 列為『以藝術作為社會變革之方法』，載其為國藝會 2010 視覺藝術策展專案獎助、含五個子計畫（樹梅坑溪早餐會、流動博物館、與植物有染、我校門前有小溪、社區劇場），引吳瑪悧『藝術扮演…: https://www.ncafroc.org.tw/
 - 〈樹梅坑溪環境藝術行動 奪台新藝術獎視覺藝術類大獎〉（非池中藝術網，ETtoday 2013-05-23 刊載）：載吳瑪悧及竹圍工作室之《樹梅坑溪環境藝術行動》2013-05-11 獲第 11 屆台新藝術獎視覺藝術類年度大獎、提出『以水連結破碎土地』、以約 10 公里河流串起山林豬舍高樓捷運站、由六項文化行動組成、與…: https://www.ettoday.net/news/20130523/210742.htm
 - 董維琇〈臺灣環境美學復興：社會參與式藝術實踐與地方藝術祭的啟示〉（《藝術評論》第 43 期，2022，頁 219–254）：將吳瑪悧與竹圍工作室合作策劃的《樹梅坑溪環境藝術行動》(2011–2012) 列為以藝術介入環境議題的代表案例，並述竹圍工作室在 2012 年計畫結束後仍以同一概念向外延伸: https://ericdata.com/tw/detail.aspx?no=906085
+- 陳育菁〈吳瑪悧的女性主義藝術實踐〉（《臺北市立大學學報・人文社會類》52(2)，2021-12，頁 33–50；學術期刊）：把〈樹梅坑溪環境藝術行動〉放在吳瑪悧的創作脈絡中討論，稱其為生態女性主義的回應與轉化、修復性生態藝術的實踐，並寫到專家、居民與土地的連結與居民身體參與；內文僅見一處年份「2009」（頁 37），…: https://research1.utaipei.edu.tw/var/file/5/1005/img/879518119.pdf
 
 ---
 
@@ -5630,7 +5631,240 @@ Verified by the user’s manual review on 27 December 2026, not by independent c
 
 ---
 
-# Glossary (99)
+## K161 Awake in Your Skin: the Fabric Playing Workshop
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k161.html
+- Status: Verified
+- Place and year: Fabric Playing Workshop, Taipei; the quilts were shown in 2001 at the opening of the contemporary art museum, 2000–2004 (Wu joined the workshop in 1999)
+- Team / organiser: Wu Mali; members of the Fabric Playing Workshop of the Taipei Awakening Association
+
+### Summary
+From 1999 the artist Wu Mali was invited to join a fabric workshop run by a women’s association in Taipei. Most members were married, middle-aged homemakers. Together they made Quilts of the Heart, Theatre Under the Skirt and The Empress’s New Clothes, known as Awake in Your Skin.
+
+The quilts were made in late 2000. In the first four sessions a counsellor, Lin Fang-hao, led members in looking back on their own lives. Each woman then used cloth that dealers had discarded to make a quilt telling her own story. Finally they sewed a red heart-shaped bed proposed by Wu, shown in 2001.
+
+For The Empress’s New Clothes, members made garments and wore them in the street, using humour to say who they were. The film-maker Chien Wei-ssu recorded the workshop.
+
+### What the sources say
+In an article by Taiwan’s public broadcaster, Wu says she wants a work to grow out of a shared process rather than be decided by her. She hopes to help these women see their own lives, because seeing makes change possible.
+
+### Takeaways for teaching
+Let people speak from experience first and make things second; skill does not matter. Individual works are finished before they are joined, so no one’s story is lost in the group piece. Sharing private experience needs trust, and people must be free to stay silent.
+
+### Techniques
+- Ask each person to make “my quilt” from old cloth, telling a story of her own.
+- Begin with the story of a personal object, and only then decide what to make.
+- Finish the individual works first, then make one large piece together.
+
+### Verification note
+Verified: the broadcaster’s article and the journal paper are by different authors and institutions and agree on the core facts. The film-maker’s text adds detail, but she recorded the project and is not a full outsider.
+
+### Sources (original titles and links)
+- 公視《觀點同不同》〈從女性主義實踐到在地環境關懷，吳瑪悧用藝術行動雕塑世界〉（邱顯忠，2024-01-08）: https://issues.ptsplus.tv/articles/7432/
+- 陳育菁〈吳瑪悧的女性主義藝術實踐〉，《臺北市立大學學報・人文社會類》52 卷 2 期（2021）: https://research1.utaipei.edu.tw/var/file/5/1005/img/879518119.pdf
+- 簡偉斯〈《玩布姊妹》的心靈被單〉（轉載自《台灣日報》；作者為工作坊的紀錄片導演）: https://bongchhi.frontier.org.tw/archives/4236
+
+---
+
+## K162 Works from the Wellness Workshops for Taiwanese “Comfort Women” Survivors
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k162.html
+- Status: Verified
+- Place and year: Taipei: the foundation’s workshops; Bopiliao Historic Block (2013); a gallery on Dihua Street (2014); Ama Museum (2017), Workshops from 1996; works shown in 2013, 2014 and 2017
+- Team / organiser: Survivors who took part in the workshops; organised by the Taipei Women’s Rescue Foundation
+
+### Summary
+“Comfort women” refers to women whom the Japanese military forced into sexual slavery during the Second World War. Since 1996 the Taipei Women’s Rescue Foundation has run wellness workshops for survivors in Taiwan, using talking, drama, art and relaxation to help them face their trauma.
+
+The grandmothers had mostly been the subjects of other people’s photographs. In the workshops they took up cameras themselves. Grandma Lien-hua waited more than ten minutes to photograph a butterfly resting on a flower. In 2013 an exhibition at Bopiliao showed photographs by three of them with their own words beside the images; five more were shown on Dihua Street in 2014.
+
+In 2017 the Ama Museum published Warriors and Rainbows, a book of 44 works by five grandmothers, including drawings, blown-ink paintings, masks and collages.
+
+### What the sources say
+In 2014 the foundation’s director, Kang Shu-hua, said that Grandma Lien-hua was nearly 87 when she waited more than ten minutes for the butterfly, and called the grandmothers artists of life. She added that the activities helped them like their own bodies again.
+
+### Takeaways for teaching
+With the camera in her hands, a person is no longer only a victim but someone who decides what others see. The workshops were therapeutic and backed by long-term support, so schools should not copy them; reading the works in class is suitable, and no student should be asked to reveal trauma. A study by Cheng Li-jung also notes that the 2013 exhibition took a gentle, positive tone that played down controversy.
+
+### Techniques
+- Hand the camera to the person concerned; she decides what to photograph and how to explain it.
+- Show the maker’s own words beside the work instead of having others explain it.
+
+### Verification note
+Verified: China Times and PTS reported separately, and a journal article corroborates them. Details of the 2017 book come from one report based mainly on the foundation’s account.
+
+### Sources (original titles and links)
+- 中時新聞網〈「與身體和好」 慰安婦療傷歷程展〉（洪欣慈，2014-05-06）: https://www.chinatimes.com/realtimenews/20140506006184-260508
+- 公視新聞網〈莫忘慰安婦 婦援會籌建人權博物館〉（許恆慈、陳立峰，2014-05-06）: https://news.pts.org.tw/article/268466
+- 鄭莉蓉〈慰安婦創傷的策展建構與觀眾詮釋：《堅強的理由》個案研究〉，《博物館與文化》13 期（2017）: https://www.tmaroc.org.tw/activity/jmc/download/%E7%AC%AC%E5%8D%81%E4%B8%89%E6%9C%9F%E5%85%A8%E6%96%87/13_3.pdf
+- 風傳媒〈「阿嬤家」開館周年〉（2017-12-23；以婦援會說法為主）：《勇士與彩虹》: https://www.storm.mg/article/376407
+
+---
+
+## K163 Taitung Gender Theatre (Encounter, Healing; Blossoming; Walking Together)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k163.html
+- Status: Pending verification
+- Place and year: Taitung County; the 2025 production was staged at Le Ark, From 2022; Encounter, Healing (2024), Blossoming (2025), Walking Together (2026)
+- Team / organiser: Taitung County Government Social Affairs Department; run in 2024 by the Garden of Hope Foundation’s Taitung office and staged with the Taitung Theatre Troupe in 2025 and 2026; amateur performers
+
+### Summary
+Since 2022 the Taitung County Government has used theatre to promote gender equality. In recent years local people have taken the stage themselves.
+
+In 2024 twelve amateurs performed Encounter, Healing after more than two months of workshops and rehearsals. The Garden of Hope Foundation, which ran the project, states that the pieces came from its existing work Shidi, on subjects such as sexual abuse in the family, the courts and violence against sexual minorities.
+
+In 2025 Blossoming was made with the Taitung Theatre Troupe, directed by Liu Mei-ying and written by Wu Hsueh-ju. True stories from 25 amateurs were adapted into the script, and two shows drew more than 300 people. Walking Together followed in 2026, on family relations, expressing feelings and self-acceptance.
+
+### What the sources say
+The county government says it wants to turn gender issues into stories close to daily life, so that people can understand others through different roles. The foundation’s article records the performers’ feelings: one found parts of the script hard to look at because of her own past; others felt safe enough in the group to show emotion.
+
+### Takeaways for teaching
+Reading an existing script in 2024 before staging personal stories in 2025 is an order worth borrowing: it gives people time to know the subject and build trust. When the subject is violence, professionals should be present and people must be able to refuse a role. One member was given the role she least wanted, that of a perpetrator.
+
+### Techniques
+- Read an existing script together first; talk about personal experience only once the subject is familiar.
+- Use movement and improvisation to develop participants’ true stories into scenes.
+
+### Verification note
+To be verified: the news reports rely mainly on the county’s account and the foundation ran the project, so none counts as independent corroboration.
+
+### Sources (original titles and links)
+- 勵馨基金會〈從《拾蒂》長出新生之花──《相遇·相癒》演出台東的性別故事〉（2024-12-19；執行單位）: https://www.goh.org.tw/projects/story-shidi/
+- The Hub News〈臺東縣府《綻放》劇場計畫 邀素人演員用故事說出性別觀點〉（池文中，2025-07-09）: https://www.thehubnews.net/archives/524805
+- 台灣新聞雲〈2025臺東性別劇場《綻放》開放免費索票〉（王頎澔，2025-09-02）: https://886.news/archives/285883
+- 好報〈性別平等不是口號！臺東《綻放》劇場讓性別議題走進日常〉（朱達志，2025-09-18，Yahoo 新聞轉載）: https://tw.news.yahoo.com/%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E4%B8%8D%E6%98%AF%E5%8F%A3%E8%99%9F-%E8%87%BA%E6%9D%B1-%E7%B6%BB%E6%94%BE-%E5%8A%87%E5%A0%B4%E8%AE%93%E6%80%A7%E5%88%A5%E8%AD%B0%E9%A1%8C%E8%B5%B0%E9%80%B2%E6%97%A5%E5%B8%B8-135309424.html
+- 〈不同行，也行！臺東性別素人劇場《同行》登台〉（朱達志，2026-10-29，蕃新聞）: https://n.yam.com/Article/20261029333201
+
+---
+
+## K164 If I Were (Phoebe Man)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k164.html
+- Status: Pending verification
+- Place and year: URS27W, Taipei (2015); College of Social Sciences lobby, National Taipei University (later show), December 2015; later show c. 2025
+- Team / organiser: Phoebe Man (Hong Kong artist); organised in 2015 by the Taipei Women’s Rescue Foundation; later show curated with Kang Shu-hua, Department of Social Work, National Taipei University
+
+### Summary
+In December 2015 the Hong Kong artist Phoebe Man presented If I Were in Taipei. Visitors chose among four roles: a Japanese soldier, a young woman during the war, a “comfort woman” survivor and a bystander. They imagined being that person and wrote what they would say or do.
+
+More than 500 works by young people from Taiwan and Hong Kong were on show, and brushes and other materials were provided so that visitors could make their own.
+
+She later designed three colouring cards on #MeToo: victim, perpetrator and bystander. Staff and students of National Taipei University and people from Sanxia, Shulin and Yingge took part. Students made nearly 100 works, and 91 more were collected at the venue in ten days.
+
+### What the sources say
+In 2015 Man said that socially engaged art asks the maker to enter historical situations and roles with empathy. Its material is people’s lives rather than ordinary paper and paint, and she hopes it can change society and how people think.
+
+### Takeaways for teaching
+The bystander is a role too, and it lets students ask what they could do when violence happens. Asking people to imagine a perpetrator or survivor carries risk: it can become guesswork and may distress those with similar experience. Make taking part optional and have support information ready.
+
+### Techniques
+- Give out role cards and ask people to complete “If I were a bystander, I would…”.
+- Use colouring cards so that people who cannot draw or do not wish to speak can still join.
+
+### Verification note
+To be verified: one independent report covers the 2015 show and one unsigned article based on the university’s account covers the later one. They describe different editions and cannot corroborate each other.
+
+### Sources (original titles and links)
+- 自由時報〈「如果我是」慰安婦人權展 多元視角想像性暴力〉（葉冠妤，2015-12-10）: https://news.ltn.com.tw/news/life/breakingnews/1535686
+- Yahoo 新聞〈文晶瑩X台北大學藝術展 籲關注性別暴力〉（內容以校方說法為主，未署名）: https://tw.news.yahoo.com/%E6%96%87%E6%99%B6%E7%91%A9x%E5%8F%B0%E5%8C%97%E5%A4%A7%E5%AD%B8%E8%97%9D%E8%A1%93%E5%B1%95-%E7%B1%B2%E9%97%9C%E6%B3%A8%E6%80%A7%E5%88%A5%E6%9A%B4%E5%8A%9B-123854420.html
+
+---
+
+## K165 Women’s Theatre Festival (Nüjie)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k165.html
+- Status: Verified
+- Place and year: Taipei: B-Side (1996), Crown Theatre (second edition), National Theater and Concert Hall (2017), Founded in 1996 and held roughly every four years; third edition 2004, fourth 2008, fifth 2012, sixth 2017
+- Team / organiser: Founded in 1996 by Hsu Ya-hung; later editions were organised in turn by women theatre-makers, with Chu Chien-yi as curator in 2017
+
+### Summary
+In 1996 Hsu Ya-hung called women theatre-makers together at B-Side in Taipei for the first festival. It began as a way to give women resources and a place to be seen, without using feminism as its banner.
+
+It was held roughly every four years: the third edition in 2004, the fourth in 2008 and the fifth in 2012. Feminist, queer, trans and environmental themes gradually came in.
+
+The sixth edition, in 2017, was the first with a curatorial theme, “goddess”. Thirteen teams performed in places such as the car park, stairwells and costume workshop of the National Theater and Concert Hall, on childbirth, images of women and sex work.
+
+### What the sources say
+The 2017 curator, Chu Chien-yi, compared audiences moving through the spaces to a Mazu procession. Lan Bei-chih, a long-time participant, asked in 2019 whether a women-only festival is still needed now that society promotes gender equality.
+
+### Takeaways for teaching
+Ask students to count the women makers in their textbooks, then discuss who gets to be seen. Lan’s question also makes a good debate: is a women-only festival still needed? Professional theatre-makers lead this case and the public is mainly the audience, so it is not an example of community co-creation.
+
+### Techniques
+- Look for places to perform outside the theatre, such as car parks and stairwells.
+- Count the women makers in a programme or textbook, then discuss the reasons.
+
+### Verification note
+Verified: the performing arts magazine and Business Next corroborate the festival’s existence, its women-led character and its history. Lan is a participant. The magazine is published by the venue of the 2017 edition, so details of that edition rest on a single source.
+
+### Sources (original titles and links)
+- 表演藝術雜誌〈2017女節 喚醒每個人心中的「女」〉（白斐嵐，2017-07）: https://par.npac-ntch.org/tw/article/doc/ERACQZUVFM
+- 表演藝術雜誌「女節」歷年文章列表（1996–2017）：創辦人、歷屆年份與場地: https://par.npac-ntch.org/article/tag/9684
+- 數位時代〈台灣唯一「全女性」的劇場創作團隊〉（2004-06-01）: https://www.bnext.com.tw/article/5519/BN-ARTICLE-5519
+- 藍貝芝，《婦研縱橫》111 期（2019）；作者 2004 年起參與女節: https://gender.psc.ntu.edu.tw/wp-content/uploads/wgsf/111/111.26-%E8%97%8D%E8%B2%9D%E8%8A%9D.pdf
+
+---
+
+## K166 Song of Asian Foreign Brides in Taiwan (Lulu Shur-tzy Hou)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k166.html
+- Status: Verified
+- Place and year: Pingtung and Meinong (Kaohsiung), Taiwan, and southern Vietnam; the third part was shown at Kuandu Museum of Fine Arts, Taipei, in 2009, 2005–2009, in three parts
+- Team / organiser: Lulu Shur-tzy Hou
+
+### Summary
+From 2005 Lulu Hou worked through support groups in Pingtung and Meinong to visit women from Southeast Asia who had married into southern Taiwan, making portraits of them and their families.
+
+The series has three parts. For the third she went to southern Vietnam, spent three weeks interviewing the women’s parents through translators, and set their words into the images. Thirty-six pairs were shown at Kuandu Museum of Fine Arts in 2009.
+
+Her early work questioned how men look at women. This series goes on to ask how Taiwanese look at these women, and how people are ranked by wealth.
+
+### What the sources say
+According to a 2009 Taipei Times report, Hou’s early work dealt with the male gaze. This series continues that question and also criticises the Taiwanese gaze and a way of looking that measures people by money.
+
+### Takeaways for teaching
+How does a photograph change once the sitter’s words are added? Students can also discuss who decides how the story is told, the photographer or the person photographed. “Foreign bride” and “Asian bride” were terms of the time; “new immigrant” is now more common, and this should be explained.
+
+### Techniques
+- Return to the same people over several years and record how their lives change.
+- Set the sitters’ words beside the photographs and ask students to compare the images with and without text.
+
+### Verification note
+Verified: a Taipei Times report and a Kaohsiung Museum of Fine Arts collection text, by different authors and institutions, agree on the series, its subject and the visits to Vietnam. The interviews and the 36 pairs appear only in the Taipei Times.
+
+### Sources (original titles and links)
+- Taipei Times 報導（Blake Carter，2009-08-19）：《望向彼方──亞洲新娘之歌 III》: https://taipeitimes.com/News/feat/archives/2009/08/19/2003451484
+- 高雄市立美術館藏品說明《越界與認同－亞洲新娘之歌 II》（陳泰松撰）: https://collections.culture.tw/kmfa_collectionsweb/collection.aspx?GID=M6MSMQMA
+
+---
+
+## K167 Her Spectrum: a Citizen-Curated Exhibition
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/case/k167.html
+- Status: Pending verification
+- Place and year: Art museum of the Hsinchu County Cultural Affairs Bureau, 22 July – 9 August 2026
+- Team / organiser: Organised by the Cultural Affairs Bureau, Hsinchu County; run by a local studio; curatorial adviser Lin Chih-feng; 25 citizen curators
+
+### Summary
+In the summer of 2026 twenty-five citizen curators put together an exhibition about women at the Hsinchu County Cultural Affairs Bureau. They did not make the works; they learned to be curators.
+
+Guided by an adviser, they chose 42 works from the Art Bank collection and shared in interpreting them, planning the space and writing the texts, asking why women artists so often go unseen.
+
+The bureau has run its Art Platform since 2023. For two years it led public discussion about building a county art museum; this time people made an actual exhibition.
+
+### What the sources say
+The bureau says it hopes gender equality will go beyond official messages and enter public space through art. The subtitle, “unsigned colours”, refers to women artists who were denied visibility by the limits of their time or by gender bias.
+
+### Takeaways for teaching
+People who cannot draw can still take part in art: choosing works, ordering them and writing about them are all ways of expressing a view. In class, give groups ten images, let them choose three and explain why these belong together.
+
+### Techniques
+- Ask participants to choose works together and explain why they belong together.
+- Let participants write the exhibition texts in their own words.
+
+### Verification note
+To be verified: the bureau’s page is first-party, and the news report relies mainly on the county’s account.
+
+### Sources (original titles and links)
+- 新竹縣政府文化局展覽頁（主辦單位）: https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=024007CA-038E-4EF9-8934-094D3EC64FA9&id=9530555f-7d68-40f7-ab9a-6b34e94b8d70
+- 互傳媒〈新竹縣42件女性藝術展 25位公民共同策展〉（宋旭志，2026-07-25）: https://n.yam.com/Article/20260725397962
+
+---
+
+# Glossary (100)
 
 ## Term: Issue-based art (議題本位藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/issue-art.html
@@ -5650,7 +5884,7 @@ In the international art-education literature the approach is well defined. Atki
 
 ## Term: Socially engaged art (社會參與式藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sea.html
-- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117, K119, K120, K121, K122, K123, K124, K125, K126, K130, K131, K132, K134, K157
+- Related cases: K79, K13, K14, K12, K20, K37, K34, K57, K17, K40, K49, K51, K60, K61, K63, K65, K78, K66, K68, K67, K70, K75, K76, K77, K22, K23, K41, K50, K53, K80, K81, K82, K83, K84, K85, K86, K87, K88, K91, K92, K93, K94, K104, K105, K106, K112, K113, K116, K117, K119, K120, K121, K122, K123, K124, K125, K126, K130, K131, K132, K134, K157, K161, K162, K164, K160
 
 Definition: Art practice that treats the real participation of people and communities as part of the work, through collaboration and interaction, where process often matters as much as the result.
 
@@ -5666,7 +5900,7 @@ In Education for Socially Engaged Art (Chinese ed. trans. Wu Dai-Rong and Su Yao
 
 ## Term: Community art (社區藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-art.html
-- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111, K127, K129, K124, K125, K128, K130, K146, K148, K149, K150, K151, K154, K155, K156, K158
+- Related cases: K113, K114, K107, K108, K110, K109, K62, K98, K92, K93, K86, K87, K88, K81, K01, K07, K23, K10, K33, K03, K52, K54, K09, K11, K25, K26, K29, K41, K46, K48, K49, K51, K58, K61, K78, K72, K76, K77, K83, K97, K111, K127, K129, K124, K125, K128, K130, K146, K148, K149, K150, K151, K154, K155, K156, K158, K163, K167
 
 Definition: Art activities carried out within a particular community, interacting with or made together with its residents.
 
@@ -5690,7 +5924,7 @@ Under the Regulations for Public Art Installation, an installation plan must inc
 
 ## Term: Arts education (藝術教育)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/art-ed.html
-- Related cases: K31, K04, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117, K122, K126, K127, K128, K131, K132, K134, K151
+- Related cases: K31, K04, K09, K37, K38, K39, K59, K43, K50, K64, K78, K66, K68, K67, K76, K104, K105, K106, K114, K117, K122, K126, K127, K128, K131, K132, K134, K151, K160
 
 Definition: Education that cultivates aesthetic sense, expression and understanding through learning and making art, often in schools or communities.
 
@@ -5716,7 +5950,7 @@ Platform note: no Chinese or English source was found that formally defines this
 
 ## Term: Curation (策展)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/curation.html
-- Related cases: K116, K94, K95, K92, K93, K80, K79, K31, K10, K15, K18, K35, K36, K55, K57, K59, K05, K17, K30, K39, K45, K46, K47, K64, K65, K78, K07, K85, K96, K97, K100, K102, K103, K110, K112, K123, K134, K140
+- Related cases: K116, K94, K95, K92, K93, K80, K79, K31, K10, K15, K18, K35, K36, K55, K57, K59, K05, K17, K30, K39, K45, K46, K47, K64, K65, K78, K07, K85, K96, K97, K100, K102, K103, K110, K112, K123, K134, K140, K167
 
 Definition: The work of planning an exhibition - setting its theme, selecting works and arranging how they are interpreted and shown.
 
@@ -5728,7 +5962,7 @@ The platform labels projects presented as exhibitions and planned by a curatoria
 
 ## Term: Arts festivals (藝術節與藝術祭)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/festival.html
-- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K127, K129, K124, K125, K126, K131, K132, K158
+- Related cases: K112, K113, K85, K84, K80, K83, K22, K23, K27, K07, K32, K34, K53, K54, K56, K58, K16, K19, K41, K42, K45, K46, K47, K48, K49, K50, K62, K78, K79, K89, K90, K91, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K127, K129, K124, K125, K126, K131, K132, K158, K165
 
 Definition: An arts event that concentrates performances, workshops and activities within a set period, often staged in a particular place.
 
@@ -5740,7 +5974,7 @@ The platform groups festivals with residencies because the two often appear toge
 
 ## Term: Artist residency (駐村)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/residency.html
-- Related cases: K89, K90, K91, K79, K19, K16, K23, K34, K56, K22, K27, K32, K41, K42, K45, K46, K47, K48, K49, K50, K53, K54, K58, K62, K78, K80, K83, K84, K85, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K112, K113, K124, K125, K126, K129, K131, K132
+- Related cases: K89, K90, K91, K79, K19, K16, K23, K34, K56, K22, K27, K32, K41, K42, K45, K46, K47, K48, K49, K50, K53, K54, K58, K62, K78, K80, K83, K84, K85, K92, K93, K94, K95, K96, K97, K98, K99, K100, K101, K102, K103, K107, K108, K111, K112, K113, K124, K125, K126, K129, K131, K132, K165, K158
 
 Definition: An arrangement in which an artist stays in a place for a period to research and create there.
 
@@ -5752,7 +5986,7 @@ In issue-based projects, residencies often give artists time to get to know a pl
 
 ## Term: Co-creation (共創／共同創作)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/co-creation.html
-- Related cases: K113, K86, K87, K88, K84, K81, K83, K17, K01, K20, K13, K37, K34, K54, K57, K09, K23, K41, K61, K65, K78, K127, K128, K151
+- Related cases: K113, K86, K87, K88, K84, K81, K83, K17, K01, K20, K13, K37, K34, K54, K57, K09, K23, K41, K61, K65, K78, K127, K128, K151, K161
 
 Artists and participants decide on and complete the work together, rather than the artist creating alone.
 
@@ -5788,7 +6022,7 @@ Many cases use residents' spoken accounts as material, for example Hou Shu-tzu's
 
 ## Term: Photovoice (影像發聲)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/photovoice.html
-- Related cases: K14
+- Related cases: K14, K162
 
 A method where participants photograph their own lives, then discuss and speak out together.
 
@@ -5959,7 +6193,7 @@ Among the platform's cases, the Yijia Art Museum project envisions turning the v
 
 ## Term: Installation art (裝置（裝置藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/installation.html
-- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125, K132, K134, K136, K153, K155, K159
+- Related cases: K02, K13, K17, K23, K34, K52, K56, K57, K58, K01, K06, K07, K09, K12, K18, K19, K20, K22, K24, K25, K26, K27, K29, K36, K42, K45, K46, K48, K49, K60, K62, K63, K65, K66, K68, K74, K75, K77, K80, K82, K83, K84, K85, K86, K87, K88, K89, K90, K91, K94, K95, K96, K97, K99, K100, K101, K102, K103, K107, K108, K110, K112, K113, K116, K118, K128, K120, K121, K123, K125, K132, K134, K136, K153, K155, K159, K161, K164
 
 Large-scale, mixed-media work, often made for a specific place or time, in which the whole space is the work.
 
@@ -5971,7 +6205,7 @@ In the platform's "art form" filter, installation is one of the most common form
 
 ## Term: Sound art (聲音（聲音藝術）)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/sound-art.html
-- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113, K120, K121, K122, K126, K130, K154
+- Related cases: K34, K32, K13, K26, K29, K04, K16, K18, K27, K40, K44, K45, K47, K48, K80, K84, K112, K113, K120, K121, K122, K126, K130, K154, K156
 
 Art that uses sound as both its medium and its subject.
 
@@ -6085,7 +6319,7 @@ Among the platform's cases, the Romantic Route 3 Art Festival (K22) and its seco
 
 ## Term: Individual artist's work (藝術家個人創作)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/solo-artist.html
-- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118, K133, K135, K136, K137, K138, K139, K140, K141, K142, K143, K144, K145, K147, K152, K153, K159
+- Related cases: K06, K08, K55, K69, K70, K71, K72, K73, K74, K75, K115, K118, K133, K135, K136, K137, K138, K139, K140, K141, K142, K143, K144, K145, K147, K152, K153, K159, K166
 
 Definition: Work conceived and made by an artist alone, without resident co-creation (the platform's category, used as a contrast to participatory practice).
 
@@ -6241,7 +6475,7 @@ This is a platform rule, not a judgement that the reports are unreliable: a pres
 
 ## Term: Community theatre (社區劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/community-theatre.html
-- Related cases: K41, K51, K61, K129, K146, K149, K150, K157
+- Related cases: K41, K51, K61, K129, K146, K149, K150, K157, K163
 
 Definition: A form of theatre taken part in by residents themselves, developed through collective improvisation and not aimed at professional performance.
 
@@ -6279,7 +6513,7 @@ The platform's "urban development" issue tag is broader than urban renewal and a
 
 ## Term: New immigrants (新住民)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/new-immigrants.html
-- Related cases: K117, K05
+- Related cases: K117, K05, K166
 
 People who have settled in Taiwan. The term used to mean mainly foreign and mainland-Chinese spouses; the New Immigrants Basic Act of 2024 widens it to professional and skilled migrants, but its effective date has not been announced.
 
@@ -6506,7 +6740,7 @@ In Taiwan this lineage is usually called People's Theatre. The same article note
 
 ## Term: Participatory Art (參與式藝術)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/participatory-art.html
-- Related cases: K116, K112, K113, K104, K105, K106, K108, K110, K41, K94, K95, K98, K92, K93, K89, K90, K91, K86, K87, K88, K84, K80, K81, K83, K79, K01, K10, K11, K12, K13, K14, K17, K18, K20, K51, K34, K57, K19, K27, K60, K63, K65, K78, K128, K129
+- Related cases: K116, K112, K113, K104, K105, K106, K108, K110, K41, K94, K95, K98, K92, K93, K89, K90, K91, K86, K87, K88, K84, K80, K81, K83, K79, K01, K10, K11, K12, K13, K14, K17, K18, K20, K51, K34, K57, K19, K27, K60, K63, K65, K78, K128, K129, K164
 
 Definition: Art in which the audience's or public's intervention and interaction themselves constitute the work, turning viewers from onlookers into the artist's collaborators.
 
@@ -6660,7 +6894,7 @@ Two provisions matter most to the platform's education side: Article 16(2) requi
 
 ## Term: Applied Theatre (應用劇場)
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/applied-theatre.html
-- Related cases: K51, K50, K104, K105, K106, K119, K150, K157, K160
+- Related cases: K51, K50, K104, K105, K106, K119, K150, K157, K160, K163
 
 An umbrella term for using theatre outside conventional stages, with particular groups and in particular settings, for educational or social ends, often involving the audience.
 
@@ -6722,6 +6956,21 @@ A cross-disciplinary field that uses arts engagement and arts therapies to promo
 Arts and Health (also Arts in Health, Arts for Health) is a cross-disciplinary field that uses arts engagement and arts therapies to promote health and wellbeing. Since 2019 the World Health Organization (WHO) has tested arts interventions to advance goals such as mental health, suicide prevention and maternal health. Fancourt and Finn's 2019 evidence review for WHO Europe synthesised over 900 publications and is one of the most comprehensive arts-and-health evidence reviews to date.
 
 It commonly takes two forms: introducing artworks into health or care settings to improve the environment and mood, and participatory art-making led by arts practitioners. The platform's social prescribing and Indigenous cultural health stations can be seen as local counterparts.
+
+---
+
+## Term: Feminist Art (女性主義藝術)
+- URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/term/feminist-art.html
+
+Definition: art informed by feminist theory that consciously addresses gender power and women’s experience and questions art history and the art system; Tate defines it by the artist’s conscious engagement, not as all work by women artists.
+
+Tate’s art terms define feminist art as art by artists made consciously in the light of developments in feminist art theory in the early 1970s. The entry starts from Linda Nochlin’s 1971 essay; the first wave explored women’s experience, including intimate body imagery and embroidery and other media seen as ‘women’s work’, with Judy Chicago’s The Dinner Party (1974–1979) as a landmark; later in the 1970s other artists turned to how ‘femininity’ works as a masquerade shaped by social expectation; in the 1980s art historians such as Griselda Pollock and Rozsika Parker examined the gendered language of art history.
+
+In Taiwan, Hsu Ju-ting (Journal of Women’s and Gender Studies) says contemporary women’s art took shape in the women’s liberation and feminist currents of the 1970s, with returning artists and scholars and ‘women’s art’ group shows appearing in the 1980s–90s. She cites Wang Ya-ke for features of feminist art, including foregrounding women’s life experience, raising consciousness and empowering women (as relayed by Hsu), and sums up three modes: body performance or masquerade challenging binary viewing positions, ‘female imagery’, and writing women’s art history. Chen Yu-ching (2021) uses Wu Mali to show a move from critical visual symbols to collaboration with women’s groups (such as ‘Awakening from Your Skin’, from 2004) and ecofeminist environmental action (such as the Shu-mei-keng Creek project).
+
+On the education side, Chen Chiung-hua (2016, Gender Equality Video Network column) reviews the Anglo-American women’s art movement around 1970 and argues that, besides paying special attention to women’s art because it was long neglected, art education should care about the work of every gender.
+
+Platform note: this is a scholarly-concept entry; the platform does not tag existing cases as ‘feminist art’. Chen Yu-ching’s article covers Wu Mali’s practice only and does not extend to other cases. The Tate entry leans Western, Taiwan is covered mainly by one paper (Hsu), Chen Chiung-hua’s column is not peer-reviewed and her course and artwork are self-accounts, and Hsu’s issue and year are still to be checked against the original.
 
 ---
 
@@ -6909,7 +7158,7 @@ Tung Wei-hsiu draws on it to argue that socially-engaged art projects and local 
 
 ## Teaching method: Oral history & object storytelling
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/oral.html
-- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150, K109, K156, K160
+- Cases using this method: K115, K117, K113, K01, K08, K10, K35, K44, K03, K54, K59, K11, K61, K63, K78, K50, K104, K64, K13, K121, K125, K120, K131, K139, K146, K150, K109, K156, K160, K161
 
 Ask participants to bring an object or old photo and enter local and family memory through “the story of this thing”, instead of asking a big question head-on.
 
@@ -6926,7 +7175,7 @@ Local memory, family history, elders; especially kind to people less at ease wit
 
 ## Teaching method: Photovoice
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/photovoice.html
-- Cases using this method: K14, K38, K40, K18
+- Cases using this method: K14, K38, K40, K18, K162
 
 Hand the camera to participants and let them decide what to shoot and how they want to be seen.
 
@@ -6943,7 +7192,7 @@ Migrant workers, youth, often-labelled groups; the point is to hand narrative co
 
 ## Teaching method: Community theatre & collective improvisation
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/theatre.html
-- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150, K111, K157, K160
+- Cases using this method: K124, K115, K38, K41, K50, K51, K61, K105, K104, K119, K146, K149, K150, K111, K157, K160, K163
 
 Don’t teach acting; use theatre games and collective improvisation so residents turn their own lives into a play.
 
@@ -6977,7 +7226,7 @@ Labour, local memory; suits participants who would rather not be seen.
 
 ## Teaching method: Local & found-material making
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/material.html
-- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128, K137, K18, K153, K154, K155, K156
+- Cases using this method: K125, K112, K03, K09, K23, K25, K46, K34, K52, K56, K58, K17, K19, K20, K07, K101, K87, K90, K121, K127, K128, K137, K18, K153, K154, K155, K156, K161
 
 Make work from local or discarded materials — fishing nets, driftwood, marine debris, old banners — so the material itself carries the issue.
 
@@ -7114,7 +7363,7 @@ Idle old houses and ‘mosquito halls’, port towns and old streets, heritage a
 
 ## Teaching method: Long-term fieldwork and gathering on site
 - URL: https://joanpan007-alt.github.io/taiwan-issue-art-education/method/survey.html
-- Cases using this method: K136, K138, K139, K08, K79, K140, K141, K142, K143, K144, K145, K147, K148
+- Cases using this method: K136, K138, K139, K08, K79, K140, K141, K142, K143, K144, K145, K147, K148, K166
 
 The maker returns again and again to the same place, over months or decades, gathering the state of the site and its changes into images or documents that can be taken away. Unlike walking tours, the camera and the notebook are in the maker's hands, not the participants'; unlike creating and performing on site and leaving the work in place, the result does not stay in place but goes back to a gallery or into print. It is one application of fieldwork to issue-based art.
 

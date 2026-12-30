@@ -1,17 +1,17 @@
 {
- "extracted_at": "2026-12-28T03:30:51.796Z",
- "platform_version": "1798354511-cfbb",
+ "extracted_at": "2026-12-30T03:25:20.872Z",
+ "platform_version": "1798589647-dc64",
  "source": "WWMo1NHxCjhQiLoFkzaJmp (UUID eef2679d-2fd9-4781-909a-9514225326a3)",
  "counts": {
-  "cases.json": 159,
-  "terms.json": 99,
+  "cases.json": 166,
+  "terms.json": 100,
   "methods.json": 14,
   "series.json": 34,
   "dims.json": 7,
-  "case_en.json": 159,
-  "terms_en.json": 99,
-  "sources.json": 162,
-  "sources_en.json": 162,
+  "case_en.json": 166,
+  "terms_en.json": 100,
+  "sources.json": 166,
+  "sources_en.json": 166,
   "ui_dict.json": 247
  },
  "note": "線上平台才是真實來源；本目錄為其副本。"

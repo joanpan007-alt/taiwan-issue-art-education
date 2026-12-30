@@ -16,6 +16,7 @@
  },
  {
   "id": "school-elementary",
+  "note_hide": true,
   "type": "fixed",
   "parent": "usr",
   "zh": "國小",
@@ -43,6 +44,7 @@
  },
  {
   "id": "school-junior",
+  "note_hide": true,
   "type": "fixed",
   "parent": "usr",
   "zh": "國中",
@@ -65,6 +67,7 @@
  },
  {
   "id": "school-senior",
+  "note_hide": true,
   "type": "fixed",
   "parent": "usr",
   "zh": "高中",
@@ -83,6 +86,7 @@
  },
  {
   "id": "school-university",
+  "note_hide": true,
   "type": "fixed",
   "parent": "usr",
   "zh": "大學",
@@ -93,16 +97,18 @@
   "area_en": "",
   "desc_zh": "與大專院校合作、或由其師生實際參與的藝術實踐計畫。已獨立成列的學校另立子系列，其餘直接列在本層。",
   "desc_en": "Art practice projects with universities and colleges as partners, or in which their teachers and students took part. Schools that already have their own series keep a sub-series; the rest are listed directly at this level.",
-  "note_zh": "直接列於本層者與其合作學校：K09 高雄大學工藝與創意設計學系（另與正修科技大學合作）、K146 崑山科技大學空間設計系、K151 成功大學（同案另含三慈國小，故亦列於國小）。下層子系列六個：南藝大、北藝大、中山大學、大葉大學、海洋大學、彰化師大——其中大葉大學與彰化師大各只有一案，依 2026-12-19 使用者指示保留既有結構，不套用「兩案才開子系列」的門檻。2026-12-20 新設本層，六個學校子系列由原本直接掛在母系列改掛於此。系列本身不作為來源。",
-  "note_en": "Listed directly at this level, with their partner institutions: K09 the Department of Craft and Creative Design, National University of Kaohsiung (also with Cheng Shiu University); K146 the Department of Space Design, Kun Shan University; K151 National Cheng Kung University (the same case also involves Sanci Primary, so it is also listed under primary). Six sub-series: TNNUA, TNUA, NSYSU, Dayeh, NTOU and NCUE - Dayeh and NCUE have one case each but are kept by the user's instruction of 2026-12-19, so the two-case threshold does not apply to them. This level was created on 2026-12-20 and the six school sub-series moved here from the parent series. This series entry itself is not a source.",
+  "note_zh": "直接列於本層者與其合作學校：K09 高雄大學工藝與創意設計學系（另與正修科技大學合作）、K146 崑山科技大學空間設計系、K151 成功大學（同案另含三慈國小，故亦列於國小）、K164 國立臺北大學社會工作學系。下層子系列六個：南藝大、北藝大、中山大學、大葉大學、海洋大學、彰化師大——其中大葉大學與彰化師大各只有一案，依 2026-12-19 使用者指示保留既有結構，不套用「兩案才開子系列」的門檻。2026-12-20 新設本層，六個學校子系列由原本直接掛在母系列改掛於此。系列本身不作為來源。",
+  "note_en": "Listed directly at this level, with their partner institutions: K09 the Department of Craft and Creative Design, National University of Kaohsiung (also with Cheng Shiu University); K146 the Department of Space Design, Kun Shan University; K151 National Cheng Kung University (the same case also involves Sanci Primary, so it is also listed under primary); K164 the Department of Social Work, National Taipei University. Six sub-series: TNNUA, TNUA, NSYSU, Dayeh, NTOU and NCUE - Dayeh and NCUE have one case each but are kept by the user's instruction of 2026-12-19, so the two-case threshold does not apply to them. This level was created on 2026-12-20 and the six school sub-series moved here from the parent series. This series entry itself is not a source.",
   "cases": [
    "k09",
    "k146",
-   "k151"
+   "k151",
+   "k164"
   ]
  },
  {
   "id": "tnnua-usr",
+  "note_hide": true,
   "type": "fixed",
   "parent": "school-university",
   "zh": "南藝大",
@@ -331,7 +337,8 @@
    "k126",
    "k131",
    "k132",
-   "k158"
+   "k158",
+   "k165"
   ]
  },
  {
@@ -395,7 +402,12 @@
    "k155",
    "k156",
    "k157",
-   "k159"
+   "k159",
+   "k161",
+   "k162",
+   "k163",
+   "k164",
+   "k166"
   ]
  },
  {
@@ -453,7 +465,8 @@
    "k139",
    "k141",
    "k142",
-   "k146"
+   "k146",
+   "k167"
   ]
  },
  {
