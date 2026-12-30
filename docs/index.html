@@ -521,6 +521,7 @@ nav #nav > li:nth-child(3){z-index:8}nav #nav > li:nth-child(4){z-index:7}
 nav #nav > li:nth-child(-n+2):not(:last-child):has(> a[aria-current="page"]){z-index:6}
 nav #nav > li:nth-child(n+3):not(:last-child):has(> a[aria-current="page"]){z-index:9}
 nav #nav > li:last-child{align-self:end;justify-self:end;margin-left:8px;white-space:nowrap}
+nav #nav > li.hasSub:nth-child(-n+2):not(:last-child):has(> a):is(:hover,:focus-within,.open){z-index:30}
 nav #nav .navplan{top:-7px;bottom:auto;right:-14px}
 }
 @media (max-width:480px){nav #nav > li:not(:last-child) > a{padding:10px 9px;font-size:.94rem;line-height:1.5}nav #nav > li:not(:last-child) > a[aria-current="page"]{font-size:1.04rem}nav #nav > li:last-child > a{font-size:.94rem}}
