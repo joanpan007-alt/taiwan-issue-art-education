@@ -8,8 +8,8 @@
   "org_en": "",
   "area_zh": "",
   "area_en": "",
-  "desc_zh": "收錄與各級學校相關的藝術實踐計畫。下層先依學制分為國小、國中、高中、大學四類，點進各學制即可看到該學制的全部成員案例；某一所學校累積兩案以上時，再於該學制之下另立該校的子系列。",
-  "desc_en": "Art practice projects related to schools of any level. The sub-series are grouped first by stage of schooling — primary, junior high, senior high and university — and opening a stage shows all its member cases; once a single school has two or more cases, that school gets its own sub-series under its stage.",
+  "desc_zh": "收錄由學校合作、承辦，或師生實際參與的藝術實踐計畫。學校只提供場地的，不列入。",
+  "desc_en": "Art practice projects in which a school is a partner or organiser, or in which its teachers and students took part. Projects that only used a school as a venue are not included.",
   "note_zh": "歸類依據（2026-12-20 名稱由「合作」改為「相關」，**判準不變**）：案例資料明確寫到學校是合作、承辦或共創單位，或其師生實際參與創作、演出、策展。**一案可同時屬於多個學制**：合作學校跨學制時兩邊都掛，例如 K120 同時在國中與高中、K151 同時在國小與大學、K41 與 K43 同時在國小與國中。三種情形不納入：學校只是場地或展場（例如 K42 在華源國小設置作品、K133 在臺灣大學藝文中心演出、K138 在臺灣藝術大學藝術聚落展出）；學校只是創作者的學歷或任教單位（例如 K63、K83、K89 的策展人，K141 至 K145 攝影家的畢業學校）；以及報導寫到師生實際參與、但沒有寫出校名的案例（做十六歲四案 K50、K104、K105、K106，以及 K17、K22、K24、K47、K76、K78、K97、K108），這些依 2026-12-19 與 12-20 兩次確認暫不納入，待查到校名再收（做十六歲四案雖明寫參與者為 16 至 18 歲高中職學生，仍因無校名而不收）。本系列由原「USR（大學社會責任實踐）」系列改名擴充而來，原有的六個大學子系列全部保留、改掛在「大學」之下，收錄範圍不再限於 USR。各案例仍須各自符合收錄標準；系列本身不作為來源。",
   "note_en": "Basis (the name changed from 'in partnership with' to 'related to' on 2026-12-20, but the criterion is unchanged): the case data explicitly states that the school is a partner, host or co-creator, or that its teachers and students took part in making, performing or curating the work. A case may belong to more than one stage: where the partner schools span stages it is listed under both, as with K120 (junior and senior high), K151 (primary and university) and K41 and K43 (primary and junior high). Three situations are excluded: the school is only a venue or exhibition site (K42 sited works at Huayuan Elementary; K133 was performed at the NTU arts centre; K138 was shown at the NTUA art village); the school is only a creator's alma mater or employer (the curators of K63, K83 and K89; the schools attended by the photographers in K141 to K145); and cases where reporting says teachers or students took part but gives no school name (the four Sixteen festival cases K50, K104, K105, K106, plus K17, K22, K24, K47, K76, K78, K97, K108), which by the decisions of 2026-12-19 and 12-20 are left out until a school name is found (the four Sixteen cases do say the participants are vocational and senior-high students aged 16 to 18, but are still left out for want of a school name). This series was renamed and broadened from the former 'USR (University Social Responsibility)' series; all six existing university sub-series are kept and now sit under 'University', and the scope is no longer limited to USR. Each case must still meet the inclusion standard on its own; the series itself is not a source.",
   "cases": []
@@ -17,6 +17,8 @@
  {
   "id": "school-elementary",
   "note_hide": true,
+  "schools_zh": "芳苑國中小、利澤國小、東興國小、武塔國小、成福國小、成龍國小、六合國小、后庄國小、信義國小、永貞國小、建國國小、頭汴國小、三慈國小、小林國小、壽豐國小、溪口國小、南郭國小",
+  "schools_en": "Fangyuan (primary and junior high), Lize, Dongxing, Wuta, Chengfu, Chenglong, Liuhe, Houzhuang, Xinyi, Yongzhen, Jianguo, Toubian, Sanci, Xiaolin, Shoufeng, Xikou and Nanguo primary schools",
   "type": "fixed",
   "parent": "usr",
   "zh": "國小",
@@ -25,10 +27,10 @@
   "org_en": "",
   "area_zh": "",
   "area_en": "",
-  "desc_zh": "與國小合作、或由其師生實際參與的藝術實踐計畫。目前每一所國小各只有一案，因此尚未再分各校子系列；校名見各案例的創作者、地點或簡介欄。",
-  "desc_en": "Art practice projects with primary schools as partners, or in which their teachers and pupils took part. Each primary school currently has a single case, so no per-school sub-series has been opened; the school is named in each case's creator, place or summary field.",
-  "note_zh": "成員與其合作學校：K41 芳苑國中小（亦列於國中）、K43 利澤國小與東興國小（同案另含內城國中小與貢寮實驗國中，故亦列於國中）、K59 武塔國小、K81 成福國小、K86 成龍國小、K107 六合／后庄／信義／永貞／建國五所國小、K127 頭汴國小、K151 三慈國小（同案另含成功大學，故亦列於大學）。2026-12-20 新設。K160 壽豐國小與溪口國小（同案另含北藝大，故亦列於大學）。系列本身不作為來源。",
-  "note_en": "Members and their partner schools: K41 Fangyuan (also under junior high); K43 Lize and Dongxing primary schools (the same case also involves Neicheng and Gongliao schools, so it is also listed under junior high); K59 Wuta; K81 Chengfu; K86 Chenglong; K107 five primary schools (Liuhe, Houzhuang, Xinyi, Yongzhen, Jianguo); K127 Toubian; K151 Sanci (the same case also involves National Cheng Kung University, so it is also listed under university). Created 2026-12-20. K160 Shoufeng and Xikou (the same case also involves TNUA, so it is also listed under university). This series entry itself is not a source.",
+  "desc_zh": "與國小合作、或由其師生實際參與的藝術實踐計畫。",
+  "desc_en": "Art practice projects with primary schools as partners, or in which their teachers and pupils took part.",
+  "note_zh": "成員與其合作學校：K41 芳苑國中小（亦列於國中）、K43 利澤國小與東興國小（同案另含內城國中小與貢寮實驗國中，故亦列於國中）、K59 武塔國小、K81 成福國小、K86 成龍國小、K107 六合／后庄／信義／永貞／建國五所國小、K127 頭汴國小、K151 三慈國小（同案另含成功大學，故亦列於大學）。2026-12-20 新設。K158 小林國小、K128 南郭國小（同案另含彰化師大，故亦列於大學；2026-12-30 使用者核可補列）。K160 壽豐國小與溪口國小（同案另含北藝大，故亦列於大學）。系列本身不作為來源。",
+  "note_en": "Members and their partner schools: K41 Fangyuan (also under junior high); K43 Lize and Dongxing primary schools (the same case also involves Neicheng and Gongliao schools, so it is also listed under junior high); K59 Wuta; K81 Chengfu; K86 Chenglong; K107 five primary schools (Liuhe, Houzhuang, Xinyi, Yongzhen, Jianguo); K127 Toubian; K151 Sanci (the same case also involves National Cheng Kung University, so it is also listed under university). Created 2026-12-20. K158 Xiaolin. K128 Nanguo (the same case also involves NCUE, so it is also listed under university; added 2026-12-30). K160 Shoufeng and Xikou (the same case also involves TNUA, so it is also listed under university). This series entry itself is not a source.",
   "cases": [
    "k41",
    "k43",
@@ -37,6 +39,7 @@
    "k86",
    "k107",
    "k127",
+   "k128",
    "k151",
    "k158",
    "k160"
@@ -45,6 +48,8 @@
  {
   "id": "school-junior",
   "note_hide": true,
+  "schools_zh": "官田國中、誠正中學、鳳林國中、芳苑國中小、內城國中小、貢寮實驗國中、龍山國中、寶桑國中",
+  "schools_en": "Guantian, Chengcheng, Fenglin, Fangyuan (primary and junior high), Neicheng (primary and junior high), Gongliao Experimental, Longshan and Baosang junior high schools",
   "type": "fixed",
   "parent": "usr",
   "zh": "國中",
@@ -53,8 +58,8 @@
   "org_en": "",
   "area_zh": "",
   "area_en": "",
-  "desc_zh": "與國中合作、或由其師生實際參與的藝術實踐計畫。累積兩案以上的學校另立子系列（官田國中、誠正中學），其餘直接列在本層。",
-  "desc_en": "Art practice projects with junior high schools as partners, or in which their teachers and pupils took part. A school with two or more cases gets its own sub-series (Guantian Junior High, Chengcheng Junior High); the rest are listed directly at this level.",
+  "desc_zh": "與國中合作、或由其師生實際參與的藝術實踐計畫。",
+  "desc_en": "Art practice projects with junior high schools as partners, or in which their teachers and pupils took part.",
   "note_zh": "直接列於本層者與其合作學校：K04 鳳林國中、K41 芳苑國中小（亦列於國小）、K43 內城國中小與貢寮實驗國中（亦列於國小）、K120 龍山國中（同案另含華江高中，故亦列於高中）、K122 寶桑國中。下層子系列：官田國中（3 案）、誠正中學（2 案）。誠正中學是少年矯正學校，案例資料與英文欄位寫的是「中學／Junior High」，是否另有高中部不在來源範圍內，故暫列於國中。2026-12-20 新設。系列本身不作為來源。",
   "note_en": "Listed directly at this level, with their partner schools: K04 Fenglin; K41 Fangyuan (also under primary); K43 Neicheng and Gongliao (also under primary); K120 Longshan (the same case also involves Huajiang Senior High, so it is also listed under senior high); K122 Baosang. Sub-series: Guantian Junior High (3 cases) and Chengcheng Junior High (2 cases). Chengcheng is a juvenile correctional school; the case data and English fields call it a junior high, and whether it also has a senior-high division is outside the sources, so it is placed here for now. Created 2026-12-20. This series entry itself is not a source.",
   "cases": [
@@ -68,6 +73,8 @@
  {
   "id": "school-senior",
   "note_hide": true,
+  "schools_zh": "華江高中",
+  "schools_en": "Huajiang Senior High School",
   "type": "fixed",
   "parent": "usr",
   "zh": "高中",
@@ -87,6 +94,8 @@
  {
   "id": "school-university",
   "note_hide": true,
+  "schools_zh": "南藝大、北藝大、中山大學、大葉大學、海洋大學、彰化師大、高雄大學、正修科技大學、崑山科技大學、成功大學、臺北大學",
+  "schools_en": "Tainan National University of the Arts, Taipei National University of the Arts, National Sun Yat-sen University, Dayeh University, National Taiwan Ocean University, National Changhua University of Education, National University of Kaohsiung, Cheng Shiu University, Kun Shan University, National Cheng Kung University and National Taipei University",
   "type": "fixed",
   "parent": "usr",
   "zh": "大學",
@@ -95,8 +104,8 @@
   "org_en": "",
   "area_zh": "",
   "area_en": "",
-  "desc_zh": "與大專院校合作、或由其師生實際參與的藝術實踐計畫。已獨立成列的學校另立子系列，其餘直接列在本層。",
-  "desc_en": "Art practice projects with universities and colleges as partners, or in which their teachers and students took part. Schools that already have their own series keep a sub-series; the rest are listed directly at this level.",
+  "desc_zh": "與大專院校合作、或由其師生實際參與的藝術實踐計畫。",
+  "desc_en": "Art practice projects with universities and colleges as partners, or in which their teachers and students took part.",
   "note_zh": "直接列於本層者與其合作學校：K09 高雄大學工藝與創意設計學系（另與正修科技大學合作）、K146 崑山科技大學空間設計系、K151 成功大學（同案另含三慈國小，故亦列於國小）、K164 國立臺北大學社會工作學系。下層子系列六個：南藝大、北藝大、中山大學、大葉大學、海洋大學、彰化師大——其中大葉大學與彰化師大各只有一案，依 2026-12-19 使用者指示保留既有結構，不套用「兩案才開子系列」的門檻。2026-12-20 新設本層，六個學校子系列由原本直接掛在母系列改掛於此。系列本身不作為來源。",
   "note_en": "Listed directly at this level, with their partner institutions: K09 the Department of Craft and Creative Design, National University of Kaohsiung (also with Cheng Shiu University); K146 the Department of Space Design, Kun Shan University; K151 National Cheng Kung University (the same case also involves Sanci Primary, so it is also listed under primary); K164 the Department of Social Work, National Taipei University. Six sub-series: TNNUA, TNUA, NSYSU, Dayeh, NTOU and NCUE - Dayeh and NCUE have one case each but are kept by the user's instruction of 2026-12-19, so the two-case threshold does not apply to them. This level was created on 2026-12-20 and the six school sub-series moved here from the parent series. This series entry itself is not a source.",
   "cases": [
