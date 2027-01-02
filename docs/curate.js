@@ -259,15 +259,16 @@ function draw(dt){
     for(let i=1;i<20;i+=2){const y=14+Math.sin(i/20*Math.PI*2)**2*7;if(Math.abs(950+i*15-1100)>70)R(950+i*15,y,7,8,Math.sin(T*2+i)>-.5?'#FFB03B':'#D9822B')}}
   if(vis(1420))bird.forEach(b=>{const near=Math.abs(px-b.h)<46;b.fly=Math.max(0,Math.min(1,b.fly+(near?dt*1.1:Math.abs(px-b.h)>90?-dt*.6:0)));if(still)b.fly=near?1:0;const f=b.fly,x=b.h+f*50*(b.i%2?1:-1),y=156+(b.i%3)*5-f*(70+b.i*9);
     if(f>.02){const u=Math.sin(T*14+b.i)>0;R(x,y,9,3,'#fff');R(x+2,u?y-5:y+3,5,5,'#E6EFEA');R(x+9,y,3,1,'#E08A2B')}else{const d=Math.sin(T*1.3+b.i*2)>.5?4:0;R(x+3,y,1,7,'#2B2420');R(x+5,y,1,7,'#2B2420');R(x,y-5,9,5,'#fff');R(x+8,y-10+d,2,6,'#fff');R(x+10,y-10+d,3,1,'#E08A2B')}});
+  /* 門在牆上，要先畫，小人才會走在門前面 */
+  door=still?(px>1640?1:0):Math.max(0,Math.min(1,door+(px>1640?dt*1.4:-dt*1.4)));
+  if(vis(1801)){const o=Math.round(40*(1-door*.85));R(1781,63,o,79,'#A8683A');R(1781,63,o,2,'#C98B3C');if(o>12){R(1785,70,o-8,26,'#8C5430');R(1785,104,o-8,30,'#8C5430');R(1781+o-5,99,2,4,'#F2C274')}
+    if(door>.05)for(let i=0;i<4;i++){g.fillStyle='rgba(255,244,200,'+(.16*door)+')';g.fillRect(1781-i*6,142+i*8,40+i*12,8)}}
   const mv=Math.abs(tx-px)>.6||held,fr=mv&&!still?Math.floor(walk/2.5)%8:8,l=level(px),deep=l>40;
   c.globalAlpha=ghost;c.fillStyle='rgba(0,0,0,.25)';c.fillRect(Math.round(px-8),GY,16,2);man(FR[fr],Math.round(px),GY+1,face,deep);c.globalAlpha=1;
   if(!still&&deep&&Math.random()<dt*3)bub.push({x:px+face*4,y:GY-24,r:1+Math.random()*2|0});
   if(!still&&mv&&l>1&&!deep&&Math.random()<dt*7)rip.push({x:px,w:4});
   for(let i=bub.length;i--;){const b=bub[i];b.y-=26*dt;b.x+=Math.sin(b.y*.2)*.3;R(b.x,b.y,b.r,b.r,'#DFF7FA');if(b.y<14)bub.splice(i,1)}
   for(let i=rip.length;i--;){const b=rip[i];b.w+=22*dt;R(b.x-b.w/2,GY+3-l*.4,b.w,1,'rgba(255,255,255,.6)');if(b.w>30)rip.splice(i,1)}
-  door=still?(px>1640?1:0):Math.max(0,Math.min(1,door+(px>1640?dt*1.4:-dt*1.4)));
-  if(vis(1801)){const o=Math.round(40*(1-door*.85));R(1781,63,o,79,'#A8683A');R(1781,63,o,2,'#C98B3C');if(o>12){R(1785,70,o-8,26,'#8C5430');R(1785,104,o-8,30,'#8C5430');R(1781+o-5,99,2,4,'#F2C274')}
-    if(door>.05)for(let i=0;i<4;i++){g.fillStyle='rgba(255,244,200,'+(.16*door)+')';g.fillRect(1781-i*6,142+i*8,40+i*12,8)}}
   {const l=(1762-cam)/W,e=$('door'),v=door>.6&&l<.97&&l>-.1&&!going;e.hidden=!v;if(v)e.style.cssText='left:'+l*100+'%;top:22%;height:57%;width:'+Math.min(78/W,1-l)*100+'%'}
   if(vis(1690))QS().forEach((s,i)=>{const x=1614+i*36,y=94+(i%2)*4,ok=(ans[s.k]||'').trim();if(!ok){R(x,y,24,24,'#00000014');return}
     R(x+1,y+2,24,24,'#00000033');R(x,y,24,24,NOTE[i]);R(x+10,y-2,4,4,'#D9502B');for(let k=0;k<3;k++)R(x+4,y+7+k*5,Math.max(4,Math.min(16,ok.length*2-k*12)),1,'#5a5148')});
